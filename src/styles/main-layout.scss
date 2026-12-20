@@ -50,8 +50,7 @@
    */
 
   .challenge-threats,
-  .challenge-action,
-  .challenge-cost {
+  .challenge-action {
     background-color: rgba(tokens.$abyss, 0.72);
   }
 
@@ -76,7 +75,6 @@
    * TECHNOLOGY
    */
 
-  .technology-dark-fibre,
   .technology-predictive,
   .technology-processing {
     background-color: rgba(tokens.$abyss, 0.72);
@@ -92,15 +90,13 @@
    * CONSORTIUM
    */
 
-  .consortium-partners,
   .consortium-roles,
   .consortium-advisory {
     background-color: rgba(tokens.$abyss, 0.72);
   }
 
   .consortium-glance,
-  .consortium-map,
-  .consortium-stakeholders {
+  .consortium-map {
     background-color: rgba(tokens.$deep, 0.68);
   }
 

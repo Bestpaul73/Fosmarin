@@ -1,16 +1,7 @@
+import { navigation } from '../src/data/navigation.js';
 import { test, expect } from '@playwright/test';
 
-const pages = [
-  '/',
-  '/about',
-  '/challenge',
-  '/use-cases',
-  '/technology',
-  '/consortium',
-  '/news',
-  '/resources',
-  '/contact',
-];
+const pages = ['/', ...navigation.map(({ path }) => path)];
 
 const focusableSelector = [
   'a[href]',

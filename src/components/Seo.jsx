@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
 import { buildStructuredData } from '../data/structuredData';
+import { navigation } from '../data/navigation';
 
 import { useLanguage } from '../i18n/LanguageContext';
 
@@ -204,79 +205,41 @@ const SEO = {
     },
   },
 
-  '/consortium': {
-    en: {
-      title: 'Consortium | FOSMARIN Partners Across Europe',
-      description:
-        'Meet the FOSMARIN consortium bringing together technology providers, researchers, infrastructure operators and public authorities across Europe.',
-    },
-    de: {
-      title: 'Konsortium | FOSMARIN-Partner in Europa',
-      description:
-        'Lernen Sie das FOSMARIN-Konsortium aus Technologieanbietern, Forschungseinrichtungen, Infrastrukturbetreibern und Behörden in Europa kennen.',
-    },
-    es: {
-      title: 'Consorcio | Socios de FOSMARIN en Europa',
-      description:
-        'Conozca el consorcio FOSMARIN, que reúne proveedores tecnológicos, investigadores, operadores de infraestructuras y autoridades públicas europeas.',
-    },
-    da: {
-      title: 'Konsortium | FOSMARIN-partnere i Europa',
-      description:
-        'Mød FOSMARIN-konsortiet, som samler teknologileverandører, forskere, infrastrukturoperatører og offentlige myndigheder i hele Europa.',
-    },
-    sv: {
-      title: 'Konsortium | FOSMARIN-partner i Europa',
-      description:
-        'Möt FOSMARIN-konsortiet som samlar teknikleverantörer, forskare, infrastrukturoperatörer och offentliga myndigheter i hela Europa.',
-    },
-    el: {
-      title: 'Κονσόρτσιουμ | Εταίροι FOSMARIN στην Ευρώπη',
-      description:
-        'Γνωρίστε το κονσόρτσιουμ FOSMARIN που συγκεντρώνει παρόχους τεχνολογίας, ερευνητές, φορείς υποδομών και δημόσιες αρχές σε όλη την Ευρώπη.',
-    },
-    it: {
-      title: 'Consorzio | Partner FOSMARIN in Europa',
-      description:
-        'Scopri il consorzio FOSMARIN che riunisce fornitori di tecnologia, ricercatori, operatori di infrastrutture e autorità pubbliche in tutta Europa.',
-    },
-  },
-
   '/news': {
     en: {
       title: 'News | FOSMARIN',
       description:
-        'Follow FOSMARIN news, press releases, workshops and project updates on resilient subsea infrastructure monitoring.',
+        "Follow FOSMARIN news, partner updates and project events on resilient subsea infrastructure monitoring.",
     },
     de: {
       title: 'Neuigkeiten | FOSMARIN',
       description:
-        'Verfolgen Sie Neuigkeiten, Pressemitteilungen, Workshops und Projektupdates von FOSMARIN.',
+        "Verfolgen Sie Neuigkeiten, Partnernachrichten und Veranstaltungen von FOSMARIN zur Überwachung widerstandsfähiger Unterseeinfrastruktur.",
     },
     es: {
       title: 'Noticias | FOSMARIN',
       description:
-        'Siga las noticias, comunicados de prensa, talleres y novedades del proyecto FOSMARIN.',
+        "Sigue las noticias, las novedades de los socios y los eventos de FOSMARIN sobre la monitorización de infraestructuras submarinas resilientes.",
     },
     da: {
       title: 'Nyheder | FOSMARIN',
       description:
-        'Følg FOSMARIN-nyheder, pressemeddelelser, workshops og projektopdateringer om robust overvågning af undersøisk infrastruktur.',
+        "Følg FOSMARINs nyheder, partnernyheder og arrangementer om robust overvågning af undersøisk infrastruktur.",
     },
     sv: {
       title: 'Nyheter | FOSMARIN',
       description:
-        'Följ FOSMARIN-nyheter, pressmeddelanden, workshoppar och projektuppdateringar om robust övervakning av undervattensinfrastruktur.',
+        "Följ FOSMARINs nyheter, partnernyheter och evenemang om robust övervakning av undervattensinfrastruktur.",
     },
     el: {
       title: 'Νέα | FOSMARIN',
       description:
-        'Παρακολουθήστε νέα, δελτία Τύπου, εργαστήρια και ενημερώσεις του FOSMARIN για ανθεκτική παρακολούθηση υποθαλάσσιων υποδομών.',
+        "Παρακολουθήστε τα νέα, τις ενημερώσεις των εταίρων και τις εκδηλώσεις του FOSMARIN για την ανθεκτική παρακολούθηση υποθαλάσσιων υποδομών.",
     },
     it: {
       title: 'Notizie | FOSMARIN',
       description:
-        'Segui notizie, comunicati stampa, workshop e aggiornamenti FOSMARIN sul monitoraggio resiliente delle infrastrutture sottomarine.',
+        "Segui le notizie, gli aggiornamenti dei partner e gli eventi di FOSMARIN sul monitoraggio di infrastrutture sottomarine resilienti.",
     },
   },
 
@@ -419,7 +382,7 @@ function Seo() {
 
     const pageSeo = SEO[path];
 
-    const isKnownPage = Boolean(pageSeo);
+    const isKnownPage = Boolean(pageSeo) && (path === '/' || navigation.some((page) => page.path === path));
 
     const content = isKnownPage
       ? pageSeo[language] ?? pageSeo.en

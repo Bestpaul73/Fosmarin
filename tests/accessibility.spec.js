@@ -1,18 +1,9 @@
+import { navigation } from '../src/data/navigation.js';
 import { test, expect } from '@playwright/test';
 
 import AxeBuilder from '@axe-core/playwright';
 
-const pages = [
-  '/',
-  '/about',
-  '/challenge',
-  '/use-cases',
-  '/technology',
-  '/consortium',
-  '/news',
-  '/resources',
-  '/contact',
-];
+const pages = ['/', ...navigation.map(({ path }) => path)];
 
 function printViolations(violations) {
   if (!violations.length) {

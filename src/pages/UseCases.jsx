@@ -3,7 +3,7 @@ import UseCaseSection from '../components/UseCaseSection';
 
 import { useLanguage } from '../i18n/LanguageContext';
 
-import scheme1 from '../assets/scheme1.jpg';
+import threatDetection from '../assets/subsea-threat-detection.webp';
 
 import '../styles/use-cases.scss';
 
@@ -13,37 +13,25 @@ function UseCases({ page }) {
 
   return (
     <>
-      <PageHero
-        eyebrow={useCases.hero.eyebrow}
-        title={useCases.hero.title}
-        intro={useCases.hero.intro}
-      />
+      <PageHero eyebrow={useCases.hero.eyebrow} title={useCases.hero.title} intro={useCases.hero.intro} />
 
       <section className='use-cases-scheme'>
         <div className='use-cases-scheme-inner'>
-          <img
-            src={scheme1}
-            alt={useCases.schemeAlt}
-          />
+          <img src={threatDetection} alt={useCases.schemeAlt} />
         </div>
       </section>
 
-      {page.sections.map((section, index) => {
-        const useCase = useCases.items[section.id];
-
-        if (!useCase) {
-          return null;
-        }
-
-        return (
-          <UseCaseSection
-            id={section.id}
-            key={section.id}
-            useCase={useCase}
-            reverse={index % 2 !== 0}
-          />
-        );
-      })}
+      {page.sections.map((section, index) => (
+        <UseCaseSection
+          id={section.id}
+          key={section.id}
+          useCase={{
+            ...useCases.items[section.id],
+            number: String(index + 1).padStart(2, '0'),
+          }}
+          reverse={index % 2 !== 0}
+        />
+      ))}
     </>
   );
 }

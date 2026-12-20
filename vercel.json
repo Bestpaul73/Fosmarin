@@ -9,7 +9,7 @@
       "dest": "/index.html"
     },
     {
-      "src": "^/(?:about|challenge|use-cases|technology|consortium|news|resources|contact)/?$",
+      "src": "^/(?:about|challenge|use-cases|technology|news|contact)/?$",
       "dest": "/index.html"
     },
     {

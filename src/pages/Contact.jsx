@@ -10,19 +10,21 @@ import '../styles/contact-page.scss';
 function Contact({ page }) {
   const { translations } = useLanguage();
   const contact = translations.contact;
+  const formSection = page.sections.find(({ id }) => id === 'contact-form');
 
   return (
     <>
-      <PageHero
-        eyebrow={contact.hero.eyebrow}
-        title={contact.hero.title}
-        intro={contact.hero.intro}
-      />
+      <div className='contact-main'>
+        <PageHero
+          eyebrow={contact.hero.eyebrow}
+          title={contact.hero.title}
+          intro={contact.hero.intro}
+        />
+        {formSection && <ContactFormSection id={formSection.id} />}
+      </div>
 
-      {page.sections.map((section) => {
+      {page.sections.filter(({ id }) => id !== 'contact-form').map((section) => {
         switch (section.id) {
-          case 'contact-form':
-            return <ContactFormSection id={section.id} key={section.id} />;
           case 'get-in-touch':
             return <GetInTouchSection id={section.id} key={section.id} />;
           case 'social-media-links':

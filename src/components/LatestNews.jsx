@@ -8,7 +8,7 @@ import { useLanguage } from '../i18n/LanguageContext';
 
 import '../styles/latest-news.scss';
 
-function LatestNews({ id, showLink = true, showAll = false }) {
+function LatestNews({ id, showLink = true, showAll = false, showHeading = true }) {
   const { translations, getLocalizedPath } = useLanguage();
 
   const newsTranslations = translations.home.latestNews;
@@ -22,11 +22,15 @@ function LatestNews({ id, showLink = true, showAll = false }) {
   return (
     <section className='latest-news' id={id} aria-labelledby='latest-news-title'>
       <div className='latest-news-inner'>
-        <Reveal as='header' className='latest-news-header'>
-          <p className='latest-news-eyebrow'>{newsTranslations.eyebrow}</p>
+        {showHeading ? (
+          <Reveal as='header' className='latest-news-header'>
+            <p className='latest-news-eyebrow'>{newsTranslations.eyebrow}</p>
 
-          <h2 id='latest-news-title'>{newsTranslations.title}</h2>
-        </Reveal>
+            <h2 id='latest-news-title'>{newsTranslations.title}</h2>
+          </Reveal>
+        ) : (
+          <h2 id='latest-news-title' className='sr-only'>{translations.navigation['/news'].sections['latest-news']}</h2>
+        )}
 
         <div className='latest-news-list'>
           {visibleNewsItems.map((newsItem) => {
@@ -49,9 +53,11 @@ function LatestNews({ id, showLink = true, showAll = false }) {
                     </span>
                   )}
 
-                  <time dateTime={newsItem.date}>
-                    {translatedItem.dateLabel ?? newsItem.dateLabel}
-                  </time>
+                  {newsItem.date && (
+                    <time dateTime={newsItem.date}>
+                      {translatedItem.dateLabel ?? newsItem.dateLabel}
+                    </time>
+                  )}
                 </div>
 
                 <div className='latest-news-content'>
@@ -61,12 +67,25 @@ function LatestNews({ id, showLink = true, showAll = false }) {
                     <p>{translatedItem.excerpt ?? newsItem.excerpt}</p>
                   )}
 
-                  <span className='latest-news-location'>
-                    {translatedItem.location ?? newsItem.location}
-                  </span>
+                  {(translatedItem.location ?? newsItem.location) && (
+                    <span className='latest-news-location'>
+                      {translatedItem.location ?? newsItem.location}
+                    </span>
+                  )}
                 </div>
 
-                {showLink && (
+                {newsItem.sourceUrl && !showLink ? (
+                  <a
+                    className='latest-news-link'
+                    href={newsItem.sourceUrl}
+                    aria-label={`${translatedItem.sourceLabel} (${newsTranslations.opensInNewTab})`}
+                    target='_blank'
+                    rel='noopener noreferrer'
+                  >
+                    {translatedItem.sourceLabel}
+                    <span aria-hidden='true'>↗</span>
+                  </a>
+                ) : showLink && (
                   <Link
                     className='latest-news-link'
                     to={getLocalizedPath(newsItem.href)}

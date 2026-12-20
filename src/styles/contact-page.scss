@@ -1,6 +1,30 @@
 @use './tokens' as tokens;
 @use './page-sections' as page;
 
+// One continuous background for the contact introduction and form.
+.site-main .contact-main {
+  background:
+    radial-gradient(circle at 78% 18%, rgba(tokens.$cyan, 0.08), transparent 34%),
+    rgba(tokens.$abyss, 0.72);
+
+  .page-hero {
+    background: none;
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .contact-form-section {
+    background: none;
+    padding-top: 48px;
+  }
+
+  @media (max-width: 700px) {
+    .contact-form-section {
+      padding-top: 32px;
+    }
+  }
+}
+
 .contact-section {
   @include page.section-shell;
 }

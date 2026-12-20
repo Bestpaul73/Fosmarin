@@ -6,8 +6,7 @@
 }
 
 .challenge-threats,
-.challenge-action,
-.challenge-cost {
+.challenge-action {
   background-color: tokens.$abyss;
 }
 
@@ -442,97 +441,6 @@
   text-transform: uppercase;
 }
 
-/* Cost of inaction */
-
-.cost-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-
-  gap: 20px;
-}
-
-.cost-card {
-  min-width: 0;
-
-  padding: 30px;
-
-  background-color: tokens.$deep;
-
-  border: 1px solid tokens.$line;
-  border-radius: tokens.$radius-default;
-
-  transform: translateY(0);
-
-  transition:
-    background-color 0.3s ease,
-    transform 0.3s ease,
-    border-color 0.3s ease,
-    box-shadow 0.3s ease;
-
-  h3 {
-    margin: 0 0 30px;
-
-    color: tokens.$foam;
-
-    font-family: tokens.$font-display, sans-serif;
-    font-size: 20px;
-    font-weight: 600;
-    line-height: 1.3;
-  }
-
-  dl {
-    margin: 0;
-  }
-
-  dl > div {
-    padding: 18px 0;
-
-    border-top: 1px solid tokens.$line;
-
-    &:last-child {
-      padding-bottom: 0;
-    }
-  }
-
-  dt {
-    margin-bottom: 7px;
-
-    color: tokens.$mist;
-
-    font-family: tokens.$font-mono, monospace;
-    font-size: 10px;
-    line-height: 1.4;
-    letter-spacing: 0.07em;
-    text-transform: uppercase;
-  }
-
-  dd {
-    margin: 0;
-
-    color: tokens.$coral;
-
-    font-family: tokens.$font-display, sans-serif;
-    font-size: clamp(1.7rem, 3vw, 2.4rem);
-    font-weight: 600;
-    line-height: 1.05;
-  }
-
-  &:hover {
-    background-color: tokens.$panel;
-    border-color: tokens.$line-strong;
-
-    transform: translateY(-6px);
-
-    box-shadow:
-      0 22px 52px rgba(0, 0, 0, 0.34),
-      0 8px 20px rgba(0, 0, 0, 0.22);
-  }
-}
-
-.challenge-source-note--cost {
-  background-color: tokens.$panel;
-}
-
 /* EU policy */
 
 .policy-timeline {
@@ -669,8 +577,7 @@
 }
 
 @media (max-width: 980px) {
-  .threat-groups,
-  .cost-grid {
+  .threat-groups {
     grid-template-columns: 1fr;
   }
 
@@ -724,8 +631,7 @@
     overflow-wrap: anywhere;
   }
 
-  .threat-group-header,
-  .cost-card {
+  .threat-group-header {
     padding: 26px 24px;
   }
 
@@ -806,14 +712,12 @@
 @media (prefers-reduced-motion: reduce) {
   .threat-group,
   .surveillance-gap-card,
-  .cost-card,
   .policy-content {
     transition: none;
   }
 
   .threat-group:hover,
   .surveillance-gap-card:hover,
-  .cost-card:hover,
   .policy-content:hover {
     transform: none;
   }

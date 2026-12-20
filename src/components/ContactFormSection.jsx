@@ -106,11 +106,7 @@ function ContactFormSection({ id }) {
   return (
     <section className='contact-section contact-form-section' id={id} aria-labelledby='contact-form-title'>
       <div className='contact-inner'>
-        <Reveal as='header' className='contact-section-header'>
-          <p className='contact-eyebrow'>{copy.eyebrow}</p>
-          <h2 id='contact-form-title'>{copy.title}</h2>
-          <p className='contact-section-intro'>{copy.intro}</p>
-        </Reveal>
+        <h2 id='contact-form-title' className='sr-only'>{copy.eyebrow}</h2>
 
         <Reveal>
           <form className='contact-form' onSubmit={handleSubmit} noValidate aria-busy={isSending}>

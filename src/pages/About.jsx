@@ -2,9 +2,11 @@ import PageHero from '../components/PageHero';
 import ProjectOverview from '../components/ProjectOverview';
 import MissionVision from '../components/MissionVision';
 import ProjectObjectives from '../components/ProjectObjectives';
+import ResearchActivities from '../components/ResearchActivities';
 import ProjectImpact from '../components/ProjectImpact';
 import EUFunding from '../components/EUFunding';
 import ConsortiumGlance from '../components/ConsortiumGlance';
+import RolesContributions from '../components/RolesContributions';
 
 import {
   useLanguage,
@@ -52,6 +54,9 @@ function About({ page }) {
               />
             );
 
+          case 'research-activities':
+            return <ResearchActivities id={section.id} key={section.id} />;
+
           case 'impact':
             return (
               <ProjectImpact
@@ -75,6 +80,9 @@ function About({ page }) {
                 key={section.id}
               />
             );
+
+          case 'roles-and-contributions':
+            return <RolesContributions id={section.id} key={section.id} />;
 
           default:
             return null;

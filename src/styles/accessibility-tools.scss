@@ -459,8 +459,16 @@ html[data-a11y-mode='light'] {
   }
 }
 
-@media (max-width: 1564px) {
+@media (max-width: tokens.$breakpoint-standard-header),
+  (max-width: (tokens.$breakpoint-wide-touch-header - 1px)) and (hover: none),
+  (max-width: (tokens.$breakpoint-wide-touch-header - 1px)) and (pointer: coarse) {
   .header {
+    @include accessibility-compact-header;
+  }
+}
+
+@media (max-width: tokens.$breakpoint-long-header) {
+  .header--long-nav {
     @include accessibility-compact-header;
   }
 }

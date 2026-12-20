@@ -39,9 +39,14 @@
 
 /* Events */
 
+.news-events-list {
+  display: grid;
+  gap: 18px;
+}
+
 .news-event-card {
   display: grid;
-  grid-template-columns: minmax(150px, 0.35fr) minmax(0, 1.35fr);
+  grid-template-columns: minmax(150px, 18%) minmax(0, 1fr) auto;
 
   gap: 34px;
 
@@ -56,6 +61,7 @@
 }
 
 .news-event-meta {
+  overflow-wrap: anywhere;
   display: flex;
   flex-direction: column;
 
@@ -107,6 +113,7 @@
 
 .news-event-content {
   min-width: 0;
+  overflow-wrap: anywhere;
 
   h3 {
     min-width: 0;
@@ -146,6 +153,12 @@
   text-transform: uppercase;
 }
 
+@media (max-width: 980px) {
+  .news-event-card {
+    grid-template-columns: 160px minmax(0, 1fr);
+  }
+}
+
 @media (max-width: 700px) {
   .news-section-header {
     max-width: 100%;
@@ -165,7 +178,7 @@
   }
 
   .news-event-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
 
     gap: 24px;
 

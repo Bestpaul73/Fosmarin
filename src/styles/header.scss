@@ -1,7 +1,7 @@
 @use './tokens' as tokens;
 
-$standard-header-breakpoint: 1360px;
-$long-nav-header-breakpoint: 1520px;
+$standard-header-breakpoint: tokens.$breakpoint-standard-header;
+$long-nav-header-breakpoint: tokens.$breakpoint-long-header;
 $header-max-width: 1480px;
 $wide-touch-mobile-max: tokens.$breakpoint-wide-touch-header - 1px;
 
@@ -774,7 +774,7 @@ $wide-touch-mobile-max: tokens.$breakpoint-wide-touch-header - 1px;
   }
 }
 
-@media (min-width: 1361px) and (max-width: $long-nav-header-breakpoint) {
+@media (max-width: $long-nav-header-breakpoint) {
   .header--long-nav {
     @include compact-header-layout;
   }

@@ -108,7 +108,7 @@ test('resize: maximum text follows viewport and Reset restores it', async ({ pag
 
   const mobileLarge = await size(page);
 
-  await controls(page).nth(8).click();
+  await panel(page).getByRole('button', { name: 'Reset', exact: true }).click();
 
   const mobileBase = await size(page);
 

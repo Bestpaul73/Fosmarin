@@ -1,26 +1,6 @@
 @use './tokens' as tokens;
 
 .hero {
-  --hero-cyan: #{tokens.$cyan};
-  --hero-coral: #{tokens.$coral};
-  --hero-amber: #{tokens.$amber};
-
-  --hero-deep: #{tokens.$deep};
-  --hero-abyss: #{tokens.$abyss};
-  --hero-panel2: #{tokens.$panel2};
-  --hero-mist: #{tokens.$mist};
-
-  --hero-sea-top: #0e3a5c;
-  --hero-floor-top: #12324b;
-  --hero-floor-bottom: #081d2e;
-
-  --hero-surface-line: rgba(238, 247, 246, 0.12);
-
-  --hero-floor-line: rgba(148, 182, 204, 0.15);
-
-  --hero-cable-outer: #12435f;
-  --hero-cable-inner: #1e5a7c;
-
   position: relative;
   overflow: hidden;
 
@@ -56,7 +36,6 @@
 
   min-width: 0;
 }
-
 
 .hero-eyebrow {
   margin: 0 0 22px;
@@ -245,215 +224,24 @@
 }
 
 .hero-visual {
-  position: relative;
-
   width: 100%;
-  max-width: 430px;
+  max-width: 435px;
   min-width: 0;
 
-  align-self: start;
+  align-self: end;
+  justify-self: end;
+  margin: 0;
+  overflow: hidden;
 
-  margin-top: 40px;
-  margin-left: auto;
-
-  padding: 7px;
-
-  background: rgba(7, 26, 43, 0.16);
-
-  border: 1px solid rgba(173, 216, 230, 0.1);
-
+  background-color: tokens.$deep;
+  border: 1px solid tokens.$line;
   border-radius: 20px;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.18);
 
-  box-shadow:
-    0 20px 48px rgba(0, 0, 0, 0.16),
-    0 0 38px rgba(47, 230, 196, 0.025);
-
-  backdrop-filter: blur(8px);
-
-  -webkit-backdrop-filter: blur(8px);
-
-  &::before {
-    content: '';
-
-    position: absolute;
-    z-index: 0;
-
-    top: 12%;
-    left: 12%;
-    right: 12%;
-
-    height: 38%;
-
-    background: radial-gradient(
-      ellipse at center,
-      rgba(47, 230, 196, 0.08) 0%,
-      rgba(47, 230, 196, 0.025) 45%,
-      transparent 75%
-    );
-
-    filter: blur(24px);
-
-    pointer-events: none;
-  }
-
-  svg {
-    position: relative;
-    z-index: 1;
-
+  img {
     display: block;
-
     width: 100%;
     height: auto;
-
-    overflow: hidden;
-
-    border-radius: 14px;
-
-    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.14);
-  }
-}
-
-.hero-readout {
-  position: absolute;
-  z-index: 2;
-
-  top: 18px;
-  right: 16px;
-
-  padding: 6px 10px;
-
-  color: tokens.$cyan;
-
-  background-color: rgba(6, 21, 36, 0.62);
-
-  border: 1px solid rgba(173, 216, 230, 0.14);
-
-  border-radius: 8px;
-
-  backdrop-filter: blur(6px);
-
-  -webkit-backdrop-filter: blur(6px);
-
-  font-family: tokens.$font-mono, monospace;
-
-  font-size: 10px;
-
-  line-height: 1.4;
-
-  letter-spacing: 0.04em;
-}
-
-/* Sensor points */
-
-.hero-sensors {
-  fill: tokens.$cyan;
-
-  circle {
-    animation: hero-sensor-pulse 4.2s ease-in-out infinite;
-  }
-
-  circle:nth-child(2) {
-    animation-delay: -0.6s;
-  }
-
-  circle:nth-child(3) {
-    animation-delay: -1.2s;
-  }
-
-  circle:nth-child(4) {
-    animation-delay: -1.8s;
-  }
-
-  circle:nth-child(6) {
-    animation-delay: -0.9s;
-  }
-
-  circle:nth-child(8) {
-    animation-delay: -1.5s;
-  }
-}
-
-.hero-sensor--alert {
-  fill: tokens.$coral;
-}
-
-.hero-sensor--warning {
-  fill: tokens.$amber;
-}
-
-@keyframes hero-sensor-pulse {
-  0%,
-  100% {
-    opacity: 0.42;
-  }
-
-  50% {
-    opacity: 1;
-  }
-}
-
-/* Detection rings */
-
-.hero-alert-ring {
-  transform-box: fill-box;
-  transform-origin: center;
-
-  opacity: 0;
-
-  animation: hero-alert-ring 2.4s linear infinite;
-}
-
-.hero-alert-ring--coral {
-  filter: blur(0.7px) drop-shadow(0 0 8px rgba(255, 106, 92, 0.55)) drop-shadow(0 0 20px rgba(255, 106, 92, 0.22));
-}
-
-.hero-alert-ring--amber {
-  filter: blur(0.7px) drop-shadow(0 0 8px rgba(246, 194, 68, 0.58)) drop-shadow(0 0 20px rgba(246, 194, 68, 0.24));
-
-  animation-delay: -1.2s;
-}
-
-@keyframes hero-alert-ring {
-  0% {
-    opacity: 0.68;
-
-    transform: scale(0.8);
-  }
-
-  100% {
-    opacity: 0;
-
-    transform: scale(6);
-  }
-}
-
-/* Seismic marker */
-
-.hero-seismic-marker {
-  transform-box: fill-box;
-  transform-origin: center;
-
-  animation: hero-seismic-breathe 3s ease-in-out infinite;
-
-  filter: drop-shadow(0 0 2px rgba(246, 194, 68, 0.25));
-}
-
-@keyframes hero-seismic-breathe {
-  0%,
-  100% {
-    opacity: 0.45;
-
-    transform: scale(0.9);
-
-    filter: drop-shadow(0 0 1px rgba(246, 194, 68, 0.2));
-  }
-
-  50% {
-    opacity: 1;
-
-    transform: scale(1.12);
-
-    filter: drop-shadow(0 0 5px rgba(246, 194, 68, 0.85)) drop-shadow(0 0 10px rgba(246, 194, 68, 0.35));
   }
 }
 
@@ -498,13 +286,6 @@
   .hero-stats {
     gap: 20px;
   }
-
-  .hero-visual {
-    width: 100%;
-    max-width: 390px;
-
-    margin-top: 40px;
-  }
 }
 
 @media (max-width: 900px) {
@@ -521,9 +302,9 @@
   }
 
   .hero-visual {
-    width: min(90%, 430px);
-
-    max-width: 430px;
+    width: min(100%, 390px);
+    max-width: 390px;
+    justify-self: center;
 
     margin: 0 auto;
   }
@@ -536,7 +317,6 @@
     padding-top: 52px;
     padding-bottom: 28px;
   }
-
 
   .hero-eyebrow {
     max-width: 100%;
@@ -621,26 +401,9 @@
   }
 
   .hero-visual {
-    width: min(94%, 390px);
-
-    max-width: 390px;
-
-    margin: 0 auto;
-
-    padding: 6px;
-
+    width: 100%;
+    max-width: 360px;
     border-radius: 18px;
-
-    svg {
-      border-radius: 13px;
-    }
-  }
-
-  .hero-readout {
-    top: 15px;
-    right: 13px;
-
-    font-size: 9px;
   }
 
   .hero-transition {
@@ -653,33 +416,5 @@
 @media (prefers-reduced-motion: reduce) {
   .hero-button {
     transition: none;
-  }
-
-  .hero-pulse {
-    display: none;
-  }
-
-  .hero-sensors circle {
-    opacity: 0.8;
-
-    animation: none;
-  }
-
-  .hero-alert-ring {
-    opacity: 0.45;
-
-    animation: none;
-
-    transform: none;
-
-    filter: none;
-  }
-
-  .hero-seismic-marker {
-    animation: none;
-
-    transform: none;
-
-    filter: none;
   }
 }

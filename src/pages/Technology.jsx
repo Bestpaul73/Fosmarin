@@ -1,7 +1,5 @@
 import PageHero from '../components/PageHero';
-import SimpleWords from '../components/SimpleWords';
 import HowItWorks from '../components/HowItWorks';
-import UsingDarkFibre from '../components/UsingDarkFibre';
 import MultiParameterMonitoring from '../components/MultiParameterMonitoring';
 import PredictiveAnalytics from '../components/PredictiveAnalytics';
 import SystemArchitecture from '../components/SystemArchitecture';
@@ -24,12 +22,8 @@ function Technology({ page }) {
 
       {page.sections.map((section) => {
         switch (section.id) {
-          case 'fibre-optic-acoustic-sensing':
-            return <SimpleWords id={section.id} key={section.id} />;
           case 'how-it-works':
             return <HowItWorks id={section.id} key={section.id} />;
-          case 'using-dark-fibre-in-existing-cables':
-            return <UsingDarkFibre id={section.id} key={section.id} />;
           case 'multi-parameter-monitoring':
             return <MultiParameterMonitoring id={section.id} key={section.id} />;
           case 'predictive-analytics-and-ai':

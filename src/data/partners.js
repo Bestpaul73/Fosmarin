@@ -64,7 +64,7 @@ export const partners = [
     name: 'PLOCAN',
     legalName:
       'Consortio Para el Diseño, Construccion, Equipamiento y Explotacion de la Plataforma Oceanica de Canarias',
-    role: 'Operator, Research Partner',
+    role: 'Research Partner',
     country: 'Spain',
     countryCode: 'ES',
     logo: plocanLogo,

@@ -100,7 +100,7 @@ function ScrollToHash() {
    *
    * /about
    * →
-   * /consortium#advisory-tine-larsen
+   * /about#roles-and-contributions
    *
    * так и внутри одной страницы.
    */
@@ -130,7 +130,7 @@ function ScrollToHash() {
    * Например:
    *
    * URL уже:
-   * #advisory-tine-larsen
+   * #roles-and-contributions
    *
    * пользователь прокрутил страницу вверх
    * и снова выбрал Tine Larsen в поиске.

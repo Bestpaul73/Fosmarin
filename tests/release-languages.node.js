@@ -34,6 +34,11 @@ test('Vercel serves English routes and returns 404 for unpublished translations'
     for (const path of paths) assert.equal(routeFor(`${prefix}${path === '/' ? '' : path}`).status, 404);
   }
   assert.equal(routeFor('/missing-page').status, 404);
+  for (const { prefix } of availableLanguages) {
+    for (const path of ['/consortium', '/resources']) {
+      assert.equal(routeFor(`${prefix}${path}`).status, 404);
+    }
+  }
 });
 
 test('Apache page rules serve only published routes and keep API/private protections', async () => {
@@ -42,6 +47,11 @@ test('Apache page rules serve only published routes and keep API/private protect
   assert.ok(text.includes('^\\.private(?:/|$) - [F]'));
   const patterns = [...text.matchAll(/^RewriteRule (\S+) index\.html \[END\]$/gm)].map((match) => new RegExp(match[1]));
   for (const path of paths) assert.ok(patterns.some((pattern) => pattern.test(path.slice(1))));
+  for (const { prefix } of availableLanguages) {
+    for (const path of ['/consortium', '/resources']) {
+      assert.ok(!patterns.some((pattern) => pattern.test(`${prefix}${path}`.slice(1))));
+    }
+  }
   for (const { prefix } of disabled) {
     for (const path of paths) assert.ok(!patterns.some((pattern) => pattern.test(`${prefix}${path === '/' ? '' : path}`.slice(1))));
   }

@@ -1,8 +1,13 @@
+import tokens from '../src/tokens/tokens.json' with { type: 'json' };
+import { navigation } from '../src/data/navigation.js';
 import { languages } from '../src/i18n/languages.js';
 import { test, expect } from '@playwright/test';
 
 for (const { code: lang } of languages) {
-  for (const width of [320, 393, 1564, 1920]) {
+  const breakpoint = ['de', 'el', 'da'].includes(lang)
+    ? tokens.breakpoints.longHeader
+    : tokens.breakpoints.standardHeader;
+  for (const width of [320, 393, breakpoint, breakpoint + 1, 1440, 1920]) {
     for (const textSize of [0, 4]) {
       test(`header: ${lang}, ${width}px, text ${textSize}`, async ({ page }) => {
         await page.setViewportSize({ width, height: 900 });
@@ -12,16 +17,44 @@ for (const { code: lang } of languages) {
         await page.goto(lang === 'en' ? '/about' : `/${lang}/about`);
         const burger = page.locator('.menu-toggle');
         const nav = page.locator('#primary-navigation');
-        const compact = width <= 1564 || textSize > 0;
+        const compact = width <= breakpoint || textSize > 0;
         if (!compact) {
           await expect(burger).toBeHidden();
           await expect(nav).toBeVisible();
-          await expect(nav.locator('.nav-link')).toHaveCount(8);
+          await expect(nav.locator('.nav-link')).toHaveCount(navigation.length);
+          await page.evaluate(() => document.fonts.ready);
+          const logo = await page.locator('.header .logo').boundingBox();
+          const search = await page.locator('.header .search-control').boundingBox();
+          const navBox = await nav.boundingBox();
+          expect(navBox.x).toBeGreaterThanOrEqual(logo.x + logo.width);
+          expect(navBox.x + navBox.width).toBeLessThanOrEqual(search.x);
+          expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
+          for (const item of await nav.locator('.nav-item').all()) {
+            await item.locator('.nav-link').hover();
+            const submenu = item.locator('.submenu');
+            const path = await item.locator('.nav-link').getAttribute('href');
+            const entry = navigation.find(({ path: pagePath }) => path.endsWith(pagePath));
+            if (entry.sections.length <= 1) {
+              await expect(submenu).toHaveCount(0);
+              await expect(item.locator('.submenu-toggle')).toHaveCount(0);
+              continue;
+            }
+            await expect(submenu).toBeVisible();
+            const box = await submenu.boundingBox();
+            const itemBox = await item.boundingBox();
+            expect(Math.abs(box.x - itemBox.x)).toBeLessThan(2);
+            expect(box.x).toBeGreaterThanOrEqual(0);
+            expect(box.x + box.width).toBeLessThanOrEqual(width);
+          }
           return;
         }
         await expect(burger).toBeVisible();
         await burger.click();
         await expect(nav).toBeVisible();
+        const contactItem = nav.locator('.nav-item').filter({ has: page.locator('a.nav-link[href$="/contact"]') });
+        await expect(contactItem).toHaveCount(1);
+        await expect(contactItem.locator('.submenu-toggle')).toHaveCount(0);
+        await expect(contactItem.locator('.submenu')).toHaveCount(0);
         const navBox = await nav.boundingBox();
         const headerBox = await page.locator('.header-inner').boundingBox();
         const buttonBox = await burger.boundingBox();

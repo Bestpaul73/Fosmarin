@@ -14,7 +14,7 @@ if (!target) {
 
 const origin = new URL(target).origin;
 
-// Главная и восемь разделов на каждом из семи языков.
+// Главная и разделы сайта на опубликованных языках.
 const knownPaths = languages.flatMap(({ code }) =>
   ['/', ...navigation.map(({ path }) => path)].map((path) => localizePath(path, code)),
 );
@@ -52,13 +52,14 @@ try {
   }
 
   // Завершающий слеш и query-параметры должны работать.
-  for (const path of ['/de/contact/', '/technology/?http-seo-check=1']) {
+  for (const path of [localizePath('/contact/', languages[0].code), '/technology/?http-seo-check=1']) {
     await checkPage(path, 200);
   }
 
   // Неизвестные страницы и отсутствующие файлы должны вернуть 404.
   for (const path of [
     '/this-page-does-not-exist',
+    ...languages.flatMap(({ code }) => ['/consortium', '/resources'].map((path) => localizePath(path, code))),
     '/de/this-page-does-not-exist',
     '/fr/about',
     '/technology/not-a-page',

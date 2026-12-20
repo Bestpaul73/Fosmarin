@@ -17,9 +17,9 @@ import '../styles/site-search.scss';
 
 import tokens from '../tokens/tokens.json';
 
-const BREAKPOINT_STANDARD_HEADER = 1360;
+const BREAKPOINT_STANDARD_HEADER = tokens.breakpoints.standardHeader;
 
-const BREAKPOINT_LONG_HEADER = 1520;
+const BREAKPOINT_LONG_HEADER = tokens.breakpoints.longHeader;
 
 const LONG_NAV_LANGUAGES = new Set(['de', 'el', 'da']);
 
@@ -369,7 +369,38 @@ function Header() {
     }
   }
 
-  function handleMainLinkKeyDown(event, path) {
+  function focusAdjacentPage(path, direction) {
+    const currentIndex = navigation.findIndex((page) => page.path === path);
+    const nextIndex = (currentIndex + direction + navigation.length) % navigation.length;
+    const nextPage = navigation[nextIndex];
+
+    if (nextPage.sections.length <= 1) {
+      submenuToFocusRef.current = null;
+      menuOpenedByKeyboardRef.current = false;
+      setOpenMenu(null);
+      mainMenuLinkRefs.current[nextPage.path]?.focus();
+      return;
+    }
+
+    menuOpenedByKeyboardRef.current = true;
+    submenuToFocusRef.current = nextPage.path;
+    if (openMenu === nextPage.path) {
+      firstSubmenuLinkRefs.current[nextPage.path]?.focus();
+      submenuToFocusRef.current = null;
+    } else {
+      setOpenMenu(nextPage.path);
+    }
+  }
+
+  function handleMainLinkKeyDown(event, path, hasSubmenu) {
+    if (!hasSubmenu) {
+      if (usesDesktopNavigation(language) && ['ArrowLeft', 'ArrowRight'].includes(event.key)) {
+        event.preventDefault();
+        focusAdjacentPage(path, event.key === 'ArrowRight' ? 1 : -1);
+      }
+      return;
+    }
+
     if (event.key !== 'ArrowDown' || !usesDesktopNavigation(language)) {
       return;
     }
@@ -432,37 +463,11 @@ function Header() {
         break;
       }
 
-      case 'ArrowRight': {
+      case 'ArrowRight':
+      case 'ArrowLeft':
         event.preventDefault();
-
-        const currentPageIndex = navigation.findIndex((page) => page.path === path);
-
-        const nextPageIndex = (currentPageIndex + 1) % navigation.length;
-
-        const nextPath = navigation[nextPageIndex].path;
-
-        submenuToFocusRef.current = nextPath;
-
-        setOpenMenu(nextPath);
-
+        focusAdjacentPage(path, event.key === 'ArrowRight' ? 1 : -1);
         break;
-      }
-
-      case 'ArrowLeft': {
-        event.preventDefault();
-
-        const currentPageIndex = navigation.findIndex((page) => page.path === path);
-
-        const previousPageIndex = (currentPageIndex - 1 + navigation.length) % navigation.length;
-
-        const previousPath = navigation[previousPageIndex].path;
-
-        submenuToFocusRef.current = previousPath;
-
-        setOpenMenu(previousPath);
-
-        break;
-      }
 
       default:
         break;
@@ -504,12 +509,13 @@ function Header() {
             const translatedPage = translations.navigation[page.path];
 
             const pageTitle = translatedPage?.title ?? page.title;
+            const hasSubmenu = page.sections.length > 1;
 
             return (
               <div
                 className={`nav-item ${openMenu === page.path ? 'open' : ''}`}
                 key={page.path}
-                onMouseEnter={() => openDesktopMenu(page.path)}
+                onMouseEnter={() => openDesktopMenu(hasSubmenu ? page.path : null)}
                 onMouseLeave={closeDesktopMenu}
                 onBlur={closeDesktopMenuByKeyboard}
               >
@@ -520,48 +526,52 @@ function Header() {
                   className={({ isActive }) => (isActive ? 'nav-link active' : 'nav-link')}
                   to={getLocalizedPath(page.path)}
                   onClick={closeMobileMenu}
-                  onKeyDown={(event) => handleMainLinkKeyDown(event, page.path)}
+                  onKeyDown={(event) => handleMainLinkKeyDown(event, page.path, hasSubmenu)}
                 >
                   {pageTitle}
                 </NavLink>
 
-                <button
-                  className={`submenu-toggle ${openMenu === page.path ? 'open' : ''}`}
-                  type='button'
-                  aria-label={`${pageTitle} ${translations.header.sections}`}
-                  aria-expanded={openMenu === page.path}
-                  aria-controls={`submenu-${page.path.slice(1)}`}
-                  onClick={() => setOpenMenu(openMenu === page.path ? null : page.path)}
-                >
-                  <span className='submenu-arrow'></span>
-                </button>
+                {hasSubmenu && (
+                  <>
+                    <button
+                      className={`submenu-toggle ${openMenu === page.path ? 'open' : ''}`}
+                      type='button'
+                      aria-label={`${pageTitle} ${translations.header.sections}`}
+                      aria-expanded={openMenu === page.path}
+                      aria-controls={`submenu-${page.path.slice(1)}`}
+                      onClick={() => setOpenMenu(openMenu === page.path ? null : page.path)}
+                    >
+                      <span className='submenu-arrow'></span>
+                    </button>
 
-                <div
-                  id={`submenu-${page.path.slice(1)}`}
-                  className='submenu'
-                  onKeyDown={(event) => handleSubmenuKeyDown(event, page.path)}
-                >
-                  {page.sections.map((section, index) => {
-                    const sectionTitle = translatedPage?.sections?.[section.id] ?? section.title;
+                    <div
+                      id={`submenu-${page.path.slice(1)}`}
+                      className='submenu'
+                      onKeyDown={(event) => handleSubmenuKeyDown(event, page.path)}
+                    >
+                      {page.sections.map((section, index) => {
+                        const sectionTitle = translatedPage?.sections?.[section.id] ?? section.title;
 
-                    return (
-                      <Link
-                        key={section.id}
-                        ref={
-                          index === 0
-                            ? (element) => {
-                                firstSubmenuLinkRefs.current[page.path] = element;
-                              }
-                            : null
-                        }
-                        to={getLocalizedPath(`${page.path}#${section.id}`)}
-                        onClick={closeMobileMenu}
-                      >
-                        {sectionTitle}
-                      </Link>
-                    );
-                  })}
-                </div>
+                        return (
+                          <Link
+                            key={section.id}
+                            ref={
+                              index === 0
+                                ? (element) => {
+                                    firstSubmenuLinkRefs.current[page.path] = element;
+                                  }
+                                : null
+                            }
+                            to={getLocalizedPath(`${page.path}#${section.id}`)}
+                            onClick={closeMobileMenu}
+                          >
+                            {sectionTitle}
+                          </Link>
+                        );
+                      })}
+                    </div>
+                  </>
+                )}
               </div>
             );
           })}
