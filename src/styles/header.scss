@@ -204,12 +204,6 @@ $wide-touch-mobile-max: tokens.$breakpoint-wide-touch-header - 1px;
   }
 }
 
-// Keep dropdowns at the right end of the shorter desktop navigation inside the viewport.
-.nav-item:nth-last-child(-n + 2) > .submenu {
-  left: auto;
-  right: 0;
-}
-
 .submenu {
   position: absolute;
   z-index: 100;

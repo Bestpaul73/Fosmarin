@@ -156,6 +156,27 @@ test('keyboard: ArrowRight opens next submenu', async ({ page }) => {
   await expect(useCasesFirstLink).toBeFocused();
 });
 
+test('keyboard: Contact Us is a direct link between submenus', async ({ page }) => {
+  await page.setViewportSize(DESKTOP_VIEWPORT);
+  await page.goto('/');
+  const nav = page.locator('#primary-navigation');
+  const news = nav.locator('a.nav-link[href="/news"]');
+  const contact = nav.locator('a.nav-link[href="/contact"]');
+
+  await news.focus();
+  await page.keyboard.press('ArrowDown');
+  await expect(nav.locator('#submenu-news a').first()).toBeFocused();
+  await page.keyboard.press('ArrowRight');
+  await expect(contact).toBeFocused();
+  await expect(nav.locator('#submenu-news')).toBeHidden();
+  await expect(nav.locator('#submenu-contact')).toHaveCount(0);
+  await page.keyboard.press('ArrowLeft');
+  await expect(nav.locator('#submenu-news a').first()).toBeFocused();
+  await page.keyboard.press('ArrowRight');
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/\/contact$/);
+});
+
 test('keyboard: Escape closes submenu and returns focus', async ({ page }) => {
   await page.setViewportSize(DESKTOP_VIEWPORT);
 

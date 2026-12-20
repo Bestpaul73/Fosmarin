@@ -32,8 +32,17 @@ for (const { code: lang } of languages) {
           for (const item of await nav.locator('.nav-item').all()) {
             await item.locator('.nav-link').hover();
             const submenu = item.locator('.submenu');
+            const path = await item.locator('.nav-link').getAttribute('href');
+            const entry = navigation.find(({ path: pagePath }) => path.endsWith(pagePath));
+            if (entry.sections.length <= 1) {
+              await expect(submenu).toHaveCount(0);
+              await expect(item.locator('.submenu-toggle')).toHaveCount(0);
+              continue;
+            }
             await expect(submenu).toBeVisible();
             const box = await submenu.boundingBox();
+            const itemBox = await item.boundingBox();
+            expect(Math.abs(box.x - itemBox.x)).toBeLessThan(2);
             expect(box.x).toBeGreaterThanOrEqual(0);
             expect(box.x + box.width).toBeLessThanOrEqual(width);
           }
@@ -42,6 +51,10 @@ for (const { code: lang } of languages) {
         await expect(burger).toBeVisible();
         await burger.click();
         await expect(nav).toBeVisible();
+        const contactItem = nav.locator('.nav-item').filter({ has: page.locator('a.nav-link[href$="/contact"]') });
+        await expect(contactItem).toHaveCount(1);
+        await expect(contactItem.locator('.submenu-toggle')).toHaveCount(0);
+        await expect(contactItem.locator('.submenu')).toHaveCount(0);
         const navBox = await nav.boundingBox();
         const headerBox = await page.locator('.header-inner').boundingBox();
         const buttonBox = await burger.boundingBox();
