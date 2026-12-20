@@ -26,19 +26,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fosmarin.vercel.app/technology" />
   </url>
   <url>
-    <loc>https://fosmarin.vercel.app/consortium</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fosmarin.vercel.app/consortium" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fosmarin.vercel.app/consortium" />
-  </url>
-  <url>
     <loc>https://fosmarin.vercel.app/news</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://fosmarin.vercel.app/news" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fosmarin.vercel.app/news" />
-  </url>
-  <url>
-    <loc>https://fosmarin.vercel.app/resources</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://fosmarin.vercel.app/resources" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://fosmarin.vercel.app/resources" />
   </url>
   <url>
     <loc>https://fosmarin.vercel.app/contact</loc>

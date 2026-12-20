@@ -3,6 +3,8 @@ import Reveal from './Reveal';
 import { partners } from '../data/partners';
 import { useLanguage } from '../i18n/LanguageContext';
 
+import '../styles/consortium-page.scss';
+
 function RolesContributions({ id }) {
   const { translations } = useLanguage();
   const copy = translations.consortium;

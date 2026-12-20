@@ -1,5 +1,6 @@
 import PageHero from '../components/PageHero';
 import LatestNews from '../components/LatestNews';
+import NewsEvents from '../components/NewsEvents';
 import Reveal from '../components/Reveal';
 import UnderConstructionNotice from '../components/UnderConstructionNotice';
 
@@ -23,7 +24,10 @@ function News({ page }) {
       {page.sections.map((section) => {
         switch (section.id) {
           case 'latest-news':
-            return <LatestNews id={section.id} key={section.id} showLink={false} showAll />;
+            return <LatestNews id={section.id} key={section.id} showLink={false} showAll showHeading={false} />;
+
+          case 'events':
+            return <NewsEvents id={section.id} key={section.id} />;
 
           case 'press-releases':
           case 'media-gallery':

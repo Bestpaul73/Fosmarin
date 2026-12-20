@@ -3,7 +3,6 @@ import ThreatsToSubseaCables from '../components/ThreatsToSubseaCables';
 import WhyItMatters from '../components/WhyItMatters';
 import CurrentGaps from '../components/CurrentGaps';
 import WhyActionNeeded from '../components/WhyActionNeeded';
-import CostOfInaction from '../components/CostOfInaction';
 import PolicyEUActions from '../components/PolicyEUActions';
 
 import { useLanguage } from '../i18n/LanguageContext';
@@ -30,8 +29,6 @@ function Challenge({ page }) {
             return <CurrentGaps id={section.id} key={section.id} />;
           case 'why-action-is-needed':
             return <WhyActionNeeded id={section.id} key={section.id} />;
-          case 'the-cost-of-inaction':
-            return <CostOfInaction id={section.id} key={section.id} />;
           case 'policy-and-eu-actions':
             return <PolicyEUActions id={section.id} key={section.id} />;
           default:

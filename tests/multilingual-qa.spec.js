@@ -1,3 +1,4 @@
+import { navigation } from '../src/data/navigation.js';
 import { languages as publishedLanguages } from '../src/i18n/languages.js';
 import { test, expect } from '@playwright/test';
 
@@ -32,17 +33,7 @@ const languages = [
   },
 ].filter(({ code }) => publishedLanguages.some((language) => language.code === code));
 
-const pages = [
-  '/',
-  '/about',
-  '/challenge',
-  '/use-cases',
-  '/technology',
-  '/consortium',
-  '/news',
-  '/resources',
-  '/contact',
-];
+const pages = ['/', ...navigation.map(({ path }) => path)];
 
 const viewports = [
   {

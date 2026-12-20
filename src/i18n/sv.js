@@ -1,24 +1,25 @@
 const sv = {
   "navigation": {
     "/about": {
-      "title": "Om Fosmarin",
+      "title": "Om projektet",
       "sections": {
         "project-overview": "Projektöversikt",
         "mission-and-vision": "Mission och vision",
         "objectives": "Mål",
+        "research-activities": "Forskningsaktiviteter",
         "impact": "Effekt",
         "eu-funding": "EU-finansiering",
-        "consortium-at-a-glance": "Konsortiet i korthet"
+        "consortium-at-a-glance": "Konsortiet i korthet",
+        "roles-and-contributions": "Roller och bidrag"
       }
     },
     "/challenge": {
       "title": "Utmaningen",
       "sections": {
-        "threats-to-subsea-cables": "Hot mot undervattenskablar",
         "global-context": "Global kontext",
+        "threats-to-subsea-cables": "Hot mot undervattenskablar",
         "current-gaps": "Nuvarande brister",
         "why-action-is-needed": "Varför åtgärder behövs",
-        "the-cost-of-inaction": "Kostnaden för passivitet",
         "policy-and-eu-actions": "EU-politik och åtgärder"
       }
     },
@@ -37,9 +38,7 @@ const sv = {
     "/technology": {
       "title": "Teknik",
       "sections": {
-        "fibre-optic-acoustic-sensing": "Fibre Optic Acoustic Sensing (FOAS)",
         "how-it-works": "Så fungerar det",
-        "using-dark-fibre-in-existing-cables": "Användning av mörk fiber i befintliga kablar",
         "multi-parameter-monitoring": "Flerparameterövervakning",
         "predictive-analytics-and-ai": "Prediktiv analys och AI",
         "system-architecture-and-components": "Systemarkitektur och komponenter",
@@ -47,20 +46,11 @@ const sv = {
         "integration-interoperability-and-security": "Integration, interoperabilitet och säkerhet"
       }
     },
-    "/consortium": {
-      "title": "Konsortium",
-      "sections": {
-        "partners": "Partner",
-        "partner-map": "Partnerkarta",
-        "roles-and-contributions": "Roller och bidrag",
-        "advisory-board": "Expertpanel",
-        "authorities-and-stakeholders": "Myndigheter och intressenter"
-      }
-    },
     "/news": {
       "title": "Nyheter",
       "sections": {
-        "latest-news": "Senaste nytt",
+        "events": "Evenemang",
+        "latest-news": "Nyheter",
         "press-releases": "Pressmeddelanden",
         "media-gallery": "Mediegalleri",
         "workshops": "Workshoppar"
@@ -80,7 +70,7 @@ const sv = {
       }
     },
     "/contact": {
-      "title": "Kontakt",
+      "title": "Kontakta oss",
       "sections": {
         "contact-form": "Kontaktformulär",
         "get-in-touch": "Kontakta oss",
@@ -137,15 +127,7 @@ const sv = {
       ]
     },
     "heroVisual": {
-      "readoutMessages": [
-        "SIGNAL · NORMAL",
-        "FARTYG UPPTÄCKT · 4.2km",
-        "ANKARDRAG · FLAGGAT",
-        "SEISMISK HÄNDELSE · LOGGAD",
-        "SIGNAL · NORMAL"
-      ],
-      "title": "FOSMARIN-övervakning av undervattensfiber",
-      "description": "Illustration av en fiberoptisk undervattenskabel som upptäcker ett fartyg, ett släpande ankare och seismisk aktivitet."
+      imageAlt: "Fiberoptisk undervattenskabel i klart vatten med anslutning till en kuststation.",
     },
     "pillars": {
       "eyebrow": "Projektets viktigaste pelare",
@@ -190,10 +172,26 @@ const sv = {
       ]
     },
     "latestNews": {
+      "opensInNewTab": "öppnas i en ny flik",
       "eyebrow": "Senaste nytt",
-      "title": "Följ FOSMARIN när projektet startar.",
+      "title": "Följ nyheterna från FOSMARIN-projektet.",
       "readUpdate": "Läs uppdateringen",
       "items": {
+        "additess-maritime-situational-awareness-2026": {
+          "status": "Partnernyhet",
+          "dateLabel": "26 nov. 2026",
+          "title": "ADDITESS om maritim situationsmedvetenhet",
+          "excerpt": "ADDITESS planerar att anpassa sin lednings- och kontrollteknik för situationsmedvetenhet under vatten och berättar om sitt deltagande i projektets uppstartsmöte i Wien.",
+          "location": "ADDITESS",
+          "sourceLabel": "Läs nyheten från ADDITESS"
+        },
+        "plocan-fosmarin-project-profile": {
+          "status": "Partnerprofil",
+          "title": "FOSMARIN i PLOCANs projektportfölj",
+          "excerpt": "PLOCAN presenterar projektets planer för datainsamling, demonstrationer i driftmiljö och framtida forskningspublikationer.",
+          "location": "PLOCAN",
+          "sourceLabel": "Läs PLOCANs projektprofil"
+        },
         "fosmarin-kick-off-meeting-vienna-2026": {
           "status": "Genomfört",
           "dateLabel": "6–7 okt 2026",
@@ -302,6 +300,25 @@ const sv = {
       "outcomeLabel": "Förväntat resultat",
       "outcomeText": "Utveckla, testa och driftsätt ett system som stärker undervattensresiliens och säkerhet, stödjer ett oavbrutet flöde av resurser, energi och information och ger operatörer och myndigheter praktiska verktyg för att skydda europeisk konnektivitet."
     },
+
+    "researchActivities": {
+      "title": "Forskningsaktiviteter",
+      "items": {
+        "vessel-activity": {
+          "title": "Upptäcka och bedöma fartygsaktivitet",
+          "text": "Kombinera akustiska mätningar med fartygsspårning, radar och andra observationer för att bedöma aktivitet kring undervattensinfrastruktur.",
+        },
+        "response-coordination": {
+          "title": "Samordna en insats",
+          "text": "Samarbeta med infrastrukturoperatörer och sjöfartsmyndigheter för att utveckla rutiner för delning av larm och samordning av operativa insatser.",
+        },
+        "sea-validation": {
+          "title": "Registrera data och validera till havs",
+          "text": "Utvärdera sensorsystemet i olika marina miljöer och skapa referensdataset för incidentutredningar och framtida forskning.",
+        }
+      },
+      "consortiumLink": "Möt konsortiet"
+    },
     "impact": {
       "eyebrow": "Effekt",
       "title": "Vad FOSMARIN lämnar efter sig.",
@@ -367,7 +384,7 @@ const sv = {
       "coordinatorDescription": "AIT leder och samordnar FOSMARIN-konsortiet.",
       "coordinatorCountry": "Österrike · AT",
       "footer": "Utforska varje konsortiepartner, dess roll i FOSMARIN och den expertis den bidrar med till projektet.",
-      "linkLabel": "Utforska konsortiet"
+      "linkLabel": "Roller och bidrag"
     }
   },
   "common": {
@@ -541,58 +558,6 @@ const sv = {
       "outcomeLabel": "Kontinuerlig drift",
       "outcomeText": "Tillförlitlig, permanent och sömlös övervakning är en viktig del i att minska risken för att oavsiktliga, avsiktliga eller geologiska händelser avbryter viktiga samhällstjänster."
     },
-    "cost": {
-      "eyebrow": "Kostnaden för passivitet",
-      "title": "En enda incident kan innebära veckor av reparationer och stora ekonomiska förluster.",
-      "intro": "Skador på undervattensinfrastruktur är inte bara ett tekniskt problem. Reparationer kan ta veckor eller månader, medan den bredare kostnaden för ett avbrott kan vara långt större än den fysiska reparationen i sig.",
-      "scenarios": [
-        {
-          "type": "Elkablar",
-          "facts": [
-            {
-              "value": "€10M–€100M",
-              "label": "Typisk reparationskostnad"
-            },
-            {
-              "value": "≈50 dagar",
-              "label": "Reparationstid"
-            },
-            {
-              "value": "€250M",
-              "label": "Uppskattad total kostnad för avbrott"
-            }
-          ]
-        },
-        {
-          "type": "Telekommunikationskablar",
-          "facts": [
-            {
-              "value": "≈15 dagar",
-              "label": "Reparationstid"
-            },
-            {
-              "value": "€500M",
-              "label": "Uppskattad total kostnad för avbrott"
-            }
-          ]
-        },
-        {
-          "type": "Rörledningar",
-          "facts": [
-            {
-              "value": "≈6 månader",
-              "label": "Reparationstid"
-            },
-            {
-              "value": "€10B",
-              "label": "Uppskattad total kostnad för avbrott"
-            }
-          ]
-        }
-      ],
-      "sourceLabel": "Källnot",
-      "sourceText": "Siffrorna återges från klientens utkast till FOSMARIN-webbinnehåll, som hänvisar till International Cable Protection Committee för uppskattningar av reparationer av undervattenskablar."
-    },
     "policy": {
       "eyebrow": "EU-politik och åtgärder",
       "title": "Skydd av undervattensinfrastruktur är redan en europeisk politisk prioritering.",
@@ -628,7 +593,7 @@ const sv = {
       "title": "Från undervattenskablar till offshoreinfrastruktur.",
       "intro": "FOSMARIN undersöker hur Fibre Optic Acoustic Sensing (FOAS), prediktiv analys och externa data kan stärka situationsbilden kring olika typer av kritisk maritim och undervattensinfrastruktur."
     },
-    "schemeAlt": "FOSMARIN-flöde för upptäckt och hantering av hot mot undervattensinfrastruktur",
+    "schemeAlt": "Fem steg i FOSMARINs hotdetektering: fiberoptisk avkänning, AI-baserad signalanalys, klassificering och riskbedömning, tidig varning och operatörernas åtgärder.",
     "topics": "ämnen",
     "clientInputText": "Detta användningsfall ingår i den godkända FOSMARIN-webbstrukturen. Detaljerat projektinnehåll läggs till när det tillhandahålls eller bekräftas av klienten.",
     "items": {
@@ -784,17 +749,6 @@ const sv = {
       "title": "Gör befintlig fiber till ett kontinuerligt sensornätverk.",
       "intro": "FOSMARIN använder Fibre Optic Acoustic Sensing (FOAS), signalbehandling, externa data och prediktiv analys för att upptäcka, förstå och bedöma aktivitet kring kritisk undervattensinfrastruktur."
     },
-    "simpleWords": {
-      "badge": "Med enkla ord",
-      "title": "Föreställ dig en mycket, mycket lång gitarrsträng som ligger på havsbotten.",
-      "paragraphs": [
-        "Om du knäpper på den var som helst — till och med hundratals kilometer bort — färdas ljudet hela vägen längs strängen. FOSMARIN lyssnar på strängen meter för meter, hela tiden.",
-        "\"Strängen\" är en kabel som redan ligger där nere och tyst transporterar internetdata. FOSMARIN skickar en liten laserljuspuls in i den och lyssnar på ekot.",
-        "Allt som skakar kabeln — ett fartyg, ett släpande ankare eller till och med markrörelser — förändrar ekot. En dator räknar omedelbart ut vad som skapade ljudet, var det skedde och hur oroliga vi bör vara."
-      ],
-      "visualTitle": "Fiberavkänning illustrerad som en vibrerande sträng",
-      "visualDescription": "Två ändpunkter förbundna med en lång fiber där en animerad signal rör sig mellan dem."
-    },
     "howItWorks": {
       "eyebrow": "Så fungerar det",
       "title": "Från en ljuspuls till ett realtidslarm — i fyra steg.",
@@ -821,34 +775,6 @@ const sv = {
           "text": "En AI-modell jämför varje ljuds fingeravtryck med vad som är normalt för den aktuella delen av havsbotten och flaggar verkliga hot på under en sekund — vilket minskar falsklarm."
         }
       ]
-    },
-    "darkFibre": {
-      "eyebrow": "Användning av mörk fiber",
-      "title": "Befintliga kablar blir en del av sensorsystemet.",
-      "intro": "FOSMARIN är utformat för att använda tillgänglig optisk fiber i befintlig undervattensinfrastruktur. I stället för att installera ett nytt sensornätverk på havsbotten skickar en interrogator ljus genom fibern och observerar hur den återvändande signalen förändras.",
-      "onshore": "På land",
-      "interrogator": "FOAS-interrogator",
-      "subsea": "Under vatten",
-      "existingCable": "Befintlig fiberkabel",
-      "benefits": [
-        {
-          "number": "01",
-          "title": "Befintlig infrastruktur",
-          "text": "FOSMARIN använder fiber som redan är installerad i undervattenskabelsystem."
-        },
-        {
-          "number": "02",
-          "title": "Ingen ny hårdvara på havsbotten",
-          "text": "Avkänningsförmågan skapas av själva fibern i stället för genom att installera en ny kedja av undervattenssensorer."
-        },
-        {
-          "number": "03",
-          "title": "Täckning över långa avstånd",
-          "text": "En FOAS-interrogator kan övervaka stora områden längs kabeln från en tillgänglig kabelände."
-        }
-      ],
-      "highlightLabel": "ny undervattenshårdvara för avkänning",
-      "highlightText": "Projektet bygger på fiberinfrastruktur som redan är utbyggd."
     },
     "multi": {
       "eyebrow": "Flerparameterövervakning",
@@ -1023,17 +949,6 @@ const sv = {
     }
   },
   "consortium": {
-    "hero": {
-      "eyebrow": "Konsortium",
-      "title": "Europeisk expertis inom avkänning, forskning, infrastruktur och maritim säkerhet.",
-      "intro": "FOSMARIN samlar 13 organisationer från åtta länder och kombinerar fiberoptisk teknik, datavetenskap, systemintegration, infrastrukturdrift, forskning, utbildning och myndighetsexpertis."
-    },
-    "partners": {
-      "eyebrow": "Partner",
-      "title": "13 organisationer som förenar teknik, forskning, infrastruktur och offentliga myndigheter.",
-      "intro": "FOSMARIN kombinerar den expertis som krävs för att utveckla, testa och validera ett praktiskt övervakningssystem för undervattensinfrastruktur — från fiberoptisk avkänning och datavetenskap till infrastrukturdrift, integration och utbildning.",
-      "coordinator": "Koordinator"
-    },
     "partnerMap": {
       "eyebrow": "Partnerkarta",
       "title": "Ett europeiskt konsortium i åtta länder.",
@@ -1082,49 +997,6 @@ const sv = {
       "eyebrow": "Expertpanel",
       "title": "Extern expertis som stödjer projektet.",
     },
-    "stakeholders": {
-      "eyebrow": "Myndigheter och intressenter",
-      "title": "Tekniken utvecklas kring de organisationer som i slutändan ska använda den.",
-      "intro": "FOSMARIN är avsett att stödja infrastrukturoperatörer och relevanta säkerhetsmyndigheter, där projektresultaten bidrar till operativa rutiner, informationsdelning och utredning efter incidenter.",
-      "groups": [
-        {
-          "label": "Myndighet",
-          "roles": [
-            "Authority"
-          ],
-          "text": "Myndighetsexpertis hjälper till att koppla projektresultat till krav på säkerhet, civilskydd och drift."
-        },
-        {
-          "label": "Operatörer",
-          "roles": [
-            "Operator",
-            "Operator, Research Partner"
-          ],
-          "text": "Infrastrukturoperatörer bidrar med operativa miljöer, verkliga krav och praktisk validering."
-        },
-        {
-          "label": "Utbildning",
-          "roles": [
-            "Training"
-          ],
-          "text": "Utbildningsexpertis stödjer överföringen av projektkunskap till praktiska rutiner och slutanvändarnas förmåga."
-        }
-      ],
-      "flow": [
-        {
-          "strong": "FOAS-data",
-          "text": "Detektion och bevis"
-        },
-        {
-          "strong": "FOSMARIN",
-          "text": "Analys och beslutsstöd"
-        },
-        {
-          "strong": "Operatörer och myndigheter",
-          "text": "SOP · CISE · Utredning"
-        }
-      ]
-    },
     "partnerRoles": {
       "Coordinator, Technology Development": "Koordinator, teknikutveckling",
       "Technology Provider": "Teknikleverantör",
@@ -1150,10 +1022,23 @@ const sv = {
     }
   },
   "news": {
+    "events": {
+      "title": "Evenemang",
+      "items": {
+        "fosmarin-kick-off-event-2026": {
+          "status": "Tidigare evenemang",
+          "dateLabel": "06–07 okt. 2026",
+          "title": "FOSMARINs uppstartsmöte",
+          "excerpt": "Konsortiet träffades i Wien för att starta FOSMARIN och diskutera tidiga varningar, delning av larm med myndigheter, dataregistrering och validering till havs.",
+          "location": "Wien · Österrike",
+          "linkLabel": "Utforska projektets forskningsaktiviteter"
+        }
+      }
+    },
     "hero": {
       "eyebrow": "Nyheter",
       "title": "Följ FOSMARIN medan projektet utvecklas.",
-      "intro": "Projektuppdateringar, pressmeddelanden och medier från FOSMARIN — som dokumenterar framsteg från projektstart genom utveckling, validering och demonstration."
+      "intro": "Följ FOSMARINs milstolpar, partnernyheter och evenemang från utveckling till validering och demonstration."
     },
   },
   "resourcesPage": {
@@ -1216,8 +1101,6 @@ const sv = {
     },
     "form": {
       "eyebrow": "Kontaktformulär",
-      "title": "Skicka ett meddelande till oss.",
-      "intro": "Använd formuläret nedan för att kontakta FOSMARIN-konsortiet. Obligatoriska fält är markerade med en asterisk.",
       "labels": {
         "name": "Namn",
         "email": "E-post",

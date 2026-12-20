@@ -5,7 +5,6 @@
   @include pageSections.section-shell;
 }
 
-.technology-dark-fibre,
 .technology-predictive,
 .technology-processing {
   background-color: tokens.$abyss;
@@ -124,127 +123,6 @@
   font-family: tokens.$font-mono, monospace;
   font-size: 11px;
   line-height: 1.4;
-}
-
-/* Dark fibre */
-
-.technology-dark-fibre-image {
-  display: block;
-
-  width: 100%;
-
-  margin: 28px 0 24px;
-
-  border: 1px solid tokens.$line;
-  border-radius: tokens.$radius-default;
-}
-
-.dark-fibre-diagram {
-  display: grid;
-  grid-template-columns: 220px minmax(120px, 1fr) 220px;
-
-  gap: 24px;
-
-  align-items: center;
-
-  margin-bottom: 30px;
-  padding: 36px;
-
-  background-color: tokens.$deep;
-
-  border: 1px solid tokens.$line-strong;
-  border-radius: tokens.$radius-default;
-}
-
-.dark-fibre-endpoint {
-  min-width: 0;
-
-  padding: 22px;
-
-  background-color: tokens.$panel;
-
-  border: 1px solid tokens.$line;
-  border-radius: tokens.$radius-small;
-
-  span {
-    display: block;
-
-    margin-bottom: 8px;
-
-    color: tokens.$cyan;
-
-    font-family: tokens.$font-mono, monospace;
-    font-size: 9px;
-    line-height: 1.4;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-
-  strong {
-    color: tokens.$foam;
-
-    font-family: tokens.$font-display, sans-serif;
-    font-size: 16px;
-    font-weight: 600;
-  }
-}
-
-.dark-fibre-line {
-  position: relative;
-
-  min-width: 0;
-
-  height: 26px;
-
-  &::before {
-    position: absolute;
-
-    top: 12px;
-    right: 0;
-    left: 0;
-
-    height: 3px;
-
-    background-color: tokens.$cyan;
-
-    border-radius: 99px;
-
-    content: '';
-  }
-
-  span {
-    position: absolute;
-
-    top: 8px;
-
-    width: 11px;
-    height: 11px;
-
-    background-color: tokens.$cyan;
-
-    border: 3px solid tokens.$deep;
-    border-radius: 50%;
-
-    &:nth-child(1) {
-      left: 5%;
-    }
-
-    &:nth-child(2) {
-      left: 27%;
-    }
-
-    &:nth-child(3) {
-      left: 49%;
-    }
-
-    &:nth-child(4) {
-      left: 71%;
-    }
-
-    &:nth-child(5) {
-      left: 93%;
-    }
-  }
 }
 
 .technology-highlight {
@@ -856,53 +734,6 @@
 
     &:nth-last-child(-n + 2) {
       border-bottom: 0;
-    }
-  }
-
-  .dark-fibre-diagram {
-    grid-template-columns: 1fr;
-  }
-
-  .dark-fibre-line {
-    min-height: 110px;
-
-    &::before {
-      top: 0;
-      bottom: 0;
-      left: 50%;
-
-      width: 3px;
-      height: auto;
-    }
-
-    span {
-      top: auto;
-      left: calc(50% - 4px);
-
-      &:nth-child(1) {
-        top: 4%;
-        left: calc(50% - 4px);
-      }
-
-      &:nth-child(2) {
-        top: 25%;
-        left: calc(50% - 4px);
-      }
-
-      &:nth-child(3) {
-        top: 47%;
-        left: calc(50% - 4px);
-      }
-
-      &:nth-child(4) {
-        top: 69%;
-        left: calc(50% - 4px);
-      }
-
-      &:nth-child(5) {
-        top: 91%;
-        left: calc(50% - 4px);
-      }
     }
   }
 

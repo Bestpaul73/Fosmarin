@@ -1,29 +1,30 @@
 const de = {
   navigation: {
     '/about': {
-      title: 'Über FOSMARIN',
+      title: 'Über das Projekt',
       sections: {
         'project-overview': 'Projektübersicht',
         'mission-and-vision': 'Mission & Vision',
         objectives: 'Ziele',
+        "research-activities": "Forschungsaktivitäten",
         impact: 'Wirkung',
         'eu-funding': 'EU-Förderung',
         'consortium-at-a-glance':
           'Konsortium im Überblick',
+        'roles-and-contributions':
+          'Rollen & Beiträge',
       },
     },
 
     '/challenge': {
       title: 'Die Herausforderung',
       sections: {
+        'global-context': 'Globaler Kontext',
         'threats-to-subsea-cables':
           'Bedrohungen für Unterseekabel',
-        'global-context': 'Globaler Kontext',
         'current-gaps': 'Aktuelle Defizite',
         'why-action-is-needed':
           'Warum Handeln notwendig ist',
-        'the-cost-of-inaction':
-          'Kosten des Nichthandelns',
         'policy-and-eu-actions':
           'EU-Politik & Maßnahmen',
       },
@@ -51,11 +52,7 @@ const de = {
     '/technology': {
       title: 'Technologie',
       sections: {
-        'fibre-optic-acoustic-sensing':
-          'Faseroptische akustische Sensorik (FOAS)',
         'how-it-works': 'Funktionsweise',
-        'using-dark-fibre-in-existing-cables':
-          'Nutzung unbeschalteter Glasfasern in bestehenden Kabeln',
         'multi-parameter-monitoring':
           'Multiparameter-Überwachung',
         'predictive-analytics-and-ai':
@@ -69,23 +66,12 @@ const de = {
       },
     },
 
-    '/consortium': {
-      title: 'Konsortium',
-      sections: {
-        partners: 'Partner',
-        'partner-map': 'Partnerkarte',
-        'roles-and-contributions':
-          'Rollen & Beiträge',
-        'advisory-board': 'Expertenbeirat',
-        'authorities-and-stakeholders':
-          'Behörden & Interessengruppen',
-      },
-    },
 
     '/news': {
       title: "Neuigkeiten",
       sections: {
-        'latest-news': 'Aktuelle Neuigkeiten',
+        "events": "Veranstaltungen",
+        'latest-news': "Neuigkeiten",
         'press-releases': 'Pressemitteilungen',
         'media-gallery': 'Mediengalerie',
         workshops: 'Workshops',
@@ -107,7 +93,7 @@ const de = {
     },
 
     '/contact': {
-      title: 'Kontakt',
+      title: 'Kontaktieren Sie uns',
       sections: {
         'contact-form': 'Kontaktformular',
         'get-in-touch': 'Kontakt aufnehmen',
@@ -196,19 +182,7 @@ const de = {
     },
 
     heroVisual: {
-      readoutMessages: [
-        'SIGNAL · NORMAL',
-        'SCHIFF ERKANNT · 4,2 km',
-        'ANKERSCHLEPPEN · MARKIERT',
-        'SEISMISCHES EREIGNIS · ERFASST',
-        'SIGNAL · NORMAL',
-      ],
-
-      title:
-        'FOSMARIN-Überwachung von Untersee-Glasfaserkabeln',
-
-      description:
-        'Darstellung eines Untersee-Glasfaserkabels, das ein Schiff, einen schleppenden Anker und seismische Aktivität erkennt.',
+      imageAlt: "Unterseeisches Glasfaserkabel, das durch klares Wasser zu einer Küstenstation führt.",
     },
 
     pillars: {
@@ -275,14 +249,30 @@ const de = {
     },
 
     latestNews: {
-      eyebrow: 'Aktuelle Neuigkeiten',
+      "opensInNewTab": "öffnet sich in einem neuen Tab",
+      eyebrow: "Aktuelle Neuigkeiten",
 
       title:
-        'Begleiten Sie FOSMARIN zum Start des Projekts.',
+        "Verfolgen Sie die Neuigkeiten zum FOSMARIN-Projekt.",
 
       readUpdate: 'Aktuelles lesen',
 
       items: {
+        "additess-maritime-situational-awareness-2026": {
+          "status": "Partnernachricht",
+          "dateLabel": "26. Nov. 2026",
+          "title": "ADDITESS zur maritimen Lageerfassung",
+          "excerpt": "ADDITESS plant, seine Führungs- und Leittechnologie an die Lageerfassung unter Wasser anzupassen, und berichtet über seine Teilnahme am Projektauftakt in Wien.",
+          "location": "ADDITESS",
+          "sourceLabel": "ADDITESS-Nachricht lesen"
+        },
+        "plocan-fosmarin-project-profile": {
+          "status": "Partnerprofil",
+          "title": "FOSMARIN im Projektportfolio von PLOCAN",
+          "excerpt": "PLOCAN stellt die geplante Datenerfassung, Demonstrationen unter Betriebsbedingungen und künftige wissenschaftliche Veröffentlichungen vor.",
+          "location": "PLOCAN",
+          "sourceLabel": "PLOCAN-Projektprofil lesen"
+        },
         "fosmarin-kick-off-meeting-vienna-2026": {
           "status": "Abgeschlossen",
           "dateLabel": "06.–07. Okt. 2026",
@@ -406,6 +396,25 @@ const de = {
         'Ein System entwickeln, testen und einsetzen, das Resilienz und Sicherheit von Unterseeinfrastruktur stärkt, den unterbrechungsfreien Fluss von Ressourcen, Energie und Informationen unterstützt und Betreibern sowie Behörden praktische Werkzeuge zum Schutz der europäischen Konnektivität bereitstellt.',
     },
 
+    "researchActivities": {
+      "title": "Forschungsaktivitäten",
+      "items": {
+        "vessel-activity": {
+          "title": "Schiffsaktivitäten erkennen und bewerten",
+          "text": "Akustische Messungen mit Schiffspositionsdaten, Radar und weiteren Beobachtungen kombinieren, um Aktivitäten rund um Unterseeinfrastruktur zu bewerten.",
+        },
+        "response-coordination": {
+          "title": "Reaktionen koordinieren",
+          "text": "Gemeinsam mit Infrastrukturbetreibern und Seebehörden Verfahren für den Austausch von Warnmeldungen und die Koordinierung operativer Maßnahmen entwickeln.",
+        },
+        "sea-validation": {
+          "title": "Daten auf See erfassen und validieren",
+          "text": "Das Sensorsystem in unterschiedlichen Meeresumgebungen erproben und Referenzdatensätze für die Untersuchung von Vorfällen und die künftige Forschung erstellen.",
+        }
+      },
+      "consortiumLink": "Das Konsortium kennenlernen"
+    },
+
     impact: {
       eyebrow: 'Wirkung',
       title: 'Was FOSMARIN hinterlässt.',
@@ -490,7 +499,7 @@ const de = {
       coordinatorCountry: 'Österreich · AT',
       footer:
         'Entdecken Sie alle Konsortialpartner, ihre Rolle in FOSMARIN und die Expertise, die sie in das Projekt einbringen.',
-      linkLabel: 'Konsortium entdecken',
+      linkLabel: 'Rollen & Beiträge',
     },
   },
 
@@ -666,58 +675,6 @@ const de = {
       "outcomeLabel": "Kontinuierlicher Betrieb",
       "outcomeText": "Zuverlässige, permanente und nahtlose Überwachung ist ein wesentlicher Baustein, um das Risiko zu verringern, dass unbeabsichtigte, absichtliche oder geologische Ereignisse wichtige öffentliche Dienste unterbrechen."
     },
-    "cost": {
-      "eyebrow": "Kosten des Nichthandelns",
-      "title": "Ein einzelner Vorfall kann Wochen Reparaturzeit und erhebliche wirtschaftliche Verluste bedeuten.",
-      "intro": "Schäden an Unterwasserinfrastruktur sind nicht nur ein technisches Problem. Reparaturen können Wochen oder Monate dauern, während die Gesamtkosten eines Ausfalls die eigentliche Reparatur deutlich übersteigen können.",
-      "scenarios": [
-        {
-          "type": "Stromkabel",
-          "facts": [
-            {
-              "value": "€10M–€100M",
-              "label": "Typische Reparaturkosten"
-            },
-            {
-              "value": "≈50 Tage",
-              "label": "Reparaturdauer"
-            },
-            {
-              "value": "€250M",
-              "label": "Geschätzte Gesamtkosten des Ausfalls"
-            }
-          ]
-        },
-        {
-          "type": "Telekommunikationskabel",
-          "facts": [
-            {
-              "value": "≈15 Tage",
-              "label": "Reparaturdauer"
-            },
-            {
-              "value": "€500M",
-              "label": "Geschätzte Gesamtkosten des Ausfalls"
-            }
-          ]
-        },
-        {
-          "type": "Pipelines",
-          "facts": [
-            {
-              "value": "≈6 Monate",
-              "label": "Reparaturdauer"
-            },
-            {
-              "value": "€10B",
-              "label": "Geschätzte Gesamtkosten des Ausfalls"
-            }
-          ]
-        }
-      ],
-      "sourceLabel": "Quellenhinweis",
-      "sourceText": "Die Zahlen stammen aus dem vom Auftraggeber bereitgestellten FOSMARIN-Website-Entwurf, der für Schätzungen zu Reparaturen von Unterseekabeln das International Cable Protection Committee zitiert."
-    },
     "policy": {
       "eyebrow": "Politik & EU-Maßnahmen",
       "title": "Der Schutz von Unterwasserinfrastruktur ist bereits eine europäische politische Priorität.",
@@ -754,7 +711,7 @@ const de = {
       "title": "Von Unterseekabeln bis zur Offshore-Infrastruktur.",
       "intro": "FOSMARIN untersucht, wie faseroptische akustische Sensorik (FOAS), prädiktive Analytik und externe Daten das Lagebewusstsein rund um verschiedene Formen kritischer maritimer und Unterwasserinfrastruktur stärken können."
     },
-    "schemeAlt": "FOSMARIN-Ablauf zur Erkennung und Reaktion auf Bedrohungen für Unterwasserinfrastruktur",
+    "schemeAlt": "Fünf Schritte der FOSMARIN-Bedrohungserkennung: Glasfasersensorik, KI-Signalerkennung, Klassifizierung und Risikobewertung, Frühwarnung und Reaktion der Betreiber.",
     "topics": "Themen",
     "clientInputText": "Dieser Anwendungsfall ist Bestandteil der freigegebenen FOSMARIN-Websitestruktur. Detaillierte Projektinhalte werden ergänzt, sobald sie vom Auftraggeber bereitgestellt oder bestätigt wurden.",
     "items": {
@@ -911,17 +868,6 @@ const de = {
       "title": "Bestehende Glasfaser wird zu einem kontinuierlichen Sensornetz.",
       "intro": "FOSMARIN nutzt faseroptische akustische Sensorik (FOAS), Signalverarbeitung, externe Daten und prädiktive Analytik, um Aktivitäten rund um kritische Unterwasserinfrastruktur zu erkennen, zu verstehen und zu bewerten."
     },
-    "simpleWords": {
-      "badge": "Einfach erklärt",
-      "title": "Stell dir eine sehr, sehr lange Gitarrensaite auf dem Meeresboden vor.",
-      "paragraphs": [
-        "Wenn du sie irgendwo anschlägst — selbst Hunderte Kilometer entfernt — läuft der Schall die gesamte Saite entlang. FOSMARIN hört dieser Saite an jedem einzelnen Meter und jederzeit zu.",
-        "Die „Saite“ ist ein Kabel, das bereits dort liegt und unauffällig Internetdaten überträgt. FOSMARIN schickt einen winzigen Laserlichtimpuls hinein und hört auf das Echo.",
-        "Alles, was das Kabel erschüttert — ein Schiff, ein schleifender Anker oder sogar eine Bodenbewegung — verändert dieses Echo. Ein Computer ermittelt sofort, was das Geräusch verursacht hat, wo es passiert und wie kritisch es ist."
-      ],
-      "visualTitle": "Fasersensorik dargestellt als schwingende Saite",
-      "visualDescription": "Zwei Endpunkte, verbunden durch eine lange Faser, entlang der sich ein animiertes Signal bewegt."
-    },
     "howItWorks": {
       "eyebrow": "So funktioniert es",
       "title": "Vom Lichtimpuls zur Echtzeitwarnung — in vier Schritten.",
@@ -948,34 +894,6 @@ const de = {
           "text": "Ein KI-Modell vergleicht den Fingerabdruck jedes Signals mit dem Normalzustand dieses Meeresbodenabschnitts und markiert reale Gefahren in weniger als einer Sekunde — bei weniger Fehlalarmen."
         }
       ]
-    },
-    "darkFibre": {
-      "eyebrow": "Nutzung unbeschalteter Glasfasern",
-      "title": "Bestehende Kabel werden Teil des Sensorsystems.",
-      "intro": "FOSMARIN ist darauf ausgelegt, verfügbare Glasfasern in bestehender Unterwasserinfrastruktur zu nutzen. Statt ein neues Sensornetz auf dem Meeresboden zu installieren, sendet ein Interrogator Licht durch die Faser und beobachtet Veränderungen des zurückkehrenden Signals.",
-      "onshore": "An Land",
-      "interrogator": "FOAS-Interrogator",
-      "subsea": "Unter Wasser",
-      "existingCable": "Bestehendes Glasfaserkabel",
-      "benefits": [
-        {
-          "number": "01",
-          "title": "Bestehende Infrastruktur",
-          "text": "FOSMARIN nutzt Glasfasern, die bereits in Unterseekabelsystemen installiert sind."
-        },
-        {
-          "number": "02",
-          "title": "Keine neue Hardware am Meeresboden",
-          "text": "Die Sensorfunktion entsteht aus der Faser selbst, statt eine neue Kette von Unterwassersensoren zu installieren."
-        },
-        {
-          "number": "03",
-          "title": "Große Reichweite",
-          "text": "Ein FOAS-Interrogator kann von einem zugänglichen Kabelendpunkt aus große Bereiche entlang des Kabels überwachen."
-        }
-      ],
-      "highlightLabel": "neue Unterwasser-Sensorhardware",
-      "highlightText": "Das Projekt baut auf bereits verlegter Glasfaserinfrastruktur auf."
     },
     "multi": {
       "eyebrow": "Multiparameter-Überwachung",
@@ -1151,17 +1069,6 @@ const de = {
   },
 
   consortium: {
-    "hero": {
-      "eyebrow": "Konsortium",
-      "title": "Europäische Expertise in Sensorik, Forschung, Infrastruktur und maritimer Sicherheit.",
-      "intro": "FOSMARIN vereint 13 Organisationen aus acht Ländern und kombiniert Glasfasertechnologie, Datenwissenschaft, Systemintegration, Infrastrukturbetrieb, Forschung, Ausbildung und Expertise öffentlicher Behörden."
-    },
-    "partners": {
-      "eyebrow": "Partner",
-      "title": "13 Organisationen verbinden Technologie, Forschung, Infrastruktur und öffentliche Behörden.",
-      "intro": "FOSMARIN bündelt die Kompetenzen, die für Entwicklung, Test und Validierung eines praxisnahen Unterwasser-Überwachungssystems erforderlich sind — von faseroptischer Sensorik und Datenwissenschaft bis zu Infrastrukturbetrieb, Integration und Schulung.",
-      "coordinator": "Koordinator"
-    },
     "partnerMap": {
       "eyebrow": "Partnerkarte",
       "title": "Ein europäisches Konsortium in acht Ländern.",
@@ -1210,49 +1117,6 @@ const de = {
       "eyebrow": "Expertenbeirat",
       "title": "Externe Expertise zur Unterstützung des Projekts.",
     },
-    "stakeholders": {
-      "eyebrow": "Behörden & Stakeholder",
-      "title": "Die Technologie wird an den Organisationen ausgerichtet, die sie letztlich einsetzen müssen.",
-      "intro": "FOSMARIN soll Infrastrukturbetreiber und zuständige Sicherheitsbehörden unterstützen. Projektergebnisse sollen in operative Verfahren, Informationsaustausch und nachträgliche Untersuchungen von Vorfällen einfließen.",
-      "groups": [
-        {
-          "label": "Behörde",
-          "roles": [
-            "Authority"
-          ],
-          "text": "Expertise öffentlicher Behörden hilft, Projektergebnisse mit Anforderungen aus Sicherheit, Zivilschutz und Betrieb zu verbinden."
-        },
-        {
-          "label": "Betreiber",
-          "roles": [
-            "Operator",
-            "Operator, Research Partner"
-          ],
-          "text": "Infrastrukturbetreiber bringen operative Umgebungen, reale Anforderungen und praktische Validierung ein."
-        },
-        {
-          "label": "Schulung",
-          "roles": [
-            "Training"
-          ],
-          "text": "Schulungskompetenz unterstützt die Überführung von Projektwissen in praktische Verfahren und Fähigkeiten der Endnutzer."
-        }
-      ],
-      "flow": [
-        {
-          "strong": "FOAS-Daten",
-          "text": "Erkennung & Beweissicherung"
-        },
-        {
-          "strong": "FOSMARIN",
-          "text": "Analyse & Entscheidungsunterstützung"
-        },
-        {
-          "strong": "Betreiber & Behörden",
-          "text": "SOP · CISE · Untersuchung"
-        }
-      ]
-    },
     "partnerRoles": {
       "Coordinator, Technology Development": "Koordination, Technologieentwicklung",
       "Technology Provider": "Technologieanbieter",
@@ -1279,10 +1143,23 @@ const de = {
   },
 
   news: {
+    "events": {
+      "title": "Veranstaltungen",
+      "items": {
+        "fosmarin-kick-off-event-2026": {
+          "status": "Vergangene Veranstaltung",
+          "dateLabel": "06.–07. Okt. 2026",
+          "title": "FOSMARIN-Auftakttreffen",
+          "excerpt": "Das Konsortium traf sich in Wien zum Projektstart und besprach Frühwarnungen, den Austausch von Warnmeldungen mit Behörden, Datenaufzeichnungen und die Validierung auf See.",
+          "location": "Wien · Österreich",
+          "linkLabel": "Forschungsaktivitäten des Projekts entdecken"
+        }
+      }
+    },
     "hero": {
       "eyebrow": "Neuigkeiten",
       "title": "Verfolgen Sie FOSMARIN während der Projektentwicklung.",
-      "intro": "Projektupdates, Pressemitteilungen und Medieninhalte von FOSMARIN dokumentieren den Weg vom Projektstart über Entwicklung und Validierung bis zur Demonstration."
+      "intro": "Verfolgen Sie Meilensteine, Partnernachrichten und Veranstaltungen von FOSMARIN – von der Entwicklung bis zur Validierung und Demonstration."
     },
   },
 
@@ -1347,8 +1224,6 @@ const de = {
     },
     "form": {
       "eyebrow": "Kontaktformular",
-      "title": "Senden Sie uns eine Nachricht.",
-      "intro": "Nutzen Sie das folgende Formular, um das FOSMARIN-Konsortium zu kontaktieren. Pflichtfelder sind mit einem Sternchen gekennzeichnet.",
       "labels": {
         "name": "Name",
         "email": "E-Mail",

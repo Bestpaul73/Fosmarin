@@ -39,7 +39,7 @@ test('SPA navigation updates one JSON-LD script and clears it on 404', async ({ 
   // Читаем JSON напрямую: это содержимое script, а не текст страницы.
   await expect.poll(() => script.textContent()).toContain('AboutPage');
 
-  await page.locator('footer').getByRole('link', { name: 'Contact', exact: true }).click();
+  await page.locator('footer').getByRole('link', { name: 'Contact Us', exact: true }).click();
 
   await expect.poll(() => script.textContent()).toContain('ContactPage');
 

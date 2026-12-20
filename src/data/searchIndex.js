@@ -1,4 +1,4 @@
-import { navigation } from './navigation';
+import { navigation } from './navigation.js';
 
 export function normalizeText(value = '') {
   return String(value)
@@ -42,9 +42,6 @@ function getPageContent(pagePath, translations) {
     case '/technology':
       return translations.technology?.hero;
 
-    case '/consortium':
-      return translations.consortium?.hero;
-
     case '/news':
       return translations.news?.hero;
 
@@ -69,11 +66,15 @@ function getSectionContent(pagePath, sectionId, translations) {
 
         objectives: translations.about?.objectives,
 
+        'research-activities': translations.about?.researchActivities,
+
         impact: translations.about?.impact,
 
         'eu-funding': translations.about?.euFunding,
 
         'consortium-at-a-glance': translations.about?.consortiumGlance,
+
+        'roles-and-contributions': translations.consortium?.roles,
       };
 
       return sectionMap[sectionId];
@@ -89,24 +90,22 @@ function getSectionContent(pagePath, sectionId, translations) {
 
         'why-action-is-needed': translations.challenge?.action,
 
-        'the-cost-of-inaction': translations.challenge?.cost,
-
         'policy-and-eu-actions': translations.challenge?.policy,
       };
 
       return sectionMap[sectionId];
     }
 
-    case '/use-cases':
-      return translations.useCases?.items?.[sectionId];
+    case '/use-cases': {
+      const item = translations.useCases?.items?.[sectionId];
+      if (!item) return null;
+      const { eyebrow, title, intro } = item;
+      return { eyebrow, title, intro };
+    }
 
     case '/technology': {
       const sectionMap = {
-        'fibre-optic-acoustic-sensing': translations.technology?.simpleWords,
-
         'how-it-works': translations.technology?.howItWorks,
-
-        'using-dark-fibre-in-existing-cables': translations.technology?.darkFibre,
 
         'multi-parameter-monitoring': translations.technology?.multi,
 
@@ -122,23 +121,11 @@ function getSectionContent(pagePath, sectionId, translations) {
       return sectionMap[sectionId];
     }
 
-    case '/consortium': {
-      const sectionMap = {
-        partners: translations.consortium?.partners,
-
-        'partner-map': translations.consortium?.partnerMap,
-
-        'roles-and-contributions': translations.consortium?.roles,
-
-        'authorities-and-stakeholders': translations.consortium?.stakeholders,
-      };
-
-      return sectionMap[sectionId];
-    }
-
     case '/news': {
       const sectionMap = {
-        'latest-news': translations.home?.latestNews,
+        'latest-news': translations.home?.latestNews?.items,
+
+        events: translations.news?.events,
 
         'press-releases': translations.common?.underConstruction,
 
@@ -326,5 +313,16 @@ export function buildSearchItems(translations, getLocalizedPath) {
     return [pageItem, ...sectionItems];
   });
 
-  return navigationItems;
+  const mapContent = translations.consortium.partnerMap;
+  const mapItem = {
+    id: 'section-/-partner-map',
+    type: 'section',
+    title: mapContent.eyebrow,
+    parentTitle: 'FOSMARIN',
+    path: getLocalizedPath('/#partner-map'),
+    searchText: createSearchText(mapContent, translations.consortium.countries),
+    searchFragments: createSearchFragments(mapContent),
+  };
+
+  return [mapItem, ...navigationItems];
 }

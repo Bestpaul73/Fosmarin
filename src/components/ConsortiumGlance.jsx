@@ -91,7 +91,7 @@ function ConsortiumGlance({ id }) {
         <Reveal className='consortium-glance-footer'>
           <p>{content.footer}</p>
 
-          <Link className='consortium-glance-link' to={getLocalizedPath('/consortium#partners')}>
+          <Link className='consortium-glance-link' to={getLocalizedPath('/about#roles-and-contributions')}>
             {content.linkLabel}
 
             <span aria-hidden='true'>→</span>

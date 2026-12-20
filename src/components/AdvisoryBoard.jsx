@@ -4,6 +4,8 @@ import { advisoryBoardMembers } from '../data/advisoryBoard';
 
 import { useLanguage } from '../i18n/LanguageContext';
 
+import '../styles/consortium-page.scss';
+
 function AdvisoryBoard({ id }) {
   const { translations } = useLanguage();
 

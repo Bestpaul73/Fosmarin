@@ -1,25 +1,26 @@
 const en = {
   navigation: {
     '/about': {
-      title: 'About Fosmarin',
+      title: 'About',
       sections: {
         'project-overview': 'Project Overview',
         'mission-and-vision': 'Mission & Vision',
         objectives: 'Objectives',
+        "research-activities": "Research activities",
         impact: 'Impact',
         'eu-funding': 'EU Funding',
         'consortium-at-a-glance': 'Consortium at a Glance',
+        'roles-and-contributions': 'Roles & Contributions',
       },
     },
 
     '/challenge': {
       title: 'The Challenge',
       sections: {
-        'threats-to-subsea-cables': 'Threats to Subsea Cables',
         'global-context': 'Global Context',
+        'threats-to-subsea-cables': 'Threats to Subsea Cables',
         'current-gaps': 'Current Gaps',
         'why-action-is-needed': 'Why Action is Needed',
-        'the-cost-of-inaction': 'The Cost of Inaction',
         'policy-and-eu-actions': 'Policy & EU Actions',
       },
     },
@@ -40,9 +41,7 @@ const en = {
     '/technology': {
       title: 'Technology',
       sections: {
-        'fibre-optic-acoustic-sensing': 'Fibre Optic Acoustic Sensing (FOAS)',
         'how-it-works': 'How It Works',
-        'using-dark-fibre-in-existing-cables': 'Using Dark Fibre in Existing Cables',
         'multi-parameter-monitoring': 'Multi-Parameter Monitoring',
         'predictive-analytics-and-ai': 'Predictive Analytics & AI',
         'system-architecture-and-components': 'System Architecture & Components',
@@ -51,21 +50,12 @@ const en = {
       },
     },
 
-    '/consortium': {
-      title: 'Consortium',
-      sections: {
-        partners: 'Partners',
-        'partner-map': 'Partner Map',
-        'roles-and-contributions': 'Roles & Contributions',
-        'advisory-board': 'Expert Advisory Board',
-        'authorities-and-stakeholders': 'Authorities & Stakeholders',
-      },
-    },
 
     '/news': {
       title: 'News',
       sections: {
-        'latest-news': 'Latest News',
+        "events": "Events",
+        'latest-news': "News",
         'press-releases': 'Press Releases',
         'media-gallery': 'Media Gallery',
         workshops: 'Workshops',
@@ -87,7 +77,7 @@ const en = {
     },
 
     '/contact': {
-      title: 'Contact',
+      title: 'Contact Us',
       sections: {
         'contact-form': 'Contact Form',
         'get-in-touch': 'Get in Touch',
@@ -162,18 +152,7 @@ const en = {
     },
 
     heroVisual: {
-      readoutMessages: [
-        'SIGNAL · NOMINAL',
-        'VESSEL DETECTED · 4.2km',
-        'ANCHOR DRAG · FLAGGED',
-        'SEISMIC EVENT · LOGGED',
-        'SIGNAL · NOMINAL',
-      ],
-
-      title: 'FOSMARIN subsea fibre monitoring',
-
-      description:
-        'Illustration of a subsea fibre-optic cable detecting a vessel, a dragging anchor and seismic activity.',
+      imageAlt: "Undersea fibre-optic cable connecting to a coastal station through clear water.",
     },
 
     pillars: {
@@ -224,13 +203,29 @@ const en = {
     },
 
     latestNews: {
-      eyebrow: 'Latest news',
+      "opensInNewTab": "opens in a new tab",
+      eyebrow: "Latest news",
 
-      title: 'Follow FOSMARIN as the project begins.',
+      title: "Follow FOSMARIN project updates.",
 
       readUpdate: 'Read update',
 
       items: {
+        "additess-maritime-situational-awareness-2026": {
+          "status": "Partner update",
+          "dateLabel": "26 Nov 2026",
+          "title": "ADDITESS on maritime situational awareness",
+          "excerpt": "ADDITESS plans to adapt its command-and-control technology to underwater situational awareness and reports on its participation in the Vienna project kick-off.",
+          "location": "ADDITESS",
+          "sourceLabel": "Read the ADDITESS update"
+        },
+        "plocan-fosmarin-project-profile": {
+          "status": "Partner profile",
+          "title": "FOSMARIN in PLOCAN’s project portfolio",
+          "excerpt": "PLOCAN presents the project’s plans for data collection, operational demonstrations and future research publications.",
+          "location": "PLOCAN",
+          "sourceLabel": "Read the PLOCAN project profile"
+        },
         'fosmarin-kick-off-meeting-vienna-2026': {
           status: 'Completed',
           dateLabel: '06–07 Oct 2026',
@@ -335,6 +330,25 @@ const en = {
         'Develop, test and deploy a system that strengthens subsea resilience and security, supports the uninterrupted flow of resources, energy and information, and gives operators and authorities practical tools for protecting European connectivity.',
     },
 
+    "researchActivities": {
+      "title": "Research activities",
+      "items": {
+        "vessel-activity": {
+          "title": "Detect and assess vessel activity",
+          "text": "Combine acoustic measurements with vessel tracking, radar and other observations to evaluate activity around subsea infrastructure.",
+        },
+        "response-coordination": {
+          "title": "Coordinate a response",
+          "text": "Work with infrastructure operators and maritime authorities to develop procedures for sharing alerts and coordinating operational responses.",
+        },
+        "sea-validation": {
+          "title": "Record and validate at sea",
+          "text": "Evaluate the sensing system in different marine environments and assemble reference datasets for incident investigation and future research.",
+        }
+      },
+      "consortiumLink": "Meet the consortium"
+    },
+
     impact: {
       eyebrow: 'Impact',
       title: 'What FOSMARIN leaves behind.',
@@ -407,7 +421,7 @@ const en = {
       coordinatorDescription: 'AIT leads and coordinates the FOSMARIN consortium.',
       coordinatorCountry: 'Austria · AT',
       footer: 'Explore every consortium partner, its role in FOSMARIN and the expertise it contributes to the project.',
-      linkLabel: 'Explore the consortium',
+      linkLabel: 'Roles & Contributions',
     },
   },
 
@@ -593,60 +607,6 @@ const en = {
       outcomeText:
         'Reliable, permanent and seamless monitoring is a key part of reducing the risk that accidental, intentional or geological events interrupt crucial public services.',
     },
-    cost: {
-      eyebrow: 'The cost of inaction',
-      title: 'A single incident can mean weeks of repair and major economic loss.',
-      intro:
-        'Damage to subsea infrastructure is not only a technical problem. Repairs can take weeks or months, while the wider cost of an outage can greatly exceed the physical repair itself.',
-      scenarios: [
-        {
-          type: 'Power cables',
-          facts: [
-            {
-              value: '€10M–€100M',
-              label: 'Typical repair cost',
-            },
-            {
-              value: '≈50 days',
-              label: 'Repair time',
-            },
-            {
-              value: '€250M',
-              label: 'Estimated total outage cost',
-            },
-          ],
-        },
-        {
-          type: 'Telecommunication cables',
-          facts: [
-            {
-              value: '≈15 days',
-              label: 'Repair time',
-            },
-            {
-              value: '€500M',
-              label: 'Estimated total outage cost',
-            },
-          ],
-        },
-        {
-          type: 'Pipelines',
-          facts: [
-            {
-              value: '≈6 months',
-              label: 'Repair time',
-            },
-            {
-              value: '€10B',
-              label: 'Estimated total outage cost',
-            },
-          ],
-        },
-      ],
-      sourceLabel: 'Source note',
-      sourceText:
-        "Figures are reproduced from the client's FOSMARIN website content draft, which cites the International Cable Protection Committee for submarine cable repair estimates.",
-    },
     policy: {
       eyebrow: 'Policy & EU actions',
       title: 'Subsea infrastructure protection is already a European policy priority.',
@@ -685,7 +645,7 @@ const en = {
       intro:
         'FOSMARIN explores how Fibre Optic Acoustic Sensing (FOAS), predictive analytics and external data can strengthen situational awareness around different forms of critical maritime and subsea infrastructure.',
     },
-    schemeAlt: 'FOSMARIN subsea threat detection and response workflow',
+    schemeAlt: 'Five stages of FOSMARIN threat detection: fibre-optic sensing, AI signal detection, classification and risk assessment, early warning, and operator response.',
     topics: 'topics',
     clientInputText:
       'This use case is part of the approved FOSMARIN website structure. Detailed project content will be added when it is provided or confirmed by the client.',
@@ -826,17 +786,6 @@ const en = {
       intro:
         'FOSMARIN uses Fibre Optic Acoustic Sensing (FOAS), signal processing, external data and predictive analytics to detect, understand and assess activity around critical subsea infrastructure.',
     },
-    simpleWords: {
-      badge: 'In simple words',
-      title: 'Imagine a very, very long guitar string lying on the bottom of the sea.',
-      paragraphs: [
-        'If you pluck it anywhere — even hundreds of kilometres away — the sound travels all the way down the string. FOSMARIN listens to that string every single metre, all the time.',
-        'The "string" is a cable that\'s already down there, quietly carrying internet data. FOSMARIN shines a tiny flash of laser light into it and listens to the echo.',
-        'Anything that shakes the cable — a ship, a dragging anchor, even the ground shifting — changes that echo. A computer instantly works out what made the sound, where, and how worried we should be.',
-      ],
-      visualTitle: 'Fibre sensing illustrated as a vibrating string',
-      visualDescription: 'Two endpoints connected by a long fibre with an animated signal travelling between them.',
-    },
     howItWorks: {
       eyebrow: 'How it works',
       title: 'From a flash of light to a real-time alert — in four steps.',
@@ -864,35 +813,6 @@ const en = {
           text: "An AI model compares each sound's fingerprint to what's normal for that stretch of seabed, and flags real threats in under a second — cutting false alarms.",
         },
       ],
-    },
-    darkFibre: {
-      eyebrow: 'Using dark fibre',
-      title: 'Existing cables become part of the sensing system.',
-      intro:
-        'FOSMARIN is designed to use available optical fibre in existing subsea infrastructure. Instead of deploying a new sensor network on the seabed, an interrogator sends light through the fibre and observes how the returning signal changes.',
-      onshore: 'Onshore',
-      interrogator: 'FOAS interrogator',
-      subsea: 'Subsea',
-      existingCable: 'Existing fibre cable',
-      benefits: [
-        {
-          number: '01',
-          title: 'Existing infrastructure',
-          text: 'FOSMARIN uses fibre that is already installed inside subsea cable systems.',
-        },
-        {
-          number: '02',
-          title: 'No new seabed hardware',
-          text: 'The sensing capability is created from the fibre itself rather than by installing a new chain of underwater sensors.',
-        },
-        {
-          number: '03',
-          title: 'Long-range coverage',
-          text: 'A FOAS interrogator can monitor large areas along the cable from an accessible cable endpoint.',
-        },
-      ],
-      highlightLabel: 'new subsea sensing hardware',
-      highlightText: 'The project builds on fibre infrastructure that is already deployed.',
     },
     multi: {
       eyebrow: 'Multi-parameter monitoring',
@@ -1065,19 +985,6 @@ const en = {
   },
 
   consortium: {
-    hero: {
-      eyebrow: 'Consortium',
-      title: 'European expertise across sensing, research, infrastructure and maritime security.',
-      intro:
-        'FOSMARIN brings together 13 organisations from eight countries, combining fibre-optic technology, data science, system integration, infrastructure operation, research, training and public-authority expertise.',
-    },
-    partners: {
-      eyebrow: 'Partners',
-      title: '13 organisations bringing together technology, research, infrastructure and public authorities.',
-      intro:
-        'FOSMARIN combines the expertise required to develop, test and validate a practical subsea monitoring system — from fibre-optic sensing and data science to infrastructure operation, integration and training.',
-      coordinator: 'Coordinator',
-    },
     partnerMap: {
       eyebrow: 'Partner map',
       title: 'A European consortium spanning eight countries.',
@@ -1114,43 +1021,6 @@ const en = {
       eyebrow: 'Expert Advisory Board',
       title: 'External expertise supporting the project.',
     },
-    stakeholders: {
-      eyebrow: 'Authorities & stakeholders',
-      title: 'Technology is developed around the organisations that ultimately need to use it.',
-      intro:
-        'FOSMARIN is intended to support infrastructure operators and relevant security authorities, with project results contributing to operational procedures, information sharing and post-incident investigation.',
-      groups: [
-        {
-          label: 'Authority',
-          roles: ['Authority'],
-          text: 'Public-authority expertise helps connect project results with security, civil-protection and operational requirements.',
-        },
-        {
-          label: 'Operators',
-          roles: ['Operator', 'Operator, Research Partner'],
-          text: 'Infrastructure operators contribute operational environments, real-world requirements and practical validation.',
-        },
-        {
-          label: 'Training',
-          roles: ['Training'],
-          text: 'Training expertise supports the transfer of project knowledge into practical procedures and end-user capability.',
-        },
-      ],
-      flow: [
-        {
-          strong: 'FOAS data',
-          text: 'Detection & evidence',
-        },
-        {
-          strong: 'FOSMARIN',
-          text: 'Analysis & decision support',
-        },
-        {
-          strong: 'Operators & authorities',
-          text: 'SOP · CISE · Investigation',
-        },
-      ],
-    },
     partnerRoles: {
       'Coordinator, Technology Development': 'Coordinator, Technology Development',
       'Technology Provider': 'Technology Provider',
@@ -1177,11 +1047,24 @@ const en = {
   },
 
   news: {
+    "events": {
+      "title": "Events",
+      "items": {
+        "fosmarin-kick-off-event-2026": {
+          "status": "Past event",
+          "dateLabel": "06–07 Oct 2026",
+          "title": "FOSMARIN kick-off meeting",
+          "excerpt": "The consortium met in Vienna to launch FOSMARIN and discuss early warnings, sharing alerts with authorities, data recording and validation at sea.",
+          "location": "Vienna · Austria",
+          "linkLabel": "Explore the project’s research activities"
+        }
+      }
+    },
     hero: {
       eyebrow: 'News',
       title: 'Follow FOSMARIN as the project develops.',
       intro:
-        'Project updates, press releases and media from FOSMARIN — documenting progress from project launch through development, validation and demonstration.',
+        "Follow project milestones, partner news and events as FOSMARIN progresses from development to validation and demonstration.",
     },
   },
 
@@ -1253,8 +1136,6 @@ const en = {
     },
     form: {
       eyebrow: 'Contact form',
-      title: 'Send us a message.',
-      intro: 'Use the form below to contact the FOSMARIN consortium. Required fields are marked with an asterisk.',
       labels: {
         name: 'Name',
         email: 'Email',

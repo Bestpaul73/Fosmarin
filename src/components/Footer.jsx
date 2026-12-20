@@ -34,7 +34,7 @@ function Footer() {
   return (
     <footer className='footer'>
       <div className='footer-inner'>
-        <div className='footer-navigation'>
+        <div className={`footer-navigation${resourcesPage ? '' : ' footer-navigation--compact'}`}>
           <nav className='footer-column' aria-label={translations.footer.aboutNavigation}>
             <h2 className='footer-heading'>{translations.footer.about}</h2>
 
@@ -63,19 +63,21 @@ function Footer() {
             })}
           </nav>
 
-          <nav className='footer-column' aria-label={translations.footer.resourcesNavigation}>
-            <h2 className='footer-heading'>{translations.footer.resources}</h2>
+          {resourcesPage && (
+            <nav className='footer-column' aria-label={translations.footer.resourcesNavigation}>
+              <h2 className='footer-heading'>{translations.footer.resources}</h2>
 
-            {resourceLinks.map((section) => {
-              const sectionTitle = translatedResourcesPage?.sections?.[section.id] ?? section.title;
+              {resourceLinks.map((section) => {
+                const sectionTitle = translatedResourcesPage?.sections?.[section.id] ?? section.title;
 
-              return (
-                <Link key={section.id} to={getLocalizedPath(`/resources#${section.id}`)}>
-                  {sectionTitle}
-                </Link>
-              );
-            })}
-          </nav>
+                return (
+                  <Link key={section.id} to={getLocalizedPath(`/resources#${section.id}`)}>
+                    {sectionTitle}
+                  </Link>
+                );
+              })}
+            </nav>
+          )}
 
           <div className='footer-column'>
             <h2 className='footer-heading'>{translations.footer.followUs}</h2>

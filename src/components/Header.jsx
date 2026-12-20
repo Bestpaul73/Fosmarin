@@ -17,9 +17,9 @@ import '../styles/site-search.scss';
 
 import tokens from '../tokens/tokens.json';
 
-const BREAKPOINT_STANDARD_HEADER = 1360;
+const BREAKPOINT_STANDARD_HEADER = tokens.breakpoints.standardHeader;
 
-const BREAKPOINT_LONG_HEADER = 1520;
+const BREAKPOINT_LONG_HEADER = tokens.breakpoints.longHeader;
 
 const LONG_NAV_LANGUAGES = new Set(['de', 'el', 'da']);
 

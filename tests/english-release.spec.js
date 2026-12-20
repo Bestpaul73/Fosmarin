@@ -1,3 +1,4 @@
+import tokens from '../src/tokens/tokens.json' with { type: 'json' };
 import { test, expect } from '@playwright/test';
 import { navigation } from '../src/data/navigation.js';
 import { availableLanguages, languages } from '../src/i18n/languages.js';
@@ -16,7 +17,7 @@ test.describe('English first release', () => {
       await expect(page.locator('.language-selector')).toHaveCount(0);
       await expect(page.locator('.search-trigger')).toBeVisible();
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-      if (width < 1361) {
+      if (width <= tokens.breakpoints.standardHeader) {
         await page.locator('.menu-toggle').click();
         await expect(page.locator('#primary-navigation')).toBeVisible();
       }

@@ -24,17 +24,23 @@
   display: grid;
 
   // Колонки могут сжиматься независимо от длины слов.
-  grid-template-columns:
+  grid-template-columns: var(--footer-columns,
     minmax(0, 1.2fr)
     minmax(0, 1.2fr)
     minmax(0, 1.2fr)
     minmax(0, 0.8fr)
-    minmax(0, 1fr);
+    minmax(0, 1fr)
+  );
 
   gap: 40px;
   padding-bottom: 48px;
 
   border-bottom: 1px solid tokens.$line;
+}
+
+// Four columns while Resources is unpublished.
+.footer-navigation--compact {
+  --footer-columns: minmax(0, 1.2fr) minmax(0, 1.2fr) minmax(0, 0.8fr) minmax(0, 1fr);
 }
 
 .footer-column {

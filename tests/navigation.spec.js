@@ -1,4 +1,6 @@
-import { languages, getLanguageFromPath } from '../src/i18n/languages.js';
+import tokens from '../src/tokens/tokens.json' with { type: 'json' };
+import { languages, localizePath } from '../src/i18n/languages.js';
+import { navigation } from '../src/data/navigation.js';
 import { test, expect } from '@playwright/test';
 
 const DESKTOP_VIEWPORT = {
@@ -28,7 +30,7 @@ test('desktop: hover opens submenu', async ({ page }) => {
 
   await expect(
     nav.getByRole('link', {
-      name: 'Fibre Optic Acoustic Sensing (FOAS)',
+      name: 'How It Works',
     }),
   ).toBeVisible();
 });
@@ -48,7 +50,7 @@ test('desktop: mouse leave closes submenu', async ({ page }) => {
   });
 
   const firstSubmenuLink = nav.getByRole('link', {
-    name: 'Fibre Optic Acoustic Sensing (FOAS)',
+    name: 'How It Works',
   });
 
   await technologyLink.hover();
@@ -74,7 +76,7 @@ test('keyboard: ArrowDown opens submenu and focuses first link', async ({ page }
   });
 
   const aboutLink = nav.getByRole('link', {
-    name: 'About Fosmarin',
+    name: 'About',
     exact: true,
   });
 
@@ -100,7 +102,7 @@ test('keyboard: ArrowDown and ArrowUp cycle through submenu', async ({ page }) =
   });
 
   const aboutLink = nav.getByRole('link', {
-    name: 'About Fosmarin',
+    name: 'About',
     exact: true,
   });
 
@@ -109,7 +111,7 @@ test('keyboard: ArrowDown and ArrowUp cycle through submenu', async ({ page }) =
   });
 
   const lastSubmenuLink = nav.getByRole('link', {
-    name: 'Consortium at a Glance',
+    name: 'Roles & Contributions',
   });
 
   await aboutLink.focus();
@@ -169,7 +171,7 @@ test('keyboard: Escape closes submenu and returns focus', async ({ page }) => {
   });
 
   const firstSubmenuLink = nav.getByRole('link', {
-    name: 'Threats to Subsea Cables',
+    name: 'Global Context',
   });
 
   await challengeLink.focus();
@@ -199,7 +201,7 @@ test('keyboard: click outside closes submenu', async ({ page }) => {
   });
 
   const firstSubmenuLink = nav.getByRole('link', {
-    name: 'Threats to Subsea Cables',
+    name: 'Global Context',
   });
 
   await challengeLink.focus();
@@ -218,85 +220,28 @@ test('keyboard: click outside closes submenu', async ({ page }) => {
 // HEADER — MOBILE / BREAKPOINT
 //
 
-test('EN 1360px: burger is visible', async ({ page }) => {
-  await page.setViewportSize({
-    width: 1360,
-    height: 800,
-  });
+for (const { code, prefix } of languages) {
+  const breakpoint = ['de', 'el', 'da'].includes(code)
+    ? tokens.breakpoints.longHeader
+    : tokens.breakpoints.standardHeader;
 
-  await page.goto('/');
+  for (const width of [breakpoint, breakpoint + 1]) {
+    const compact = width <= breakpoint;
 
-  const burger = page.getByRole('button', {
-    name: 'Toggle navigation',
-  });
-
-  await expect(burger).toBeVisible();
-
-  await expect(burger).toHaveAttribute('aria-controls', 'primary-navigation');
-});
-
-test('EN 1361px: burger is hidden', async ({ page }) => {
-  await page.setViewportSize({
-    width: 1361,
-    height: 800,
-  });
-
-  await page.goto('/');
-
-  await expect(
-    page.getByRole('button', {
-      name: 'Toggle navigation',
-    }),
-  ).not.toBeVisible();
-});
-
-test('DE 1520px: burger is visible', async ({ page }) => {
-  test.skip(languages.length < 7, 'This scenario requires the full set of published translations.');
-  await page.setViewportSize({
-    width: 1520,
-    height: 800,
-  });
-
-  await page.goto('/de');
-
-  await expect(page.locator('.menu-toggle')).toBeVisible();
-});
-
-test('DE 1521px: burger is hidden', async ({ page }) => {
-  test.skip(languages.length < 7, 'This scenario requires the full set of published translations.');
-  await page.setViewportSize({
-    width: 1521,
-    height: 800,
-  });
-
-  await page.goto('/de');
-
-  await expect(page.locator('.menu-toggle')).not.toBeVisible();
-});
-
-test('EL 1520px: burger is visible', async ({ page }) => {
-  test.skip(languages.length < 7, 'This scenario requires the full set of published translations.');
-  await page.setViewportSize({
-    width: 1520,
-    height: 800,
-  });
-
-  await page.goto('/el');
-
-  await expect(page.locator('.menu-toggle')).toBeVisible();
-});
-
-test('EL 1521px: burger is hidden', async ({ page }) => {
-  test.skip(languages.length < 7, 'This scenario requires the full set of published translations.');
-  await page.setViewportSize({
-    width: 1521,
-    height: 800,
-  });
-
-  await page.goto('/el');
-
-  await expect(page.locator('.menu-toggle')).not.toBeVisible();
-});
+    test(`${code.toUpperCase()} ${width}px: burger is ${compact ? 'visible' : 'hidden'}`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 800 });
+      await page.goto(prefix || '/');
+      const burger = page.locator('.menu-toggle');
+      if (compact) {
+        await expect(burger).toBeVisible();
+        await expect(burger).toHaveAttribute('aria-controls', 'primary-navigation');
+      } else {
+        await expect(burger).toBeHidden();
+        await expect(page.locator('#primary-navigation')).toBeVisible();
+      }
+    });
+  }
+}
 
 test('mobile: burger opens navigation', async ({ page }) => {
   await page.setViewportSize({
@@ -315,7 +260,7 @@ test('mobile: burger opens navigation', async ({ page }) => {
   });
 
   const aboutLink = nav.getByRole('link', {
-    name: 'About Fosmarin',
+    name: 'About',
     exact: true,
   });
 
@@ -347,7 +292,7 @@ test('mobile: submenu toggle opens submenu', async ({ page }) => {
     .click();
 
   const submenuButton = nav.getByRole('button', {
-    name: 'About Fosmarin sections',
+    name: 'About sections',
   });
 
   const firstSubmenuLink = nav.getByRole('link', {
@@ -382,7 +327,7 @@ test('mobile: opening another submenu closes previous one', async ({ page }) => 
     .click();
 
   const aboutButton = nav.getByRole('button', {
-    name: 'About Fosmarin sections',
+    name: 'About sections',
   });
 
   const challengeButton = nav.getByRole('button', {
@@ -394,7 +339,7 @@ test('mobile: opening another submenu closes previous one', async ({ page }) => 
   });
 
   const challengeFirstLink = nav.getByRole('link', {
-    name: 'Threats to Subsea Cables',
+    name: 'Global Context',
   });
 
   await aboutButton.click();
@@ -432,7 +377,7 @@ test.describe('wide touch', () => {
     });
 
     const firstSubmenuLink = nav.getByRole('link', {
-      name: 'Fibre Optic Acoustic Sensing (FOAS)',
+      name: 'How It Works',
     });
 
     await expect(submenuButton).toBeVisible();
@@ -458,7 +403,7 @@ test.describe('wide touch', () => {
     });
 
     const firstSubmenuLink = nav.getByRole('link', {
-      name: 'Fibre Optic Acoustic Sensing (FOAS)',
+      name: 'How It Works',
     });
 
     await submenuButton.tap();
@@ -520,7 +465,7 @@ test('footer: renders all main columns', async ({ page }) => {
     page.getByRole('heading', {
       name: 'Resources',
     }),
-  ).toBeVisible();
+  ).toHaveCount(0);
 
   await expect(
     page.getByRole('heading', {
@@ -952,37 +897,9 @@ const mobileViewports = [
   },
 ];
 
-const mobilePages = [
-  '/',
-  '/about',
-  '/challenge',
-  '/use-cases',
-  '/technology',
-  '/consortium',
-  '/news',
-  '/resources',
-  '/contact',
-
-  '/de',
-  '/de/about',
-  '/de/challenge',
-  '/de/use-cases',
-  '/de/technology',
-  '/de/consortium',
-  '/de/news',
-  '/de/resources',
-  '/de/contact',
-
-  '/es',
-  '/es/about',
-  '/es/challenge',
-  '/es/use-cases',
-  '/es/technology',
-  '/es/consortium',
-  '/es/news',
-  '/es/resources',
-  '/es/contact',
-];
+const mobilePages = languages
+  .filter(({ code }) => ['en', 'de', 'es'].includes(code))
+  .flatMap(({ code }) => ['/', ...navigation.map(({ path }) => path)].map((path) => localizePath(path, code)));
 
 for (const viewport of mobileViewports) {
   test.describe(`mobile overflow: ${viewport.name}`, () => {
@@ -993,7 +910,7 @@ for (const viewport of mobileViewports) {
       },
     });
 
-    for (const path of mobilePages.filter((path) => !/^\/(de|es)(?:\/|$)/.test(path) || getLanguageFromPath(path) !== 'en')) {
+    for (const path of mobilePages) {
       test(`${path} has no horizontal overflow`, async ({ page }) => {
         await page.goto(path);
 

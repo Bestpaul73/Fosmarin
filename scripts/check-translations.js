@@ -1,4 +1,4 @@
-import { defaultLanguage, languages } from '../src/i18n/languages.js';
+import { defaultLanguage, availableLanguages } from '../src/i18n/languages.js';
 
 import en from '../src/i18n/en.js';
 
@@ -9,11 +9,11 @@ const EMPTY_STRING_EXCEPTIONS = new Set([
 
 // Массивы, длина которых может отличаться между языками.
 const FREE_LENGTH_ARRAYS = new Set([
-  // Например: "technology.simpleWords.paragraphs"
+  // Например: "home.hero.paragraphs"
 ]);
 
 // Строковые массивы-идентификаторы: те же элементы, что в EN, без перевода.
-const IDENTIFIER_ARRAYS = new Set(['consortium.roles.groups[].roles', 'consortium.stakeholders.groups[].roles']);
+const IDENTIFIER_ARRAYS = new Set(['consortium.roles.groups[].roles']);
 
 function isPlainObject(value) {
   return value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -193,7 +193,7 @@ function formatIssue(issue) {
 
 const dictionaries = { [defaultLanguage]: en };
 
-for (const { code } of languages) {
+for (const { code } of availableLanguages) {
   if (code === defaultLanguage) {
     continue;
   }
@@ -204,7 +204,7 @@ for (const { code } of languages) {
 
 let failed = false;
 
-for (const { code } of languages) {
+for (const { code } of availableLanguages) {
   if (code === defaultLanguage) {
     continue;
   }
