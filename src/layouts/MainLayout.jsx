@@ -6,8 +6,6 @@ import Seo from '../components/Seo';
 import AccessibilityTools from '../components/AccessibilityTools';
 import ScrollToHash from '../components/ScrollToHash';
 import ScrollToTop from '../components/ScrollToTop';
-import SeasonalSnow from '../components/SeasonalSnow';
-import { seasonalSnowEnabled } from '../data/seasonal';
 
 import '../styles/main-layout.scss';
 
@@ -27,8 +25,6 @@ function MainLayout() {
 
         <Footer />
       </div>
-
-      {seasonalSnowEnabled && <SeasonalSnow />}
 
       <AccessibilityTools />
 

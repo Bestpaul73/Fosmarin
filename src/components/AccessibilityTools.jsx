@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../i18n/LanguageContext';
-import { seasonalSnowEnabled } from '../data/seasonal';
 import '../styles/accessibility-tools.scss';
 
 const COPY = {
@@ -97,16 +96,6 @@ const COPY = {
   ],
 };
 
-const HIDE_SNOW_LABELS = {
-  en: 'Hide snow',
-  de: 'Schnee ausblenden',
-  es: 'Ocultar nieve',
-  da: 'Skjul sne',
-  sv: 'Dölj snö',
-  el: 'Απόκρυψη χιονιού',
-  it: 'Nascondi neve',
-};
-
 const STORAGE_KEY = 'fosmarin-accessibility';
 const MODES = ['default', 'grayscale', 'high', 'negative', 'light'];
 
@@ -115,7 +104,6 @@ const DEFAULTS = {
   mode: 'default',
   underlineLinks: false,
   readableFont: false,
-  hideSnow: false,
 };
 
 function loadSettings() {
@@ -127,7 +115,6 @@ function loadSettings() {
       mode: MODES.includes(saved?.mode) ? saved.mode : 'default',
       underlineLinks: saved?.underlineLinks === true,
       readableFont: saved?.readableFont === true,
-      hideSnow: saved?.hideSnow === true,
     };
   } catch {
     return { ...DEFAULTS };
@@ -183,7 +170,6 @@ export default function AccessibilityTools() {
     root.classList.toggle('a11y-large-text', settings.textSize > 0);
     root.classList.toggle('a11y-underline', settings.underlineLinks);
     root.classList.toggle('a11y-font', settings.readableFont);
-    root.classList.toggle('a11y-hide-snow', settings.hideSnow);
 
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(settings));
@@ -193,7 +179,7 @@ export default function AccessibilityTools() {
 
     return () => {
       delete root.dataset.a11yMode;
-      root.classList.remove('a11y-underline', 'a11y-font', 'a11y-large-text', 'a11y-hide-snow');
+      root.classList.remove('a11y-underline', 'a11y-font', 'a11y-large-text');
     };
   }, [settings]);
 
@@ -414,13 +400,6 @@ export default function AccessibilityTools() {
               <span aria-hidden='true'>Aa</span>
               {labels[8]}
             </button>
-
-            {seasonalSnowEnabled && (
-              <button type='button' aria-pressed={settings.hideSnow} onClick={() => toggle('hideSnow')}>
-                <span aria-hidden='true'>❄︎</span>
-                {HIDE_SNOW_LABELS[language] ?? HIDE_SNOW_LABELS.en}
-              </button>
-            )}
 
             <button type='button' onClick={() => setSettings({ ...DEFAULTS })}>
               <span aria-hidden='true'>↶</span>
