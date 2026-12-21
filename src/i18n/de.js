@@ -155,24 +155,6 @@ const de = {
 
       primaryAction: 'So funktioniert es',
       secondaryAction: 'Projektmission',
-
-      statsLabel:
-        'Wichtige Projektkennzahlen',
-
-      stats: [
-        {
-          value: '≈1 m',
-          label: 'Messauflösung',
-        },
-        {
-          value: '<1 s',
-          label: 'Erkennungslatenz',
-        },
-        {
-          value: '0',
-          label: 'Neue Hardware am Meeresboden',
-        },
-      ],
     },
 
     heroVisual: {

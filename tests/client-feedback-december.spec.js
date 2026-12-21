@@ -18,12 +18,28 @@ for (const { code } of languages) {
       await expect(image).not.toHaveAttribute('alt', '');
       await expect.poll(() => image.evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
       await page.evaluate(() => document.fonts.ready);
-      await expect(page.locator('.hero-visual svg, .hero-readout')).toHaveCount(0);
+      await expect(page.locator('.hero-visual svg, .hero-readout, .hero-stats')).toHaveCount(0);
+      const actions = page.locator('.hero-actions a');
+      await expect(actions).toHaveCount(2);
+      for (const action of await actions.all()) {
+        await expect(action).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
+        await action.hover();
+        await expect(action).toHaveCSS('background-color', 'rgb(78, 242, 209)');
+        await page.mouse.move(0, 0);
+      }
       const copyBox = await page.locator('.hero-copy').boundingBox();
       const imageBox = await image.boundingBox();
       expect(imageBox.width / imageBox.height).toBeCloseTo(1032 / 1280, 2);
-      if (width > 900) expect(imageBox.x).toBeGreaterThan(copyBox.x + copyBox.width);
-      else expect(imageBox.y).toBeGreaterThan(copyBox.y + copyBox.height);
+      if (width > 900) {
+        expect(imageBox.x).toBeGreaterThan(copyBox.x + copyBox.width);
+        const actionsRow = page.locator('.hero-actions');
+        const actionsBox = await actionsRow.boundingBox();
+        const visualBox = await page.locator('.hero-visual').boundingBox();
+        expect(Math.abs(actionsBox.y + actionsBox.height - visualBox.y - visualBox.height)).toBeLessThan(2);
+        await expect(actionsRow).toHaveCSS('justify-content', 'center');
+      } else {
+        expect(imageBox.y).toBeGreaterThan(copyBox.y + copyBox.height);
+      }
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 
       await page.goto(localizePath('/technology', code));

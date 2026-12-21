@@ -129,23 +129,6 @@ const en = {
 
       primaryAction: 'See how it works',
       secondaryAction: 'Project mission',
-
-      statsLabel: 'Key project figures',
-
-      stats: [
-        {
-          value: '≈1 m',
-          label: 'Sensing resolution',
-        },
-        {
-          value: '<1 s',
-          label: 'Detection latency',
-        },
-        {
-          value: '0',
-          label: 'New subsea hardware',
-        },
-      ],
     },
 
     heroVisual: {

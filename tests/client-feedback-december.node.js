@@ -31,6 +31,8 @@ for (const { code, prefix } of availableLanguages) {
   test(`${code}: removed blocks are absent from translations and search`, () => {
     assert.ok(dictionary.home.heroVisual.imageAlt.trim());
     assert.equal('readoutMessages' in dictionary.home.heroVisual, false);
+    assert.ok(!('stats' in dictionary.home.hero));
+    assert.ok(!('statsLabel' in dictionary.home.hero));
     assert.equal('simpleWords' in dictionary.technology, false);
     assert.equal('darkFibre' in dictionary.technology, false);
     for (const key of ['multi', 'architecture', 'processing']) assert.ok(!(key in dictionary.technology));

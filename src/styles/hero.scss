@@ -34,6 +34,10 @@
   position: relative;
   z-index: 2;
 
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+
   min-width: 0;
 }
 
@@ -92,10 +96,11 @@
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
 
-  gap: 14px;
+  gap: 24px;
 
-  margin-bottom: 44px;
+  margin-top: auto;
 }
 
 .hero-button {
@@ -107,6 +112,9 @@
   min-height: 46px;
 
   padding: 0 20px;
+
+  color: tokens.$foam;
+  background-color: transparent;
 
   border: 1px solid tokens.$line-strong;
 
@@ -129,6 +137,10 @@
     transform 0.25s ease;
 
   &:hover {
+    color: #04211c;
+    background-color: #4ef2d1;
+    border-color: #4ef2d1;
+    box-shadow: 0 0 0 6px tokens.$cyan-soft;
     transform: translateY(-1px);
   }
 
@@ -136,90 +148,6 @@
     outline: 2px solid tokens.$cyan;
 
     outline-offset: 4px;
-  }
-}
-
-.hero-button--primary {
-  color: #04211c;
-
-  background-color: tokens.$cyan;
-
-  border-color: tokens.$cyan;
-
-  font-weight: 600;
-
-  &:hover {
-    color: #04211c;
-
-    background-color: #4ef2d1;
-
-    border-color: #4ef2d1;
-
-    box-shadow: 0 0 0 6px tokens.$cyan-soft;
-  }
-}
-
-.hero-button--secondary {
-  color: tokens.$foam;
-
-  background-color: transparent;
-
-  &:hover {
-    color: tokens.$cyan;
-
-    border-color: tokens.$cyan;
-  }
-}
-
-.hero-stats {
-  display: grid;
-
-  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-
-  gap: 28px;
-
-  max-width: 600px;
-
-  margin: 0;
-
-  padding: 22px 0 0;
-
-  list-style: none;
-
-  border-top: 1px solid tokens.$line;
-}
-
-.hero-stat {
-  display: flex;
-
-  flex-direction: column;
-
-  gap: 5px;
-
-  strong {
-    color: tokens.$foam;
-
-    font-family: tokens.$font-display, sans-serif;
-
-    font-size: 24px;
-
-    font-weight: 600;
-
-    line-height: 1.2;
-  }
-
-  span {
-    color: tokens.$mist;
-
-    font-family: tokens.$font-mono, monospace;
-
-    font-size: 11px;
-
-    line-height: 1.45;
-
-    letter-spacing: 0.06em;
-
-    text-transform: uppercase;
   }
 }
 
@@ -281,10 +209,6 @@
 
   .hero-lead {
     font-size: 17px;
-  }
-
-  .hero-stats {
-    gap: 20px;
   }
 }
 
@@ -364,8 +288,6 @@
     grid-template-columns: 1fr;
 
     gap: 12px;
-
-    margin-bottom: 36px;
   }
 
   .hero-button {
@@ -374,30 +296,6 @@
     min-height: 48px;
 
     padding: 0 18px;
-  }
-
-  .hero-stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    gap: 20px 18px;
-
-    max-width: 100%;
-
-    padding-top: 20px;
-  }
-
-  .hero-stat {
-    min-width: 0;
-
-    strong {
-      font-size: 21px;
-    }
-
-    span {
-      font-size: 10px;
-
-      letter-spacing: 0.04em;
-    }
   }
 
   .hero-visual {

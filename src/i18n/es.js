@@ -169,27 +169,6 @@ const es = {
       primaryAction: 'Ver cómo funciona',
       secondaryAction:
         'Misión del proyecto',
-
-      statsLabel:
-        'Principales cifras del proyecto',
-
-      stats: [
-        {
-          value: '≈1 m',
-          label:
-            'Resolución de detección',
-        },
-        {
-          value: '<1 s',
-          label:
-            'Latencia de detección',
-        },
-        {
-          value: '0',
-          label:
-            'Nuevo hardware en el fondo marino',
-        },
-      ],
     },
 
     heroVisual: {

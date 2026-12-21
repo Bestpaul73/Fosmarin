@@ -106,22 +106,7 @@ const it = {
       "titleAfter": " tutto ciò che si trova sopra.",
       "lead": "FOSMARIN trasforma i cavi sottomarini in fibra ottica esistenti in migliaia di punti di ascolto subacquei virtuali, utilizzando Fibre Optic Acoustic Sensing (FOAS) e analisi predittiva per rilevare movimenti delle navi, minacce da ancore, attività sismica e altri eventi critici lungo il percorso del cavo.",
       "primaryAction": "Scopri come funziona",
-      "secondaryAction": "Missione del progetto",
-      "statsLabel": "Dati chiave del progetto",
-      "stats": [
-        {
-          "value": "≈1 m",
-          "label": "Risoluzione di rilevamento"
-        },
-        {
-          "value": "<1 s",
-          "label": "Latenza di rilevamento"
-        },
-        {
-          "value": "0",
-          "label": "Nuovo hardware sottomarino"
-        }
-      ]
+      "secondaryAction": "Missione del progetto"
     },
     "heroVisual": {
       imageAlt: "Cavo sottomarino in fibra ottica che attraversa acque limpide fino a una stazione costiera.",

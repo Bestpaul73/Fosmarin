@@ -106,22 +106,7 @@ const da = {
       "titleAfter": " alt over sig.",
       "lead": "FOSMARIN omdanner eksisterende undersøiske fiberoptiske kabler til tusindvis af virtuelle lyttepunkter under vandet — ved hjælp af Fibre Optic Acoustic Sensing (FOAS) og prædiktiv analyse til at registrere skibsbevægelser, ankertrusler, seismisk aktivitet og andre kritiske hændelser langs kabelruten.",
       "primaryAction": "Se hvordan det fungerer",
-      "secondaryAction": "Projektets mission",
-      "statsLabel": "Vigtige projekttal",
-      "stats": [
-        {
-          "value": "≈1 m",
-          "label": "Måleopløsning"
-        },
-        {
-          "value": "<1 s",
-          "label": "Detektionsforsinkelse"
-        },
-        {
-          "value": "0",
-          "label": "Nyt undersøisk hardware"
-        }
-      ]
+      "secondaryAction": "Projektets mission"
     },
     "heroVisual": {
       imageAlt: "Fiberoptisk søkabel i klart vand med forbindelse til en kyststation.",

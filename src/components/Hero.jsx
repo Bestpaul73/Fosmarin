@@ -29,24 +29,14 @@ function Hero() {
           <p className='hero-lead'>{hero.lead}</p>
 
           <div className='hero-actions'>
-            <Link className='hero-button hero-button--primary' to={getLocalizedPath('/technology#how-it-works')}>
+            <Link className='hero-button' to={getLocalizedPath('/technology#how-it-works')}>
               {hero.primaryAction}
             </Link>
 
-            <Link className='hero-button hero-button--secondary' to={getLocalizedPath('/about#mission-and-vision')}>
+            <Link className='hero-button' to={getLocalizedPath('/about#mission-and-vision')}>
               {hero.secondaryAction}
             </Link>
           </div>
-
-          <ul className='hero-stats' aria-label={hero.statsLabel}>
-            {hero.stats.map((stat) => (
-              <li className='hero-stat' key={stat.label}>
-                <strong>{stat.value}</strong>
-
-                <span>{stat.label}</span>
-              </li>
-            ))}
-          </ul>
         </Reveal>
 
         <HeroVisual />
