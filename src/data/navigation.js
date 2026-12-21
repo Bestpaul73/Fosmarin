@@ -121,20 +121,8 @@ export const navigation = [
         id: 'how-it-works',
       },
       {
-        title: 'Multi-Parameter Monitoring',
-        id: 'multi-parameter-monitoring',
-      },
-      {
         title: 'Predictive Analytics & AI',
         id: 'predictive-analytics-and-ai',
-      },
-      {
-        title: 'System Architecture & Components',
-        id: 'system-architecture-and-components',
-      },
-      {
-        title: 'Data Processing & Algorithms',
-        id: 'data-processing-and-algorithms',
       },
       {
         title: 'Integration, Interoperability & Security',

@@ -1,7 +1,10 @@
 import { test, expect } from '@playwright/test';
 import { availableLanguages, languages, localizePath } from '../src/i18n/languages.js';
 
-const removedIds = ['fibre-optic-acoustic-sensing', 'using-dark-fibre-in-existing-cables'];
+const removedIds = [
+  'fibre-optic-acoustic-sensing', 'using-dark-fibre-in-existing-cables',
+  'multi-parameter-monitoring', 'system-architecture-and-components', 'data-processing-and-algorithms',
+];
 
 for (const { code } of languages) {
   for (const width of [320, 393, 1440, 1920]) {
@@ -32,6 +35,10 @@ for (const { code } of languages) {
       await expect(page.locator('.site-main img[src*="sea1"]')).toHaveCount(0);
       await expect(page.locator('#how-it-works')).toHaveCount(1);
       await expect(page.locator('#integration-interoperability-and-security')).toHaveCount(1);
+      await expect(page.locator('.technology-highlight--data')).toHaveCount(1);
+      const datasets = page.locator('#predictive-analytics-and-ai .technology-highlight--data');
+      await expect(datasets).toBeVisible();
+      await expect(datasets.locator('strong')).toHaveText('10');
       await page.locator('.search-trigger').click();
       await page.getByRole('searchbox').fill('FOAS');
       await expect(page.locator('.site-search-result').first()).toBeVisible();

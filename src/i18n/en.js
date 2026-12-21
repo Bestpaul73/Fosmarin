@@ -42,10 +42,7 @@ const en = {
       title: 'Technology',
       sections: {
         'how-it-works': 'How It Works',
-        'multi-parameter-monitoring': 'Multi-Parameter Monitoring',
         'predictive-analytics-and-ai': 'Predictive Analytics & AI',
-        'system-architecture-and-components': 'System Architecture & Components',
-        'data-processing-and-algorithms': 'Data Processing & Algorithms',
         'integration-interoperability-and-security': 'Integration, Interoperability & Security',
       },
     },
@@ -814,37 +811,6 @@ const en = {
         },
       ],
     },
-    multi: {
-      eyebrow: 'Multi-parameter monitoring',
-      title: 'One event can be understood through several layers of information.',
-      intro:
-        'FOSMARIN does not rely on a single signal value. FOAS measurements can be transformed into signal features and higher-level information, then combined with external reference sources to build a more useful operational picture.',
-      layers: [
-        {
-          label: 'Raw signal',
-          title: 'Strain rate',
-          text: 'The fibre responds to mechanical disturbances and vibration along the cable.',
-        },
-        {
-          label: 'Signal features',
-          title: 'Spectral energy',
-          text: 'The signal can be analysed in the frequency domain to reveal characteristic patterns.',
-        },
-        {
-          label: 'Derived information',
-          title: 'Higher-level features',
-          text: 'Processed FOAS information provides a richer description of detected activity.',
-        },
-        {
-          label: 'External context',
-          title: 'Reference data',
-          text: 'Sources such as AIS can add vessel identity, position and movement context.',
-        },
-      ],
-      flowLabel: 'Data fusion',
-      flowText:
-        'Multiple signal features and external context can be combined before classification, tracking and prediction.',
-    },
     predictive: {
       eyebrow: 'Predictive analytics & AI',
       title: 'The goal is not only to detect an incident — but to recognise risk before damage occurs.',
@@ -872,83 +838,6 @@ const en = {
       copyText:
         'A threat may develop over time. By analysing FOAS signals together with contextual data, FOSMARIN aims to flag risks early enough for an operator or authority to respond.',
       capabilities: ['Classification', 'Identification', 'Tracking', 'Behaviour analysis', 'Threat prediction'],
-    },
-    architecture: {
-      eyebrow: 'System architecture & components',
-      title: 'From a vibration on the seabed to information an operator can act on.',
-      intro:
-        'FOSMARIN connects fibre sensing, processing, contextual information and predictive analytics into one operational chain.',
-      ariaLabel: 'FOSMARIN system processing flow',
-      items: [
-        {
-          number: '01',
-          title: 'Subsea fibre',
-          text: 'Existing fibre-optic infrastructure acts as the sensing medium.',
-        },
-        {
-          number: '02',
-          title: 'FOAS interrogator',
-          text: 'Laser pulses are transmitted into the fibre and the returning light is measured.',
-        },
-        {
-          number: '03',
-          title: 'Signal processing',
-          text: 'Raw measurements are transformed into useful acoustic and signal features.',
-        },
-        {
-          number: '04',
-          title: 'Data fusion',
-          text: 'FOAS information is combined with external sources such as AIS.',
-        },
-        {
-          number: '05',
-          title: 'Analytics',
-          text: 'Algorithms classify, identify, track and assess detected activity.',
-        },
-        {
-          number: '06',
-          title: 'Operational interface',
-          text: 'Results are delivered to operators and relevant authorities.',
-        },
-      ],
-    },
-    processing: {
-      eyebrow: 'Data processing & algorithms',
-      title: 'Raw fibre measurements become structured operational information.',
-      intro:
-        'The useful output of FOAS is created through a processing chain: measurements are transformed, correlated and interpreted so that events can be classified and tracked rather than presented as raw signal alone.',
-      stages: [
-        {
-          number: '01',
-          title: 'Acquire',
-          text: 'Continuous FOAS measurements are collected along the monitored fibre.',
-        },
-        {
-          number: '02',
-          title: 'Extract',
-          text: 'Signal processing derives useful characteristics such as spectral information and higher-level features.',
-        },
-        {
-          number: '03',
-          title: 'Fuse',
-          text: 'FOAS information is correlated with reference and external data sources.',
-        },
-        {
-          number: '04',
-          title: 'Classify',
-          text: 'Algorithms distinguish relevant activities and event types.',
-        },
-        {
-          number: '05',
-          title: 'Track',
-          text: 'Detected activity can be followed over time and along the monitored area.',
-        },
-        {
-          number: '06',
-          title: 'Predict',
-          text: 'Behaviour analysis supports risk assessment and predictive warning.',
-        },
-      ],
       highlightLabel: 'planned FOAS datasets',
       highlightText:
         'FOSMARIN plans to release datasets from generated threat scenarios and long-term monitoring to support future tracking, classification and prediction research.',

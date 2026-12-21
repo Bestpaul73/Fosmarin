@@ -53,14 +53,8 @@ const de = {
       title: 'Technologie',
       sections: {
         'how-it-works': 'Funktionsweise',
-        'multi-parameter-monitoring':
-          'Multiparameter-Überwachung',
         'predictive-analytics-and-ai':
           'Prädiktive Analytik & KI',
-        'system-architecture-and-components':
-          'Systemarchitektur & Komponenten',
-        'data-processing-and-algorithms':
-          'Datenverarbeitung & Algorithmen',
         'integration-interoperability-and-security':
           'Integration, Interoperabilität & Sicherheit',
       },
@@ -895,35 +889,6 @@ const de = {
         }
       ]
     },
-    "multi": {
-      "eyebrow": "Multiparameter-Überwachung",
-      "title": "Ein Ereignis lässt sich über mehrere Informationsebenen verstehen.",
-      "intro": "FOSMARIN stützt sich nicht auf einen einzelnen Signalwert. FOAS-Messungen können in Signalmerkmale und höherwertige Informationen umgewandelt und anschließend mit externen Referenzquellen kombiniert werden, um ein nützlicheres operatives Lagebild zu erzeugen.",
-      "layers": [
-        {
-          "label": "Rohsignal",
-          "title": "Dehnrate",
-          "text": "Die Faser reagiert auf mechanische Störungen und Vibrationen entlang des Kabels."
-        },
-        {
-          "label": "Signalmerkmale",
-          "title": "Spektralenergie",
-          "text": "Das Signal kann im Frequenzbereich analysiert werden, um charakteristische Muster sichtbar zu machen."
-        },
-        {
-          "label": "Abgeleitete Information",
-          "title": "Höherwertige Merkmale",
-          "text": "Verarbeitete FOAS-Informationen liefern eine reichhaltigere Beschreibung erkannter Aktivitäten."
-        },
-        {
-          "label": "Externer Kontext",
-          "title": "Referenzdaten",
-          "text": "Quellen wie AIS können Angaben zu Identität, Position und Bewegung von Schiffen ergänzen."
-        }
-      ],
-      "flowLabel": "Datenfusion",
-      "flowText": "Mehrere Signalmerkmale und externer Kontext können vor Klassifikation, Verfolgung und Vorhersage zusammengeführt werden."
-    },
     "predictive": {
       "eyebrow": "Prädiktive Analytik & KI",
       "title": "Ziel ist nicht nur, einen Vorfall zu erkennen — sondern Risiken zu erkennen, bevor Schäden entstehen.",
@@ -954,84 +919,9 @@ const de = {
         "Verfolgung",
         "Verhaltensanalyse",
         "Gefahrenprognose"
-      ]
-    },
-    "architecture": {
-      "eyebrow": "Systemarchitektur & Komponenten",
-      "title": "Von einer Vibration am Meeresboden zu Informationen, auf die Betreiber reagieren können.",
-      "intro": "FOSMARIN verbindet Fasersensorik, Verarbeitung, Kontextinformationen und prädiktive Analytik zu einer durchgängigen operativen Kette.",
-      "ariaLabel": "FOSMARIN-Systemverarbeitung",
-      "items": [
-        {
-          "number": "01",
-          "title": "Unterwasser-Glasfaser",
-          "text": "Bestehende Glasfaserinfrastruktur dient als Sensormedium."
-        },
-        {
-          "number": "02",
-          "title": "FOAS-Interrogator",
-          "text": "Laserimpulse werden in die Faser gesendet und das zurückkehrende Licht wird gemessen."
-        },
-        {
-          "number": "03",
-          "title": "Signalverarbeitung",
-          "text": "Rohmessungen werden in nutzbare akustische und Signalmerkmale umgewandelt."
-        },
-        {
-          "number": "04",
-          "title": "Datenfusion",
-          "text": "FOAS-Informationen werden mit externen Quellen wie AIS kombiniert."
-        },
-        {
-          "number": "05",
-          "title": "Analytik",
-          "text": "Algorithmen klassifizieren, identifizieren, verfolgen und bewerten erkannte Aktivitäten."
-        },
-        {
-          "number": "06",
-          "title": "Operative Schnittstelle",
-          "text": "Ergebnisse werden Betreibern und zuständigen Behörden bereitgestellt."
-        }
-      ]
-    },
-    "processing": {
-      "eyebrow": "Datenverarbeitung & Algorithmen",
-      "title": "Rohmessungen aus der Faser werden zu strukturierten operativen Informationen.",
-      "intro": "Der nutzbare FOAS-Output entsteht durch eine Verarbeitungskette: Messungen werden transformiert, korreliert und interpretiert, damit Ereignisse klassifiziert und verfolgt werden können, statt nur als Rohsignal dargestellt zu werden.",
-      "stages": [
-        {
-          "number": "01",
-          "title": "Erfassen",
-          "text": "Kontinuierliche FOAS-Messungen werden entlang der überwachten Faser gesammelt."
-        },
-        {
-          "number": "02",
-          "title": "Extrahieren",
-          "text": "Die Signalverarbeitung leitet nützliche Merkmale wie Spektralinformationen und höherwertige Features ab."
-        },
-        {
-          "number": "03",
-          "title": "Zusammenführen",
-          "text": "FOAS-Informationen werden mit Referenz- und externen Datenquellen korreliert."
-        },
-        {
-          "number": "04",
-          "title": "Klassifizieren",
-          "text": "Algorithmen unterscheiden relevante Aktivitäten und Ereignistypen."
-        },
-        {
-          "number": "05",
-          "title": "Verfolgen",
-          "text": "Erkannte Aktivitäten können über die Zeit und entlang des überwachten Bereichs verfolgt werden."
-        },
-        {
-          "number": "06",
-          "title": "Vorhersagen",
-          "text": "Verhaltensanalyse unterstützt Risikobewertung und prädiktive Warnung."
-        }
       ],
       "highlightLabel": "geplante FOAS-Datensätze",
-      "highlightText": "FOSMARIN plant, Datensätze aus erzeugten Bedrohungsszenarien und Langzeitüberwachung bereitzustellen, um künftige Forschung zu Verfolgung, Klassifikation und Vorhersage zu unterstützen."
+      "highlightText": "FOSMARIN plant, Datensätze aus erzeugten Bedrohungsszenarien und Langzeitüberwachung bereitzustellen, um künftige Forschung zu Verfolgung, Klassifikation und Vorhersage zu unterstützen.",
     },
     "integration": {
       "eyebrow": "Integration, Interoperabilität & Sicherheit",

@@ -107,13 +107,7 @@ function getSectionContent(pagePath, sectionId, translations) {
       const sectionMap = {
         'how-it-works': translations.technology?.howItWorks,
 
-        'multi-parameter-monitoring': translations.technology?.multi,
-
         'predictive-analytics-and-ai': translations.technology?.predictive,
-
-        'system-architecture-and-components': translations.technology?.architecture,
-
-        'data-processing-and-algorithms': translations.technology?.processing,
 
         'integration-interoperability-and-security': translations.technology?.integration,
       };

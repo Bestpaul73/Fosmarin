@@ -39,10 +39,7 @@ const it = {
       "title": "Tecnologia",
       "sections": {
         "how-it-works": "Come funziona",
-        "multi-parameter-monitoring": "Monitoraggio multiparametrico",
         "predictive-analytics-and-ai": "Analisi predittiva e IA",
-        "system-architecture-and-components": "Architettura e componenti del sistema",
-        "data-processing-and-algorithms": "Elaborazione dati e algoritmi",
         "integration-interoperability-and-security": "Integrazione, interoperabilità e sicurezza"
       }
     },
@@ -776,35 +773,6 @@ const it = {
         }
       ]
     },
-    "multi": {
-      "eyebrow": "Monitoraggio multiparametrico",
-      "title": "Un evento può essere compreso attraverso più livelli di informazione.",
-      "intro": "FOSMARIN non si basa su un singolo valore di segnale. Le misure FOAS possono essere trasformate in caratteristiche del segnale e informazioni di livello superiore, quindi combinate con fonti di riferimento esterne per creare un quadro operativo più utile.",
-      "layers": [
-        {
-          "label": "Segnale grezzo",
-          "title": "Velocità di deformazione",
-          "text": "La fibra reagisce a perturbazioni meccaniche e vibrazioni lungo il cavo."
-        },
-        {
-          "label": "Caratteristiche del segnale",
-          "title": "Energia spettrale",
-          "text": "Il segnale può essere analizzato nel dominio della frequenza per rivelare schemi caratteristici."
-        },
-        {
-          "label": "Informazioni derivate",
-          "title": "Caratteristiche di livello superiore",
-          "text": "Le informazioni FOAS elaborate forniscono una descrizione più ricca dell'attività rilevata."
-        },
-        {
-          "label": "Contesto esterno",
-          "title": "Dati di riferimento",
-          "text": "Fonti come AIS possono aggiungere informazioni su identità, posizione e movimento della nave."
-        }
-      ],
-      "flowLabel": "Fusione dei dati",
-      "flowText": "Più caratteristiche del segnale e il contesto esterno possono essere combinati prima di classificazione, tracciamento e previsione."
-    },
     "predictive": {
       "eyebrow": "Analisi predittiva e IA",
       "title": "L'obiettivo non è solo rilevare un incidente, ma riconoscere il rischio prima che si verifichi un danno.",
@@ -835,84 +803,9 @@ const it = {
         "Tracciamento",
         "Analisi del comportamento",
         "Previsione delle minacce"
-      ]
-    },
-    "architecture": {
-      "eyebrow": "Architettura e componenti del sistema",
-      "title": "Da una vibrazione sul fondale a informazioni su cui un operatore può agire.",
-      "intro": "FOSMARIN collega rilevamento in fibra, elaborazione, informazioni contestuali e analisi predittiva in un'unica catena operativa.",
-      "ariaLabel": "Flusso di elaborazione del sistema FOSMARIN",
-      "items": [
-        {
-          "number": "01",
-          "title": "Fibra sottomarina",
-          "text": "L'infrastruttura in fibra ottica esistente funge da mezzo di rilevamento."
-        },
-        {
-          "number": "02",
-          "title": "Interrogatore FOAS",
-          "text": "Impulsi laser vengono trasmessi nella fibra e viene misurata la luce di ritorno."
-        },
-        {
-          "number": "03",
-          "title": "Elaborazione del segnale",
-          "text": "Le misure grezze vengono trasformate in caratteristiche acustiche e di segnale utili."
-        },
-        {
-          "number": "04",
-          "title": "Fusione dei dati",
-          "text": "Le informazioni FOAS vengono combinate con fonti esterne come AIS."
-        },
-        {
-          "number": "05",
-          "title": "Analisi",
-          "text": "Gli algoritmi classificano, identificano, tracciano e valutano l'attività rilevata."
-        },
-        {
-          "number": "06",
-          "title": "Interfaccia operativa",
-          "text": "I risultati vengono forniti agli operatori e alle autorità competenti."
-        }
-      ]
-    },
-    "processing": {
-      "eyebrow": "Elaborazione dati e algoritmi",
-      "title": "Le misure grezze della fibra diventano informazioni operative strutturate.",
-      "intro": "L'output utile di FOAS nasce attraverso una catena di elaborazione: le misure vengono trasformate, correlate e interpretate affinché gli eventi possano essere classificati e tracciati invece di essere presentati solo come segnale grezzo.",
-      "stages": [
-        {
-          "number": "01",
-          "title": "Acquisire",
-          "text": "Le misure FOAS continue vengono raccolte lungo la fibra monitorata."
-        },
-        {
-          "number": "02",
-          "title": "Estrarre",
-          "text": "L'elaborazione del segnale ricava caratteristiche utili come informazioni spettrali e caratteristiche di livello superiore."
-        },
-        {
-          "number": "03",
-          "title": "Fondere",
-          "text": "Le informazioni FOAS vengono correlate con dati di riferimento e fonti esterne."
-        },
-        {
-          "number": "04",
-          "title": "Classificare",
-          "text": "Gli algoritmi distinguono attività rilevanti e tipi di evento."
-        },
-        {
-          "number": "05",
-          "title": "Tracciare",
-          "text": "L'attività rilevata può essere seguita nel tempo e lungo l'area monitorata."
-        },
-        {
-          "number": "06",
-          "title": "Prevedere",
-          "text": "L'analisi del comportamento supporta la valutazione del rischio e l'allerta predittiva."
-        }
       ],
       "highlightLabel": "dataset FOAS pianificati",
-      "highlightText": "FOSMARIN prevede di pubblicare dataset provenienti da scenari di minaccia generati e monitoraggio a lungo termine per supportare future ricerche su tracciamento, classificazione e previsione."
+      "highlightText": "FOSMARIN prevede di pubblicare dataset provenienti da scenari di minaccia generati e monitoraggio a lungo termine per supportare future ricerche su tracciamento, classificazione e previsione.",
     },
     "integration": {
       "eyebrow": "Integrazione, interoperabilità e sicurezza",

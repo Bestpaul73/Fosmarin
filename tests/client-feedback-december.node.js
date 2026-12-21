@@ -4,14 +4,16 @@ import { navigation } from '../src/data/navigation.js';
 import { buildSearchItems } from '../src/data/searchIndex.js';
 import { availableLanguages, enabledLanguageCodes } from '../src/i18n/languages.js';
 
-const removedIds = ['fibre-optic-acoustic-sensing', 'using-dark-fibre-in-existing-cables'];
+const removedIds = [
+  'fibre-optic-acoustic-sensing', 'using-dark-fibre-in-existing-cables',
+  'multi-parameter-monitoring', 'system-architecture-and-components', 'data-processing-and-algorithms',
+];
 const expectedSections = [
-  'how-it-works', 'multi-parameter-monitoring', 'predictive-analytics-and-ai',
-  'system-architecture-and-components', 'data-processing-and-algorithms',
+  'how-it-works', 'predictive-analytics-and-ai',
   'integration-interoperability-and-security',
 ];
 
-test('Technology retains its other six sections in order', () => {
+test('Technology retains three approved sections in order', () => {
   assert.deepEqual(navigation.find(({ path }) => path === '/technology').sections.map(({ id }) => id), expectedSections);
 });
 
@@ -31,12 +33,18 @@ for (const { code, prefix } of availableLanguages) {
     assert.equal('readoutMessages' in dictionary.home.heroVisual, false);
     assert.equal('simpleWords' in dictionary.technology, false);
     assert.equal('darkFibre' in dictionary.technology, false);
+    for (const key of ['multi', 'architecture', 'processing']) assert.ok(!(key in dictionary.technology));
+    assert.ok(dictionary.technology.predictive.highlightLabel.trim());
+    assert.ok(dictionary.technology.predictive.highlightText.trim());
     const labels = dictionary.navigation['/technology'].sections;
     assert.deepEqual(Object.keys(labels), expectedSections);
     for (const id of removedIds) assert.equal(id in labels, false);
     const items = buildSearchItems(dictionary, (path) => `${prefix}${path}`);
     for (const id of removedIds) assert.equal(items.some((item) => item.path.endsWith(`#${id}`)), false);
-    assert.equal(items.filter((item) => item.type === 'section' && item.path.startsWith(`${prefix}/technology#`)).length, 6);
+    const sections = items.filter((item) => item.type === 'section' && item.path.startsWith(`${prefix}/technology#`));
+    assert.deepEqual(sections.map(({ path }) => path.split('#')[1]), expectedSections);
+    assert.ok(sections[1].searchFragments.includes(dictionary.technology.predictive.highlightLabel));
+    assert.ok(sections[1].searchFragments.includes(dictionary.technology.predictive.highlightText));
   });
 }
 

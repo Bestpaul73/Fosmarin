@@ -41,6 +41,14 @@ function PredictiveAnalytics({ id }) {
             ))}
           </ul>
         </Reveal>
+
+        <Reveal className='technology-highlight technology-highlight--data'>
+          <strong>10</strong>
+          <div>
+            <span>{copy.highlightLabel}</span>
+            <p>{copy.highlightText}</p>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

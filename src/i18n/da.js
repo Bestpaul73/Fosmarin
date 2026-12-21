@@ -39,10 +39,7 @@ const da = {
       "title": "Teknologi",
       "sections": {
         "how-it-works": "Sådan fungerer det",
-        "multi-parameter-monitoring": "Multiparameter-overvågning",
         "predictive-analytics-and-ai": "Prædiktiv analyse og AI",
-        "system-architecture-and-components": "Systemarkitektur og komponenter",
-        "data-processing-and-algorithms": "Databehandling og algoritmer",
         "integration-interoperability-and-security": "Integration, interoperabilitet og sikkerhed"
       }
     },
@@ -776,35 +773,6 @@ const da = {
         }
       ]
     },
-    "multi": {
-      "eyebrow": "Multiparameter-overvågning",
-      "title": "En hændelse kan forstås gennem flere lag af information.",
-      "intro": "FOSMARIN baserer sig ikke på én enkelt signalværdi. FOAS-målinger kan omdannes til signalegenskaber og information på højere niveau og derefter kombineres med eksterne referencekilder for at skabe et mere nyttigt operationelt billede.",
-      "layers": [
-        {
-          "label": "Råsignal",
-          "title": "Deformationshastighed",
-          "text": "Fiberen reagerer på mekaniske forstyrrelser og vibrationer langs kablet."
-        },
-        {
-          "label": "Signalegenskaber",
-          "title": "Spektral energi",
-          "text": "Signalet kan analyseres i frekvensdomænet for at afsløre karakteristiske mønstre."
-        },
-        {
-          "label": "Afledt information",
-          "title": "Egenskaber på højere niveau",
-          "text": "Behandlede FOAS-oplysninger giver en mere detaljeret beskrivelse af registreret aktivitet."
-        },
-        {
-          "label": "Ekstern kontekst",
-          "title": "Referencedata",
-          "text": "Kilder som AIS kan tilføje kontekst om fartøjets identitet, position og bevægelse."
-        }
-      ],
-      "flowLabel": "Datafusion",
-      "flowText": "Flere signalegenskaber og ekstern kontekst kan kombineres før klassifikation, sporing og prognoser."
-    },
     "predictive": {
       "eyebrow": "Prædiktiv analyse og AI",
       "title": "Målet er ikke kun at registrere en hændelse — men at genkende risiko, før der opstår skade.",
@@ -835,84 +803,9 @@ const da = {
         "Sporing",
         "Adfærdsanalyse",
         "Trusselsprognose"
-      ]
-    },
-    "architecture": {
-      "eyebrow": "Systemarkitektur og komponenter",
-      "title": "Fra en vibration på havbunden til information, en operatør kan handle på.",
-      "intro": "FOSMARIN forbinder fibersensing, behandling, kontekstuelle oplysninger og prædiktiv analyse i én operationel kæde.",
-      "ariaLabel": "FOSMARIN-systemets behandlingsflow",
-      "items": [
-        {
-          "number": "01",
-          "title": "Undersøisk fiber",
-          "text": "Eksisterende fiberoptisk infrastruktur fungerer som sensormedium."
-        },
-        {
-          "number": "02",
-          "title": "FOAS-interrogator",
-          "text": "Laserimpulser sendes ind i fiberen, og det tilbagevendende lys måles."
-        },
-        {
-          "number": "03",
-          "title": "Signalbehandling",
-          "text": "Rå målinger omdannes til nyttige akustiske egenskaber og signalegenskaber."
-        },
-        {
-          "number": "04",
-          "title": "Datafusion",
-          "text": "FOAS-oplysninger kombineres med eksterne kilder som AIS."
-        },
-        {
-          "number": "05",
-          "title": "Analyse",
-          "text": "Algoritmer klassificerer, identificerer, sporer og vurderer registreret aktivitet."
-        },
-        {
-          "number": "06",
-          "title": "Operationel grænseflade",
-          "text": "Resultater leveres til operatører og relevante myndigheder."
-        }
-      ]
-    },
-    "processing": {
-      "eyebrow": "Databehandling og algoritmer",
-      "title": "Rå fibermålinger bliver til struktureret operationel information.",
-      "intro": "Det nyttige output fra FOAS skabes gennem en behandlingskæde: målinger omdannes, korreleres og fortolkes, så hændelser kan klassificeres og spores i stedet for kun at blive præsenteret som rå signaler.",
-      "stages": [
-        {
-          "number": "01",
-          "title": "Indsaml",
-          "text": "Kontinuerlige FOAS-målinger indsamles langs den overvågede fiber."
-        },
-        {
-          "number": "02",
-          "title": "Udtræk",
-          "text": "Signalbehandling udleder nyttige egenskaber som spektral information og egenskaber på højere niveau."
-        },
-        {
-          "number": "03",
-          "title": "Flet",
-          "text": "FOAS-oplysninger korreleres med reference- og eksterne datakilder."
-        },
-        {
-          "number": "04",
-          "title": "Klassificér",
-          "text": "Algoritmer skelner mellem relevante aktiviteter og hændelsestyper."
-        },
-        {
-          "number": "05",
-          "title": "Spor",
-          "text": "Registreret aktivitet kan følges over tid og langs det overvågede område."
-        },
-        {
-          "number": "06",
-          "title": "Forudsig",
-          "text": "Adfærdsanalyse understøtter risikovurdering og prædiktiv varsling."
-        }
       ],
       "highlightLabel": "planlagte FOAS-datasæt",
-      "highlightText": "FOSMARIN planlægger at frigive datasæt fra genererede trusselsscenarier og langtidsovervågning for at støtte fremtidig forskning i sporing, klassifikation og prognoser."
+      "highlightText": "FOSMARIN planlægger at frigive datasæt fra genererede trusselsscenarier og langtidsovervågning for at støtte fremtidig forskning i sporing, klassifikation og prognoser.",
     },
     "integration": {
       "eyebrow": "Integration, interoperabilitet og sikkerhed",

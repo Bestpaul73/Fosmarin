@@ -58,14 +58,8 @@ const es = {
       title: 'Tecnología',
       sections: {
         'how-it-works': 'Cómo funciona',
-        'multi-parameter-monitoring':
-          'Monitorización multiparámetro',
         'predictive-analytics-and-ai':
           'Analítica predictiva e IA',
-        'system-architecture-and-components':
-          'Arquitectura y componentes del sistema',
-        'data-processing-and-algorithms':
-          'Procesamiento de datos y algoritmos',
         'integration-interoperability-and-security':
           'Integración, interoperabilidad y seguridad',
       },
@@ -920,35 +914,6 @@ const es = {
         }
       ]
     },
-    "multi": {
-      "eyebrow": "Monitorización multiparámetro",
-      "title": "Un mismo evento puede comprenderse mediante varias capas de información.",
-      "intro": "FOSMARIN no depende de un único valor de señal. Las mediciones FOAS pueden transformarse en características de señal e información de mayor nivel y después combinarse con fuentes externas de referencia para construir una imagen operativa más útil.",
-      "layers": [
-        {
-          "label": "Señal bruta",
-          "title": "Tasa de deformación",
-          "text": "La fibra responde a perturbaciones mecánicas y vibraciones a lo largo del cable."
-        },
-        {
-          "label": "Características de señal",
-          "title": "Energía espectral",
-          "text": "La señal puede analizarse en el dominio de la frecuencia para revelar patrones característicos."
-        },
-        {
-          "label": "Información derivada",
-          "title": "Características de alto nivel",
-          "text": "La información FOAS procesada ofrece una descripción más rica de la actividad detectada."
-        },
-        {
-          "label": "Contexto externo",
-          "title": "Datos de referencia",
-          "text": "Fuentes como AIS pueden aportar identidad, posición y movimiento de embarcaciones."
-        }
-      ],
-      "flowLabel": "Fusión de datos",
-      "flowText": "Varias características de señal y el contexto externo pueden combinarse antes de la clasificación, el seguimiento y la predicción."
-    },
     "predictive": {
       "eyebrow": "Analítica predictiva e IA",
       "title": "El objetivo no es solo detectar un incidente, sino reconocer el riesgo antes de que se produzcan daños.",
@@ -979,84 +944,9 @@ const es = {
         "Seguimiento",
         "Análisis de comportamiento",
         "Predicción de amenazas"
-      ]
-    },
-    "architecture": {
-      "eyebrow": "Arquitectura y componentes del sistema",
-      "title": "De una vibración en el fondo marino a información sobre la que un operador puede actuar.",
-      "intro": "FOSMARIN conecta detección por fibra, procesamiento, información contextual y analítica predictiva en una única cadena operativa.",
-      "ariaLabel": "Flujo de procesamiento del sistema FOSMARIN",
-      "items": [
-        {
-          "number": "01",
-          "title": "Fibra submarina",
-          "text": "La infraestructura de fibra óptica existente actúa como medio de detección."
-        },
-        {
-          "number": "02",
-          "title": "Interrogador FOAS",
-          "text": "Se transmiten pulsos láser por la fibra y se mide la luz que regresa."
-        },
-        {
-          "number": "03",
-          "title": "Procesamiento de señal",
-          "text": "Las mediciones brutas se transforman en características acústicas y de señal útiles."
-        },
-        {
-          "number": "04",
-          "title": "Fusión de datos",
-          "text": "La información FOAS se combina con fuentes externas como AIS."
-        },
-        {
-          "number": "05",
-          "title": "Analítica",
-          "text": "Los algoritmos clasifican, identifican, siguen y evalúan la actividad detectada."
-        },
-        {
-          "number": "06",
-          "title": "Interfaz operativa",
-          "text": "Los resultados se entregan a los operadores y a las autoridades pertinentes."
-        }
-      ]
-    },
-    "processing": {
-      "eyebrow": "Procesamiento de datos y algoritmos",
-      "title": "Las mediciones brutas de la fibra se convierten en información operativa estructurada.",
-      "intro": "El resultado útil de FOAS se crea mediante una cadena de procesamiento: las mediciones se transforman, correlacionan e interpretan para que los eventos puedan clasificarse y seguirse en lugar de presentarse únicamente como señal bruta.",
-      "stages": [
-        {
-          "number": "01",
-          "title": "Adquirir",
-          "text": "Se recogen mediciones FOAS continuas a lo largo de la fibra monitorizada."
-        },
-        {
-          "number": "02",
-          "title": "Extraer",
-          "text": "El procesamiento de señal obtiene características útiles como información espectral y características de mayor nivel."
-        },
-        {
-          "number": "03",
-          "title": "Fusionar",
-          "text": "La información FOAS se correlaciona con fuentes de referencia y datos externos."
-        },
-        {
-          "number": "04",
-          "title": "Clasificar",
-          "text": "Los algoritmos distinguen actividades relevantes y tipos de eventos."
-        },
-        {
-          "number": "05",
-          "title": "Seguir",
-          "text": "La actividad detectada puede seguirse a lo largo del tiempo y del área monitorizada."
-        },
-        {
-          "number": "06",
-          "title": "Predecir",
-          "text": "El análisis de comportamiento apoya la evaluación de riesgos y la alerta predictiva."
-        }
       ],
       "highlightLabel": "conjuntos de datos FOAS previstos",
-      "highlightText": "FOSMARIN prevé publicar conjuntos de datos procedentes de escenarios de amenaza generados y monitorización a largo plazo para apoyar futuras investigaciones sobre seguimiento, clasificación y predicción."
+      "highlightText": "FOSMARIN prevé publicar conjuntos de datos procedentes de escenarios de amenaza generados y monitorización a largo plazo para apoyar futuras investigaciones sobre seguimiento, clasificación y predicción.",
     },
     "integration": {
       "eyebrow": "Integración, interoperabilidad y seguridad",

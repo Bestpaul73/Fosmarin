@@ -1,9 +1,6 @@
 import PageHero from '../components/PageHero';
 import HowItWorks from '../components/HowItWorks';
-import MultiParameterMonitoring from '../components/MultiParameterMonitoring';
 import PredictiveAnalytics from '../components/PredictiveAnalytics';
-import SystemArchitecture from '../components/SystemArchitecture';
-import DataProcessingAlgorithms from '../components/DataProcessingAlgorithms';
 import IntegrationSecurity from '../components/IntegrationSecurity';
 
 import { useLanguage } from '../i18n/LanguageContext';
@@ -24,14 +21,8 @@ function Technology({ page }) {
         switch (section.id) {
           case 'how-it-works':
             return <HowItWorks id={section.id} key={section.id} />;
-          case 'multi-parameter-monitoring':
-            return <MultiParameterMonitoring id={section.id} key={section.id} />;
           case 'predictive-analytics-and-ai':
             return <PredictiveAnalytics id={section.id} key={section.id} />;
-          case 'system-architecture-and-components':
-            return <SystemArchitecture id={section.id} key={section.id} />;
-          case 'data-processing-and-algorithms':
-            return <DataProcessingAlgorithms id={section.id} key={section.id} />;
           case 'integration-interoperability-and-security':
             return <IntegrationSecurity id={section.id} key={section.id} />;
           default:
