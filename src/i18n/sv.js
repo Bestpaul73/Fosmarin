@@ -729,7 +729,7 @@ const sv = {
     "hero": {
       "eyebrow": "Teknik",
       "title": "Gör befintlig fiber till ett kontinuerligt sensornätverk.",
-      "intro": "FOSMARIN använder Fibre Optic Acoustic Sensing (FOAS), signalbehandling, externa data och prediktiv analys för att upptäcka, förstå och bedöma aktivitet kring kritisk undervattensinfrastruktur."
+      "intro": "FOSMARIN utvecklar ett system som omvandlar data från fiberoptiska sensorer till praktiskt användbar information för operatörer av undervattensinfrastruktur och säkerhetsmyndigheter."
     },
     "howItWorks": {
       "eyebrow": "Så fungerar det",
@@ -760,7 +760,7 @@ const sv = {
     },
     "predictive": {
       "eyebrow": "Prediktiv analys och AI",
-      "title": "Målet är inte bara att upptäcka en incident — utan att känna igen risk innan skada uppstår.",
+      "title": "Identifiera risker innan skador uppstår.",
       "intro": "FOSMARIN kombinerar signalbehandling, dataanalys och extern information för att gå från observation till klassificering, spårning, beteendeanalys och prognos.",
       "stages": [
         {
@@ -780,8 +780,8 @@ const sv = {
         }
       ],
       "label": "Prediktivt lager",
-      "copyTitle": "Omvandla komplexa signalmönster till beslutsstöd.",
-      "copyText": "Ett hot kan utvecklas över tid. Genom att analysera FOAS-signaler tillsammans med kontextdata strävar FOSMARIN efter att flagga risker tillräckligt tidigt för att en operatör eller myndighet ska kunna agera.",
+      "copyTitle": "Från analys till beslutsstöd.",
+      "copyText": "Det prediktiva lagret är utformat för att hjälpa operatörer att skilja normal maritim aktivitet från potentiellt farligt beteende och bedöma när ett ingripande kan behövas.",
       "capabilities": [
         "Klassificering",
         "Identifiering",
@@ -795,7 +795,7 @@ const sv = {
     "integration": {
       "eyebrow": "Integration, interoperabilitet och säkerhet",
       "title": "Detektion har bara betydelse när informationen når de personer som kan agera.",
-      "intro": "FOSMARIN utvecklas som mer än ett isolerat avkänningsinstrument. Projektet kopplar samman övervakningsresultat med operativa processer, informationsdelning och utredning efter incidenter.",
+      "intro": "FOSMARIN syftar till att integrera övervakningsresultat i infrastrukturoperatörers och säkerhetsmyndigheters befintliga arbetsflöden.",
       "areas": [
         {
           "label": "Operatörer",

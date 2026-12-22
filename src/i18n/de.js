@@ -842,7 +842,7 @@ const de = {
     "hero": {
       "eyebrow": "Technologie",
       "title": "Bestehende Glasfaser wird zu einem kontinuierlichen Sensornetz.",
-      "intro": "FOSMARIN nutzt faseroptische akustische Sensorik (FOAS), Signalverarbeitung, externe Daten und prädiktive Analytik, um Aktivitäten rund um kritische Unterwasserinfrastruktur zu erkennen, zu verstehen und zu bewerten."
+      "intro": "FOSMARIN entwickelt ein System, das Daten aus der faseroptischen Sensorik in praktisch nutzbare Informationen für Betreiber von Unterwasserinfrastruktur und Sicherheitsbehörden umwandelt."
     },
     "howItWorks": {
       "eyebrow": "So funktioniert es",
@@ -873,7 +873,7 @@ const de = {
     },
     "predictive": {
       "eyebrow": "Prädiktive Analytik & KI",
-      "title": "Ziel ist nicht nur, einen Vorfall zu erkennen — sondern Risiken zu erkennen, bevor Schäden entstehen.",
+      "title": "Risiken erkennen, bevor Schäden entstehen.",
       "intro": "FOSMARIN kombiniert Signalverarbeitung, Datenanalytik und externe Informationen, um von der Beobachtung zu Klassifikation, Verfolgung, Verhaltensanalyse und Vorhersage zu gelangen.",
       "stages": [
         {
@@ -893,8 +893,8 @@ const de = {
         }
       ],
       "label": "Prädiktive Ebene",
-      "copyTitle": "Komplexe Signalmuster in Entscheidungsunterstützung verwandeln.",
-      "copyText": "Eine Gefahr kann sich über längere Zeit entwickeln. Durch die Analyse von FOAS-Signalen zusammen mit Kontextdaten soll FOSMARIN Risiken früh genug markieren, damit Betreiber oder Behörden reagieren können.",
+      "copyTitle": "Von der Analyse zur Entscheidungsunterstützung.",
+      "copyText": "Die prädiktive Ebene soll Betreibern helfen, gewöhnliche maritime Aktivitäten von potenziell gefährlichem Verhalten zu unterscheiden und einzuschätzen, wann ein Eingreifen erforderlich sein könnte.",
       "capabilities": [
         "Klassifikation",
         "Identifikation",
@@ -908,7 +908,7 @@ const de = {
     "integration": {
       "eyebrow": "Integration, Interoperabilität & Sicherheit",
       "title": "Erkennung ist nur dann relevant, wenn die Information die Menschen erreicht, die reagieren können.",
-      "intro": "FOSMARIN wird als mehr als ein isoliertes Messinstrument entwickelt. Das Projekt verbindet Überwachungsergebnisse mit operativen Prozessen, Informationsaustausch und nachträglicher Untersuchung von Vorfällen.",
+      "intro": "FOSMARIN soll Überwachungsergebnisse in die bestehenden Arbeitsabläufe von Infrastrukturbetreibern und Sicherheitsbehörden integrieren.",
       "areas": [
         {
           "label": "Betreiber",

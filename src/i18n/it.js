@@ -729,7 +729,7 @@ const it = {
     "hero": {
       "eyebrow": "Tecnologia",
       "title": "Trasformare la fibra esistente in una rete di rilevamento continua.",
-      "intro": "FOSMARIN utilizza Fibre Optic Acoustic Sensing (FOAS), elaborazione del segnale, dati esterni e analisi predittiva per rilevare, comprendere e valutare le attività attorno alle infrastrutture sottomarine critiche."
+      "intro": "FOSMARIN sta sviluppando un sistema che trasforma i dati di rilevamento tramite fibra ottica in informazioni utili per gli operatori delle infrastrutture sottomarine e le autorità di sicurezza."
     },
     "howItWorks": {
       "eyebrow": "Come funziona",
@@ -760,7 +760,7 @@ const it = {
     },
     "predictive": {
       "eyebrow": "Analisi predittiva e IA",
-      "title": "L'obiettivo non è solo rilevare un incidente, ma riconoscere il rischio prima che si verifichi un danno.",
+      "title": "Riconoscere i rischi prima che si verifichino danni.",
       "intro": "FOSMARIN combina elaborazione del segnale, analisi dei dati e informazioni esterne per passare dall'osservazione alla classificazione, al tracciamento, all'analisi del comportamento e alla previsione.",
       "stages": [
         {
@@ -780,8 +780,8 @@ const it = {
         }
       ],
       "label": "Livello predittivo",
-      "copyTitle": "Trasformare schemi di segnale complessi in supporto decisionale.",
-      "copyText": "Una minaccia può svilupparsi nel tempo. Analizzando i segnali FOAS insieme ai dati contestuali, FOSMARIN mira a segnalare i rischi abbastanza presto da consentire a un operatore o a un'autorità di intervenire.",
+      "copyTitle": "Dall’analisi al supporto decisionale.",
+      "copyText": "Il livello predittivo è progettato per aiutare gli operatori a distinguere la normale attività marittima da comportamenti potenzialmente pericolosi e a valutare quando potrebbe essere necessario intervenire.",
       "capabilities": [
         "Classificazione",
         "Identificazione",
@@ -795,7 +795,7 @@ const it = {
     "integration": {
       "eyebrow": "Integrazione, interoperabilità e sicurezza",
       "title": "Il rilevamento conta solo quando le informazioni raggiungono chi può intervenire.",
-      "intro": "FOSMARIN viene sviluppato come qualcosa di più di uno strumento di rilevamento isolato. Il progetto collega i risultati del monitoraggio ai processi operativi, alla condivisione delle informazioni e alle indagini post-incidente.",
+      "intro": "FOSMARIN mira a integrare i risultati del monitoraggio nei flussi di lavoro esistenti degli operatori delle infrastrutture e delle autorità di sicurezza.",
       "areas": [
         {
           "label": "Operatori",

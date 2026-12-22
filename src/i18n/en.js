@@ -764,7 +764,7 @@ const en = {
       eyebrow: 'Technology',
       title: 'Turning existing fibre into a continuous sensing network.',
       intro:
-        'FOSMARIN uses Fibre Optic Acoustic Sensing (FOAS), signal processing, external data and predictive analytics to detect, understand and assess activity around critical subsea infrastructure.',
+        'FOSMARIN is developing a system that turns fibre-optic sensing data into practical information for subsea infrastructure operators and security authorities.',
     },
     howItWorks: {
       eyebrow: 'How it works',
@@ -796,7 +796,7 @@ const en = {
     },
     predictive: {
       eyebrow: 'Predictive analytics & AI',
-      title: 'The goal is not only to detect an incident — but to recognise risk before damage occurs.',
+      title: 'Recognising risks before damage occurs.',
       intro:
         'FOSMARIN combines signal processing, data analytics and external information to move from observation towards classification, tracking, behaviour analysis and prediction.',
       stages: [
@@ -817,9 +817,9 @@ const en = {
         },
       ],
       label: 'Predictive layer',
-      copyTitle: 'Turn complex signal patterns into decision support.',
+      copyTitle: 'From analysis to decision support.',
       copyText:
-        'A threat may develop over time. By analysing FOAS signals together with contextual data, FOSMARIN aims to flag risks early enough for an operator or authority to respond.',
+        'The predictive layer is designed to help operators distinguish routine maritime activity from potentially hazardous behaviour and assess when intervention may be needed.',
       capabilities: ['Classification', 'Identification', 'Tracking', 'Behaviour analysis', 'Threat prediction'],
       highlightLabel: 'planned FOAS datasets',
       highlightText:
@@ -829,7 +829,7 @@ const en = {
       eyebrow: 'Integration, interoperability & security',
       title: 'Detection only matters when the information reaches the people who can respond.',
       intro:
-        'FOSMARIN is being developed as more than an isolated sensing instrument. The project connects monitoring results with operational processes, information sharing and post-incident investigation.',
+        'FOSMARIN aims to integrate monitoring results into the existing workflows of infrastructure operators and security authorities.',
       areas: [
         {
           label: 'Operators',

@@ -864,7 +864,7 @@ const es = {
     "hero": {
       "eyebrow": "Tecnología",
       "title": "Convertir la fibra existente en una red continua de detección.",
-      "intro": "FOSMARIN utiliza detección acústica por fibra óptica (FOAS), procesamiento de señales, datos externos y analítica predictiva para detectar, comprender y evaluar la actividad alrededor de infraestructuras submarinas críticas."
+      "intro": "FOSMARIN está desarrollando un sistema que convierte los datos de sensores de fibra óptica en información práctica para los operadores de infraestructuras submarinas y las autoridades de seguridad."
     },
     "howItWorks": {
       "eyebrow": "Cómo funciona",
@@ -895,7 +895,7 @@ const es = {
     },
     "predictive": {
       "eyebrow": "Analítica predictiva e IA",
-      "title": "El objetivo no es solo detectar un incidente, sino reconocer el riesgo antes de que se produzcan daños.",
+      "title": "Reconocer los riesgos antes de que se produzcan daños.",
       "intro": "FOSMARIN combina procesamiento de señales, analítica de datos e información externa para pasar de la observación a la clasificación, el seguimiento, el análisis de comportamiento y la predicción.",
       "stages": [
         {
@@ -915,8 +915,8 @@ const es = {
         }
       ],
       "label": "Capa predictiva",
-      "copyTitle": "Convertir patrones complejos de señal en apoyo a la toma de decisiones.",
-      "copyText": "Una amenaza puede evolucionar con el tiempo. Analizando las señales FOAS junto con datos de contexto, FOSMARIN pretende señalar riesgos con suficiente antelación para que un operador o una autoridad pueda responder.",
+      "copyTitle": "Del análisis al apoyo a la toma de decisiones.",
+      "copyText": "La capa predictiva está diseñada para ayudar a los operadores a distinguir la actividad marítima habitual de comportamientos potencialmente peligrosos y valorar cuándo podría ser necesario intervenir.",
       "capabilities": [
         "Clasificación",
         "Identificación",
@@ -930,7 +930,7 @@ const es = {
     "integration": {
       "eyebrow": "Integración, interoperabilidad y seguridad",
       "title": "La detección solo importa cuando la información llega a quienes pueden responder.",
-      "intro": "FOSMARIN se desarrolla como algo más que un instrumento de detección aislado. El proyecto conecta los resultados de monitorización con procesos operativos, intercambio de información e investigación posterior a incidentes.",
+      "intro": "FOSMARIN pretende integrar los resultados de la monitorización en los flujos de trabajo existentes de los operadores de infraestructuras y las autoridades de seguridad.",
       "areas": [
         {
           "label": "Operadores",
