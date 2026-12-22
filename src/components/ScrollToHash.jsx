@@ -5,6 +5,11 @@ import { useLocation } from 'react-router-dom';
 function ScrollToHash() {
   const location = useLocation();
 
+  // A repeated Link click replaces the current entry with a new key.
+  // Track that key for anchors, even when pathname and hash stay the same.
+  const hashNavigationKey = location.hash ? location.key : null;
+  const scrollToTop = location.state?.scrollToTop;
+
   const cleanupRef = useRef(null);
 
   const runHashNavigation = useCallback((hash) => {
@@ -112,7 +117,7 @@ function ScrollToHash() {
 
       window.scrollTo({
         top: 0,
-        behavior: location.state?.scrollToTop &&
+        behavior: scrollToTop &&
           !window.matchMedia('(prefers-reduced-motion: reduce)').matches
           ? 'smooth'
           : 'auto',
@@ -122,7 +127,7 @@ function ScrollToHash() {
     }
 
     runHashNavigation(location.hash);
-  }, [location.pathname, location.hash, runHashNavigation]);
+  }, [location.pathname, location.hash, hashNavigationKey, scrollToTop, runHashNavigation]);
 
   /*
    * Повторный переход к точно тому же URL.
@@ -136,8 +141,8 @@ function ScrollToHash() {
    * и снова выбрал Tine Larsen в поиске.
    *
    * В этом случае SiteSearch отправляет
-   * специальное событие, потому что
-   * React Router location не изменяется.
+   * специальное событие вместо обычной
+   * навигации, если адрес уже совпадает.
    */
   useEffect(() => {
     function handleRepeatedHashNavigation(event) {

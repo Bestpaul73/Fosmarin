@@ -604,6 +604,59 @@ test('sticky header: hash target is not hidden behind header', async ({ page }) 
     .toBe(true);
 });
 
+// Regression: selecting the current hash after scrolling must navigate again.
+for (const mode of ['mouse', 'keyboard', 'mobile']) {
+  test(`repeated anchor navigation: ${mode}`, async ({ page }) => {
+    await page.setViewportSize(mode === 'mobile' ? { width: 393, height: 852 } : DESKTOP_VIEWPORT);
+    if (mode !== 'mouse') await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/challenge');
+
+    const nav = page.locator('#primary-navigation');
+    const mainLink = nav.getByRole('link', { name: 'The Challenge', exact: true });
+    const anchorLink = nav.getByRole('link', { name: 'Global Context', exact: true });
+    const target = page.locator('#global-context');
+
+    async function selectAnchor() {
+      if (mode === 'mobile') {
+        await page.getByRole('button', { name: 'Toggle navigation' }).click();
+        await nav.getByRole('button', { name: 'The Challenge sections' }).click();
+        await anchorLink.click();
+      } else if (mode === 'keyboard') {
+        await mainLink.focus();
+        await page.keyboard.press('ArrowDown');
+        await expect(anchorLink).toBeFocused();
+        await page.keyboard.press('Enter');
+      } else {
+        await mainLink.hover();
+        await anchorLink.click();
+      }
+    }
+
+    async function expectAligned() {
+      await expect.poll(() => target.evaluate((element) => {
+        const offset = parseFloat(getComputedStyle(element).scrollMarginTop);
+        return Math.abs(element.getBoundingClientRect().top - offset);
+      })).toBeLessThan(3);
+    }
+
+    await selectAnchor();
+    await expect(page).toHaveURL(/\/challenge#global-context$/);
+    await expectAligned();
+    const historyLength = await page.evaluate(() => history.length);
+
+    // Keep the address unchanged while moving well away from the target.
+    await page.mouse.move(150, 500);
+    await page.mouse.wheel(0, 1000);
+    await expect.poll(() => target.evaluate((element) => element.getBoundingClientRect().top)).toBeLessThan(-300);
+    await expect(page).toHaveURL(/\/challenge#global-context$/);
+
+    await selectAnchor();
+    await expectAligned();
+    await expect(page).toHaveURL(/\/challenge#global-context$/);
+    expect(await page.evaluate(() => history.length)).toBe(historyLength);
+  });
+}
+
 //
 // PAGE SCROLL
 //
