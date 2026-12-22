@@ -385,9 +385,9 @@ const da = {
       "intro": "Undersøisk data-, el- og rørledningsinfrastruktur står over for utilsigtede skader, bevidst indgriben og geologiske farer. Forstyrrelser kan afbryde vitale tjenester, mens reparationer kan være dyre og langsomme — hvilket gør kontinuerlig overvågning og tidlig varsling stadig vigtigere."
     },
     "threats": {
-      "eyebrow": "Trusler mod undersøiske kabler",
+      "eyebrow": "Trusler mod undersøisk infrastruktur",
       "title": "Kritisk infrastruktur udsættes for trusler fra både natur og menneskelig aktivitet.",
-      "intro": "Undersøiske kabler og relateret infrastruktur kan påvirkes af geologiske hændelser, langsigtet nedbrydning, utilsigtet maritim aktivitet og bevidst indgriben. FOSMARIN omfatter en bred vifte af scenarier, der kan beskadige infrastrukturen eller indikere mistænkelig aktivitet i nærheden.",
+      "intro": "Undersøisk infrastruktur (strøm- og telekommunikationskabler, rørledninger osv.) kan påvirkes af geologiske hændelser, langsigtet nedbrydning, utilsigtet maritim aktivitet og bevidst indgriben. FOSMARIN omfatter en bred vifte af scenarier, der kan beskadige infrastrukturen eller indikere mistænkelig aktivitet i nærheden.",
       "naturalLabel": "Naturlig",
       "humanLabel": "Menneskeskabt",
       "naturalTitle": "Natur og miljø",

@@ -385,9 +385,9 @@ const it = {
       "intro": "Le infrastrutture sottomarine per dati, energia e condotte sono esposte a danni accidentali, interferenze deliberate e rischi geologici. Le interruzioni possono compromettere servizi essenziali, mentre le riparazioni possono essere costose e lente, rendendo sempre più importanti il monitoraggio continuo e l'allerta precoce."
     },
     "threats": {
-      "eyebrow": "Minacce ai cavi sottomarini",
+      "eyebrow": "Minacce alle infrastrutture sottomarine",
       "title": "Le infrastrutture critiche affrontano minacce sia naturali sia legate all'attività umana.",
-      "intro": "I cavi sottomarini e le infrastrutture correlate possono essere interessati da eventi geologici, degrado a lungo termine, attività marittime accidentali e interferenze deliberate. FOSMARIN considera un'ampia gamma di scenari che possono danneggiare l'infrastruttura o indicare attività sospette nelle vicinanze.",
+      "intro": "Le infrastrutture sottomarine (cavi elettrici e di telecomunicazione, condotte ecc.) possono essere interessati da eventi geologici, degrado a lungo termine, attività marittime accidentali e interferenze deliberate. FOSMARIN considera un'ampia gamma di scenari che possono danneggiare l'infrastruttura o indicare attività sospette nelle vicinanze.",
       "naturalLabel": "Naturale",
       "humanLabel": "Legato all'attività umana",
       "naturalTitle": "Naturale e ambientale",

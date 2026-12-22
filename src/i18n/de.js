@@ -495,9 +495,9 @@ const de = {
       "intro": "Unterseeische Daten-, Strom- und Pipelineinfrastruktur ist unbeabsichtigten Schäden, gezielten Eingriffen und geologischen Gefahren ausgesetzt. Störungen können essenzielle Dienste unterbrechen, während Reparaturen teuer und langwierig sein können — kontinuierliche Überwachung und Frühwarnung werden daher immer wichtiger."
     },
     "threats": {
-      "eyebrow": "Gefahren für Unterseekabel",
+      "eyebrow": "Gefahren für Unterwasserinfrastruktur",
       "title": "Kritische Infrastruktur ist sowohl natürlichen als auch menschengemachten Gefahren ausgesetzt.",
-      "intro": "Unterseekabel und zugehörige Infrastruktur können durch geologische Ereignisse, langfristige Alterung, unbeabsichtigte maritime Aktivitäten und gezielte Eingriffe beeinträchtigt werden. FOSMARIN berücksichtigt ein breites Spektrum an Szenarien, die Infrastruktur beschädigen oder auf verdächtige Aktivitäten in ihrer Nähe hinweisen können.",
+      "intro": "Unterwasserinfrastruktur (Strom- und Telekommunikationskabel, Pipelines usw.) können durch geologische Ereignisse, langfristige Alterung, unbeabsichtigte maritime Aktivitäten und gezielte Eingriffe beeinträchtigt werden. FOSMARIN berücksichtigt ein breites Spektrum an Szenarien, die Infrastruktur beschädigen oder auf verdächtige Aktivitäten in ihrer Nähe hinweisen können.",
       "naturalLabel": "Natürlich",
       "humanLabel": "Menschbedingt",
       "naturalTitle": "Natürliche und umweltbedingte Einflüsse",

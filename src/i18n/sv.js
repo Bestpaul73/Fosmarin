@@ -385,9 +385,9 @@ const sv = {
       "intro": "Undervattensbaserad data-, el- och rörledningsinfrastruktur utsätts för oavsiktliga skador, avsiktliga ingrepp och geologiska risker. Störningar kan avbryta viktiga tjänster, medan reparationer kan vara kostsamma och långsamma — vilket gör kontinuerlig övervakning och tidig varning allt viktigare."
     },
     "threats": {
-      "eyebrow": "Hot mot undervattenskablar",
+      "eyebrow": "Hot mot undervattensinfrastruktur",
       "title": "Kritisk infrastruktur utsätts för hot från både naturen och mänsklig aktivitet.",
-      "intro": "Undervattenskablar och relaterad infrastruktur kan påverkas av geologiska händelser, långvarig nedbrytning, oavsiktlig maritim aktivitet och avsiktliga ingrepp. FOSMARIN beaktar ett brett spektrum av scenarier som kan skada infrastrukturen eller indikera misstänkt aktivitet i närheten.",
+      "intro": "Undervattensinfrastruktur (kraft- och telekommunikationskablar, rörledningar osv.) kan påverkas av geologiska händelser, långvarig nedbrytning, oavsiktlig maritim aktivitet och avsiktliga ingrepp. FOSMARIN beaktar ett brett spektrum av scenarier som kan skada infrastrukturen eller indikera misstänkt aktivitet i närheten.",
       "naturalLabel": "Naturlig",
       "humanLabel": "Mänsklig aktivitet",
       "naturalTitle": "Natur och miljö",

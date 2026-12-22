@@ -517,9 +517,9 @@ const es = {
       "intro": "Las infraestructuras submarinas de datos, energía y tuberías se enfrentan a daños accidentales, interferencias deliberadas y riesgos geológicos. Las interrupciones pueden afectar a servicios esenciales, mientras que las reparaciones pueden ser costosas y lentas, lo que hace cada vez más importantes la monitorización continua y la alerta temprana."
     },
     "threats": {
-      "eyebrow": "Amenazas a los cables submarinos",
+      "eyebrow": "Amenazas a las infraestructuras submarinas",
       "title": "Las infraestructuras críticas se enfrentan a amenazas tanto naturales como derivadas de la actividad humana.",
-      "intro": "Los cables submarinos y las infraestructuras relacionadas pueden verse afectados por eventos geológicos, degradación a largo plazo, actividad marítima accidental e interferencias deliberadas. FOSMARIN contempla una amplia gama de escenarios que pueden dañar la infraestructura o indicar actividad sospechosa en sus proximidades.",
+      "intro": "Las infraestructuras submarinas (cables eléctricos y de telecomunicaciones, tuberías, etc.) pueden verse afectados por eventos geológicos, degradación a largo plazo, actividad marítima accidental e interferencias deliberadas. FOSMARIN contempla una amplia gama de escenarios que pueden dañar la infraestructura o indicar actividad sospechosa en sus proximidades.",
       "naturalLabel": "Natural",
       "humanLabel": "Actividad humana",
       "naturalTitle": "Factores naturales y ambientales",

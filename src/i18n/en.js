@@ -423,10 +423,10 @@ const en = {
         'Subsea data, power and pipeline infrastructure faces accidental damage, deliberate interference and geological hazards. Disruptions can interrupt essential services, while repairs can be costly and slow — making continuous monitoring and early warning increasingly important.',
     },
     threats: {
-      eyebrow: 'Threats to subsea cables',
+      eyebrow: 'Threats to subsea infrastructure',
       title: 'Critical infrastructure faces threats from both nature and human activity.',
       intro:
-        'Subsea cables and related infrastructure can be affected by geological events, long-term degradation, accidental maritime activity and deliberate interference. FOSMARIN considers a broad range of scenarios that can damage infrastructure or indicate suspicious activity nearby.',
+        'Subsea infrastructure (power, telco cables, pipelines etc.) can be affected by geological events, long-term degradation, accidental maritime activity and deliberate interference. FOSMARIN considers a broad range of scenarios that can damage infrastructure or indicate suspicious activity nearby.',
       naturalLabel: 'Natural',
       humanLabel: 'Human-related',
       naturalTitle: 'Natural and environmental',
