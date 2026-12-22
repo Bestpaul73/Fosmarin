@@ -17,7 +17,7 @@ const it = {
       "title": "La sfida",
       "sections": {
         "global-context": "Contesto globale",
-        "threats-to-subsea-cables": "Minacce ai cavi sottomarini",
+        "threats-to-subsea-cables": "Minacce",
         "current-gaps": "Lacune attuali",
         "why-action-is-needed": "Perché è necessario agire",
         "policy-and-eu-actions": "Politiche e azioni dell'UE"

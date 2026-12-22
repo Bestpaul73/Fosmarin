@@ -24,8 +24,7 @@ const es = {
       sections: {
         'global-context':
           'Contexto global',
-        'threats-to-subsea-cables':
-          'Amenazas a los cables submarinos',
+        'threats-to-subsea-cables': 'Amenazas',
         'current-gaps':
           'Carencias actuales',
         'why-action-is-needed':

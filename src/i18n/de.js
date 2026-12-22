@@ -20,8 +20,7 @@ const de = {
       title: 'Die Herausforderung',
       sections: {
         'global-context': 'Globaler Kontext',
-        'threats-to-subsea-cables':
-          'Bedrohungen für Unterseekabel',
+        'threats-to-subsea-cables': 'Bedrohungen',
         'current-gaps': 'Aktuelle Defizite',
         'why-action-is-needed':
           'Warum Handeln notwendig ist',

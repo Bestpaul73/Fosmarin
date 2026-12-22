@@ -17,7 +17,7 @@ const el = {
       "title": "Η πρόκληση",
       "sections": {
         "global-context": "Παγκόσμιο πλαίσιο",
-        "threats-to-subsea-cables": "Απειλές για υποθαλάσσια καλώδια",
+        "threats-to-subsea-cables": "Απειλές",
         "current-gaps": "Υφιστάμενα κενά",
         "why-action-is-needed": "Γιατί απαιτείται δράση",
         "policy-and-eu-actions": "Πολιτικές και δράσεις της ΕΕ"

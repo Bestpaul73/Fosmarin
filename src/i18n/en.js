@@ -18,7 +18,7 @@ const en = {
       title: 'The Challenge',
       sections: {
         'global-context': 'Global Context',
-        'threats-to-subsea-cables': 'Threats to Subsea Cables',
+        'threats-to-subsea-cables': 'Threats',
         'current-gaps': 'Current Gaps',
         'why-action-is-needed': 'Why Action is Needed',
         'policy-and-eu-actions': 'Policy & EU Actions',

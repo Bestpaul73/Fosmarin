@@ -17,7 +17,7 @@ const da = {
       "title": "Udfordringen",
       "sections": {
         "global-context": "Global kontekst",
-        "threats-to-subsea-cables": "Trusler mod undersøiske kabler",
+        "threats-to-subsea-cables": "Trusler",
         "current-gaps": "Nuværende mangler",
         "why-action-is-needed": "Hvorfor handling er nødvendig",
         "policy-and-eu-actions": "EU-politik og -tiltag"

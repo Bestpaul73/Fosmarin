@@ -17,7 +17,7 @@ const sv = {
       "title": "Utmaningen",
       "sections": {
         "global-context": "Global kontext",
-        "threats-to-subsea-cables": "Hot mot undervattenskablar",
+        "threats-to-subsea-cables": "Hot",
         "current-gaps": "Nuvarande brister",
         "why-action-is-needed": "Varför åtgärder behövs",
         "policy-and-eu-actions": "EU-politik och åtgärder"

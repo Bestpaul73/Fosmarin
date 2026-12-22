@@ -59,7 +59,7 @@ export const navigation = [
         id: 'global-context',
       },
       {
-        title: 'Threats to Subsea Cables',
+        title: 'Threats',
         id: 'threats-to-subsea-cables',
       },
       {
