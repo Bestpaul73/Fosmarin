@@ -277,7 +277,7 @@ const en = {
       title: "Why FOSMARIN exists — and where it's heading.",
       missionTitle: 'Mission',
       missionText:
-        "FOSMARIN strengthens the preparedness, response and recovery capacity of Europe's subsea cable operators and authorities by turning the fibre already in the ground into a continuous monitoring and threat-assessment layer — using Fibre Optic Acoustic Sensing (FOAS) and predictive analytics to detect anchor drags, seismic activity and vessel-related threats in real time, and to give operators the forecast and decision-support tools needed to protect critical infrastructure.",
+        "FOSMARIN strengthens the preparedness, response and recovery capacity of Europe's subsea cable operators and authorities by turning the fibre already in the ground into a continuous monitoring and threat-assessment layer — using Fibre Optic Acoustic Sensing (FOAS) and predictive analytics to detect anchor drags, seismic activity and vessel-related and other potential threats in real time, and to give operators the forecast and decision-support tools needed to protect critical infrastructure.",
       visionTitle: 'Vision',
       visionText:
         'A Europe where large-scale disruption to subsea data and energy infrastructure is rare, quickly detected, and quickly recovered from — because every cable route carries its own built-in early-warning system, feeding interdependency maps, forecasting tools, and post-incident investigation data back to the operators, national authorities, and EU coordination bodies responsible for critical infrastructure resilience.',

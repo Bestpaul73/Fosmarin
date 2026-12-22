@@ -254,7 +254,7 @@ const sv = {
       "eyebrow": "Mission och vision",
       "title": "Varför FOSMARIN finns — och vart projektet är på väg.",
       "missionTitle": "Mission",
-      "missionText": "FOSMARIN stärker beredskaps-, insats- och återhämtningsförmågan hos Europas undervattenskabeloperatörer och myndigheter genom att göra befintlig fiber till ett kontinuerligt lager för övervakning och hotbedömning — med Fibre Optic Acoustic Sensing (FOAS) och prediktiv analys för att upptäcka ankardrag, seismisk aktivitet och fartygsrelaterade hot i realtid och ge operatörer de prognos- och beslutsstödsverktyg som behövs för att skydda kritisk infrastruktur.",
+      "missionText": "FOSMARIN stärker beredskaps-, insats- och återhämtningsförmågan hos Europas undervattenskabeloperatörer och myndigheter genom att göra befintlig fiber till ett kontinuerligt lager för övervakning och hotbedömning — med Fibre Optic Acoustic Sensing (FOAS) och prediktiv analys för att upptäcka ankardrag, seismisk aktivitet, fartygsrelaterade och andra potentiella hot i realtid och ge operatörer de prognos- och beslutsstödsverktyg som behövs för att skydda kritisk infrastruktur.",
       "visionTitle": "Vision",
       "visionText": "Ett Europa där storskaliga störningar i undervattensbaserad data- och energiinfrastruktur är sällsynta, snabbt upptäcks och snabbt återställs — eftersom varje kabelsträcka har ett eget inbyggt system för tidig varning som förmedlar beroendekartor, prognosverktyg och data för utredning efter incidenter till operatörer, nationella myndigheter och EU-organ med ansvar för kritisk infrastrukturs motståndskraft."
     },

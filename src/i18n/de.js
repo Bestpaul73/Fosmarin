@@ -331,7 +331,7 @@ const de = {
         'Warum FOSMARIN existiert — und wohin das Projekt führt.',
       missionTitle: 'Mission',
       missionText:
-        'FOSMARIN stärkt die Vorsorge-, Reaktions- und Wiederherstellungsfähigkeit europäischer Betreiber von Unterseekabeln und zuständiger Behörden. Dafür wird die bereits vorhandene Glasfaser zu einer kontinuierlichen Überwachungs- und Gefahrenbewertungsschicht. Mithilfe faseroptischer akustischer Sensorik (FOAS) und prädiktiver Analytik können Ankerbewegungen, seismische Aktivität und schiffsbezogene Gefahren in Echtzeit erkannt werden. Betreiber erhalten zugleich Prognose- und Entscheidungswerkzeuge zum Schutz kritischer Infrastruktur.',
+        'FOSMARIN stärkt die Vorsorge-, Reaktions- und Wiederherstellungsfähigkeit europäischer Betreiber von Unterseekabeln und zuständiger Behörden. Dafür wird die bereits vorhandene Glasfaser zu einer kontinuierlichen Überwachungs- und Gefahrenbewertungsschicht. Mithilfe faseroptischer akustischer Sensorik (FOAS) und prädiktiver Analytik können Ankerbewegungen, seismische Aktivität, schiffsbezogene und andere potenzielle Gefahren in Echtzeit erkannt werden. Betreiber erhalten zugleich Prognose- und Entscheidungswerkzeuge zum Schutz kritischer Infrastruktur.',
       visionTitle: 'Vision',
       visionText:
         'Ein Europa, in dem großflächige Störungen von Untersee-Daten- und Energieinfrastruktur selten sind, schnell erkannt und rasch behoben werden — weil jede Kabelroute über ein eigenes integriertes Frühwarnsystem verfügt. Dieses liefert Daten für Abhängigkeitskarten, Prognosewerkzeuge und Untersuchungen nach Vorfällen an Betreiber, nationale Behörden und EU-Koordinierungsstellen für die Resilienz kritischer Infrastruktur.',
