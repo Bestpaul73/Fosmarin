@@ -500,24 +500,6 @@ const en = {
       title: "Europe's digital and energy lifelines run along the seabed — almost unwatched.",
       intro:
         "More than 95% of intercontinental data, and a growing share of Europe's offshore power, travels through subsea cables. They cross thousands of kilometres of ocean floor that no one can watch continuously — until now.",
-      stats: [
-        {
-          value: '1.4M km',
-          text: 'of subsea cable in service worldwide, carrying almost all intercontinental data traffic',
-        },
-        {
-          value: '150+',
-          text: 'reported cable faults every year, from anchors, trawling and natural hazards',
-        },
-        {
-          value: 'Minutes',
-          text: 'is how long it can take a dragging anchor to sever a cable once contact is made',
-        },
-        {
-          value: '1 fibre',
-          text: 'already in the ground is all FOSMARIN needs — no new subsea hardware required',
-        },
-      ],
     },
     gaps: {
       eyebrow: 'Current gaps',

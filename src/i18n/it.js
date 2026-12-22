@@ -458,24 +458,6 @@ const it = {
       "eyebrow": "Contesto globale",
       "title": "Le arterie digitali ed energetiche dell'Europa corrono sul fondale marino — quasi senza sorveglianza.",
       "intro": "Oltre il 95% dei dati intercontinentali e una quota crescente dell'energia offshore europea viaggiano attraverso cavi sottomarini. Attraversano migliaia di chilometri di fondale che nessuno può sorvegliare continuamente — fino ad ora.",
-      "stats": [
-        {
-          "value": "1,4 mln km",
-          "text": "di cavi sottomarini in servizio nel mondo, che trasportano quasi tutto il traffico dati intercontinentale"
-        },
-        {
-          "value": "150+",
-          "text": "guasti ai cavi segnalati ogni anno, causati da ancore, pesca a strascico e rischi naturali"
-        },
-        {
-          "value": "Minuti",
-          "text": "è il tempo che può impiegare un'ancora trascinata a tranciare un cavo una volta avvenuto il contatto"
-        },
-        {
-          "value": "1 fibra",
-          "text": "già installata è tutto ciò che serve a FOSMARIN — non è necessario nuovo hardware sottomarino"
-        }
-      ]
     },
     "gaps": {
       "eyebrow": "Lacune attuali",

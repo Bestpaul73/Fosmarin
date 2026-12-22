@@ -591,24 +591,6 @@ const es = {
       "eyebrow": "Contexto global",
       "title": "Las arterias digitales y energéticas de Europa recorren el fondo marino, casi sin vigilancia.",
       "intro": "Más del 95 % de los datos intercontinentales y una proporción creciente de la energía marina de Europa circulan por cables submarinos. Recorren miles de kilómetros de fondo oceánico que nadie puede vigilar de forma continua — hasta ahora.",
-      "stats": [
-        {
-          "value": "1,4 M km",
-          "text": "de cable submarino en servicio en todo el mundo, transportando casi todo el tráfico de datos intercontinental"
-        },
-        {
-          "value": "150+",
-          "text": "fallos de cable notificados cada año por anclas, pesca de arrastre y riesgos naturales"
-        },
-        {
-          "value": "Minutos",
-          "text": "puede tardar un ancla arrastrada en seccionar un cable después de entrar en contacto"
-        },
-        {
-          "value": "1 fibra",
-          "text": "ya instalada es todo lo que necesita FOSMARIN; no se requiere nuevo hardware submarino"
-        }
-      ]
     },
     "gaps": {
       "eyebrow": "Carencias actuales",

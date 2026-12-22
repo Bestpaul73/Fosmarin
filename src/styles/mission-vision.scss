@@ -2,7 +2,7 @@
 @use './page-sections' as pageSections;
 
 .mission-vision {
-  padding: 112px 0 120px;
+  @include pageSections.section-spacing;
 
   background-color: tokens.$deep;
   color: tokens.$foam;
@@ -115,10 +115,6 @@
 }
 
 @media (max-width: 860px) {
-  .mission-vision {
-    padding: 80px 0;
-  }
-
   .mission-vision-header {
     margin-bottom: 36px;
   }

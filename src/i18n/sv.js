@@ -458,24 +458,6 @@ const sv = {
       "eyebrow": "Global kontext",
       "title": "Europas digitala och energimässiga livlinor löper längs havsbotten — nästan utan övervakning.",
       "intro": "Mer än 95 % av interkontinental data och en växande andel av Europas offshorekraft går genom undervattenskablar. De korsar tusentals kilometer havsbotten som ingen kan övervaka kontinuerligt — förrän nu.",
-      "stats": [
-        {
-          "value": "1,4 milj. km",
-          "text": "undervattenskabel i drift världen över, som bär nästan all interkontinental datatrafik"
-        },
-        {
-          "value": "150+",
-          "text": "rapporterade kabelfel varje år på grund av ankare, trålning och naturhändelser"
-        },
-        {
-          "value": "Minuter",
-          "text": "så kort tid kan ett släpande ankare behöva för att kapa en kabel när kontakt väl uppstår"
-        },
-        {
-          "value": "1 fiber",
-          "text": "som redan finns på plats är allt FOSMARIN behöver — ingen ny undervattenshårdvara krävs"
-        }
-      ]
     },
     "gaps": {
       "eyebrow": "Nuvarande brister",

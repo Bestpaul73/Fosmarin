@@ -569,24 +569,6 @@ const de = {
       "eyebrow": "Globaler Kontext",
       "title": "Europas digitale und energetische Lebensadern verlaufen auf dem Meeresboden — weitgehend unbeobachtet.",
       "intro": "Mehr als 95 % der interkontinentalen Daten und ein wachsender Anteil der europäischen Offshore-Energie werden über Unterseekabel übertragen. Sie verlaufen über Tausende Kilometer Meeresboden, die niemand kontinuierlich überwachen kann — bis jetzt.",
-      "stats": [
-        {
-          "value": "1,4 Mio. km",
-          "text": "Unterseekabel sind weltweit in Betrieb und tragen nahezu den gesamten interkontinentalen Datenverkehr"
-        },
-        {
-          "value": "150+",
-          "text": "gemeldete Kabelfehler pro Jahr durch Anker, Schleppnetzfischerei und Naturgefahren"
-        },
-        {
-          "value": "Minuten",
-          "text": "können genügen, damit ein schleifender Anker nach Kontakt ein Kabel durchtrennt"
-        },
-        {
-          "value": "1 Faser",
-          "text": "im bereits verlegten Kabel genügt FOSMARIN — neue Unterwasserhardware ist nicht erforderlich"
-        }
-      ]
     },
     "gaps": {
       "eyebrow": "Aktuelle Lücken",

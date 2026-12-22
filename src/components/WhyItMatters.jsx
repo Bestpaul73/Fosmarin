@@ -14,15 +14,6 @@ function WhyItMatters({ id }) {
           <h2 id='why-it-matters-title'>{copy.title}</h2>
           <p className='why-it-matters-intro'>{copy.intro}</p>
         </Reveal>
-
-        <Reveal className='why-it-matters-grid'>
-          {copy.stats.map((stat) => (
-            <article className='why-it-matters-card' key={stat.value}>
-              <strong>{stat.value}</strong>
-              <p>{stat.text}</p>
-            </article>
-          ))}
-        </Reveal>
       </div>
     </section>
   );

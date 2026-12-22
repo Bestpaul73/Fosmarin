@@ -1,7 +1,8 @@
 @use './tokens' as tokens;
+@use './page-sections' as pageSections;
 
 .use-cases-scheme {
-  padding: 72px 0;
+  padding: 64px 0;
   background-color: rgba(tokens.$deep, 0.68);
   border-bottom: 1px solid tokens.$line;
 }
@@ -29,7 +30,7 @@
 }
 
 .use-case-section {
-  padding: 112px 0;
+  @include pageSections.section-spacing;
 
   color: tokens.$foam;
 
@@ -141,10 +142,6 @@
     padding: 56px 0;
   }
 
-  .use-case-section {
-    padding: 92px 0;
-  }
-
   .use-case-inner {
     grid-template-columns:
       110px
@@ -159,9 +156,6 @@
     padding: 40px 0;
   }
 
-  .use-case-section {
-    padding: 76px 0;
-  }
 
   .use-case-inner {
     grid-template-columns: 1fr;

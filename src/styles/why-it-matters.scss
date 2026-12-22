@@ -1,7 +1,8 @@
 @use './tokens' as tokens;
+@use './page-sections' as pageSections;
 
 .why-it-matters {
-  padding: 120px 0;
+  @include pageSections.section-spacing;
 
   background-color: tokens.$abyss;
   color: tokens.$foam;
@@ -16,7 +17,6 @@
 
 .why-it-matters-header {
   max-width: 820px;
-  margin-bottom: 48px;
 
   h2 {
     max-width: 800px;
@@ -53,89 +53,4 @@
 
   font-size: 17px;
   line-height: 1.7;
-}
-
-.why-it-matters-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 24px;
-}
-
-.why-it-matters-card {
-  padding: 28px 24px;
-
-  background-color: tokens.$panel;
-
-  border: 1px solid tokens.$line;
-  border-radius: tokens.$radius-small;
-
-  transform: translateY(0);
-
-  transition:
-    background-color 0.3s ease,
-    border-color 0.3s ease,
-    box-shadow 0.3s ease,
-    transform 0.3s ease;
-
-  strong {
-    display: block;
-    margin-bottom: 10px;
-
-    color: tokens.$cyan;
-
-    font-family: tokens.$font-display, sans-serif;
-    font-size: 32px;
-    font-weight: 600;
-    line-height: 1.1;
-  }
-
-  p {
-    margin: 0;
-
-    color: tokens.$mist;
-
-    font-size: 14px;
-    line-height: 1.6;
-  }
-
-  &:hover {
-    background-color: tokens.$panel2;
-    border-color: tokens.$line-strong;
-
-    transform: translateY(-6px);
-
-    box-shadow:
-      0 22px 52px rgba(0, 0, 0, 0.34),
-      0 8px 20px rgba(0, 0, 0, 0.22);
-  }
-}
-
-@media (max-width: tokens.$breakpoint-tablet) {
-  .why-it-matters-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 700px) {
-  .why-it-matters {
-    padding: 80px 0;
-  }
-
-  .why-it-matters-header {
-    margin-bottom: 36px;
-  }
-
-  .why-it-matters-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .why-it-matters-card {
-    transition: none;
-
-    &:hover {
-      transform: none;
-    }
-  }
 }

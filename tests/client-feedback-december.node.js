@@ -101,6 +101,8 @@ test('Challenge follows the revised section order in navigation and all language
     const items = buildSearchItems(dictionary, (path) => `${prefix}${path}`);
     const sections = items.filter(({ path }) => path.startsWith(`${prefix}/challenge#`));
     assert.deepEqual(sections.map(({ path }) => path.split('#')[1]), challengeSections, code);
+    const context = dictionary.challenge.globalContext;
+    assert.deepEqual(sections[0].searchFragments, [context.eyebrow, context.title, context.intro], code);
   }
 });
 

@@ -458,24 +458,6 @@ const da = {
       "eyebrow": "Global kontekst",
       "title": "Europas digitale og energimæssige livliner løber langs havbunden — næsten uden overvågning.",
       "intro": "Mere end 95 % af interkontinentale data og en voksende andel af Europas offshoreenergi transporteres gennem undersøiske kabler. De krydser tusindvis af kilometer havbund, som ingen kan overvåge kontinuerligt — indtil nu.",
-      "stats": [
-        {
-          "value": "1,4 mio. km",
-          "text": "undersøiske kabler i drift verden over, som bærer næsten al interkontinental datatrafik"
-        },
-        {
-          "value": "150+",
-          "text": "rapporterede kabelfejl hvert år som følge af ankre, trawling og naturfarer"
-        },
-        {
-          "value": "Minutter",
-          "text": "så kort tid kan et slæbende anker bruge på at skære et kabel over, når der først er kontakt"
-        },
-        {
-          "value": "1 fiber",
-          "text": "som allerede ligger i jorden, er alt FOSMARIN behøver — intet nyt undersøisk hardware er nødvendigt"
-        }
-      ]
     },
     "gaps": {
       "eyebrow": "Nuværende mangler",

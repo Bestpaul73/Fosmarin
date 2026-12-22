@@ -167,6 +167,8 @@ for (const { code } of languages) {
     await expect(sections).toHaveCount(expected.length);
     expect(await sections.evaluateAll((elements) => elements.map((element) => element.id))).toEqual(expected);
     await expect(page.locator('#the-cost-of-inaction, a[href$="#the-cost-of-inaction"]')).toHaveCount(0);
+    await expect(page.locator('#global-context h2')).toBeVisible();
+    await expect(page.locator('#global-context .why-it-matters-card')).toHaveCount(0);
   });
 }
 
