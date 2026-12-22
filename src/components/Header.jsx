@@ -529,6 +529,7 @@ function Header() {
                   onKeyDown={(event) => handleMainLinkKeyDown(event, page.path, hasSubmenu)}
                 >
                   {pageTitle}
+                  {hasSubmenu && <span className='nav-chevron' aria-hidden='true' />}
                 </NavLink>
 
                 {hasSubmenu && (
