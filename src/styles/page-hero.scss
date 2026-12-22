@@ -1,7 +1,7 @@
 @use './tokens' as tokens;
 
 .page-hero {
-  padding: 96px 0 88px;
+  padding: 64px 0 56px;
 
   color: tokens.$foam;
 
@@ -68,7 +68,7 @@
 
 @media (max-width: 700px) {
   .page-hero {
-    padding: 72px 0 64px;
+    padding: 48px 0 40px;
   }
 
   .page-hero-content {
