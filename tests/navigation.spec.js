@@ -35,6 +35,37 @@ test('desktop: hover opens submenu', async ({ page }) => {
   ).toBeVisible();
 });
 
+test('desktop: repeated clicks toggle submenu within the same menu item', async ({ page }) => {
+  await page.setViewportSize(DESKTOP_VIEWPORT);
+  await page.goto('/');
+
+  const nav = page.getByRole('navigation', { name: 'Primary navigation' });
+  const technologyLink = nav.getByRole('link', { name: 'Technology', exact: true });
+  const submenu = nav.locator('#submenu-technology');
+
+  await technologyLink.hover({ position: { x: 10, y: 10 } });
+  await expect(submenu).toBeVisible();
+
+  await technologyLink.click({ position: { x: 10, y: 10 } });
+  await expect(page).toHaveURL(/\/technology$/);
+  await expect(submenu).not.toBeVisible();
+
+  // Move within the link, without leaving the menu item.
+  await technologyLink.hover({ position: { x: 25, y: 10 } });
+  await expect(submenu).not.toBeVisible();
+  await technologyLink.click({ position: { x: 25, y: 10 } });
+  await expect(page).toHaveURL(/\/technology$/);
+  await expect(submenu).toBeVisible();
+
+  await technologyLink.click({ position: { x: 15, y: 10 } });
+  await expect(submenu).not.toBeVisible();
+  await technologyLink.click({ position: { x: 15, y: 10 } });
+  await expect(submenu).toBeVisible();
+
+  await page.getByRole('heading', { level: 1 }).hover();
+  await expect(submenu).not.toBeVisible();
+});
+
 test('desktop: mouse leave closes submenu', async ({ page }) => {
   await page.setViewportSize(DESKTOP_VIEWPORT);
 

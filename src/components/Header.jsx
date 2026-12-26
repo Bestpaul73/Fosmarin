@@ -198,6 +198,23 @@ function Header() {
     setSearchOpen(false);
   }
 
+  function handleMainLinkClick(event, path, hasSubmenu) {
+    const pointerType = event.nativeEvent.pointerType;
+    const isDesktopMouseClick =
+      event.detail > 0 &&
+      (!pointerType || pointerType === 'mouse') &&
+      usesDesktopNavigation(language) &&
+      canUseHover();
+
+    closeMobileMenu();
+
+    if (hasSubmenu && isDesktopMouseClick) {
+      menuOpenedByKeyboardRef.current = false;
+      submenuToFocusRef.current = null;
+      setOpenMenu(openMenu === path ? null : path);
+    }
+  }
+
   function toggleSearch() {
     setOpenMenu(null);
     setMobileOpen(false);
@@ -525,7 +542,7 @@ function Header() {
                   }}
                   className={({ isActive }) => (isActive ? 'nav-link active' : 'nav-link')}
                   to={getLocalizedPath(page.path)}
-                  onClick={closeMobileMenu}
+                  onClick={(event) => handleMainLinkClick(event, page.path, hasSubmenu)}
                   onKeyDown={(event) => handleMainLinkKeyDown(event, page.path, hasSubmenu)}
                 >
                   {pageTitle}
