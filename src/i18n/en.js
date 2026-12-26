@@ -123,7 +123,7 @@ const en = {
 
       titleEmphasis: 'hear',
 
-      titleAfter: ' everything around it.',
+      titleAfter: ' a wide range of acoustic events around it.',
 
       lead: 'FOSMARIN turns existing subsea fibre-optic cables into thousands of virtual underwater listening points. Using Fibre Optic Acoustic Sensing (FOAS) and predictive analytics, the system detects vessel movements, anchor threats, seismic activity and other critical events along the cable route.',
 
